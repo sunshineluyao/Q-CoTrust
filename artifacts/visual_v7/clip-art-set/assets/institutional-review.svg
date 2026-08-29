@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Institutional review checkpoint connecting distributed claims to an auditable outcome</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="distributed-claims">
+    <circle cx="38" cy="58" r="7" fill="#6F79F7" fill-opacity=".18" stroke="#6F79F7" stroke-width="1.4"/>
+    <circle cx="38" cy="122" r="7" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.4"/>
+    <path d="M46 58C75 58 79 76 101 83M46 122c29 0 33-18 55-25" class="guide"/>
+  </g>
+  <g id="review-checkpoint">
+    <circle cx="120" cy="90" r="36" fill="#9A72E8" fill-opacity=".08" stroke="#9A72E8" stroke-width="1.25"/>
+    <circle cx="120" cy="79" r="7" fill="#9A72E8"/>
+    <path d="M104 105c8-12 24-12 32 0" class="review"/>
+    <path d="M94 90h-9M146 90h9" class="guide"/>
+    <path d="M108 117c8 5 16 5 24 0" class="guide"/>
+  </g>
+  <g id="auditable-outcome">
+    <path d="M156 90h28" class="guide"/>
+    <circle cx="199" cy="90" r="18" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.4"/>
+    <path d="M189 84h20M189 91h15M189 98h18" class="network"/>
+    <path d="M185 120h28M190 127h18" class="guide"/>
+  </g>
+</svg>

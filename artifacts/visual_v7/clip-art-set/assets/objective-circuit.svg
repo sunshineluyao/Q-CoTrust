@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Objective landscape coupled to a compact variational circuit</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="objective-landscape">
+    <path d="M18 128C35 112 45 119 58 96S83 67 103 76" class="guide"/>
+    <path d="M18 143C42 134 53 139 70 118S87 96 105 101" class="guide" opacity=".65"/>
+    <path d="M25 112C43 99 55 103 66 85S86 53 105 62" class="analytical"/>
+    <circle cx="67" cy="84" r="4.2" fill="#315EFB"/>
+    <circle cx="93" cy="62" r="3.2" fill="#6F79F7"/>
+  </g>
+  <path d="M112 91C124 91 129 91 139 91" class="guide"/>
+  <g id="variational-circuit">
+    <path d="M140 55h82M140 91h82M140 127h82" class="fine"/>
+    <circle cx="158" cy="55" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <circle cx="179" cy="91" r="6" fill="#EDF2FF" stroke="#6F79F7" stroke-width="1.5"/>
+    <circle cx="202" cy="127" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <path d="M158 61v70M152 91h12M196 91h12M202 61v70" class="analytical" opacity=".78"/>
+    <circle cx="158" cy="91" r="3.3" fill="#315EFB"/>
+    <circle cx="202" cy="91" r="3.3" fill="#315EFB"/>
+    <path d="M216 48v14M212 55h8M216 84v14M212 91h8M216 120v14M212 127h8" class="guide"/>
+  </g>
+</svg>

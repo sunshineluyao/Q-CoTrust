@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "During double-blind review, cite this artifact as Anonymous Authors (2026)."
+title: "Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark"
+type: software
+version: 0.3.0
+date-released: 2026-08-28
+authors:
+  - name: "Anonymous Authors"
+license: MIT

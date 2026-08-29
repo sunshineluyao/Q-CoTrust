@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img">
+  <title>Categorical selected-literature landscape and evidence-coverage matrix</title>
+  <defs>
+    <marker id="open-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="context-stroke" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <linearGradient id="progression-band" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".03"/>
+      <stop offset=".68" stop-color="#315EFB" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#008FA8" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="focal-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lane-violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8250DF" stop-opacity=".085"/>
+      <stop offset="1" stop-color="#8250DF" stop-opacity=".016"/>
+    </linearGradient>
+    <linearGradient id="lane-teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#008FA8" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#008FA8" stop-opacity=".014"/>
+    </linearGradient>
+    <linearGradient id="lane-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#315EFB" stop-opacity=".070"/>
+      <stop offset="1" stop-color="#315EFB" stop-opacity=".012"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="#F8FAFF"/>
+  <text id="txt-literature-positioning-v7-001" data-containment="free" x="28" y="34" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="24.5" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">From quantum coordination to evidence-bounded adoption</text><text id="txt-literature-positioning-v7-002" data-containment="free" x="28" y="59" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Selected literature is organized by modeled layer and decision scope—not by maturity or claimed priority.</text><text id="txt-literature-positioning-v7-003" data-containment="free" x="28" y="92" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="20.9" font-weight="600" font-style="normal" fill="#315EFB" text-anchor="start" letter-spacing="0">A</text><text id="txt-literature-positioning-v7-004" data-containment="free" x="56" y="92" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="20.9" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Scientific landscape · categorical layers</text><text id="txt-literature-positioning-v7-005" data-containment="free" x="638" y="92" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="20.9" font-weight="600" font-style="normal" fill="#315EFB" text-anchor="start" letter-spacing="0">B</text><text id="txt-literature-positioning-v7-006" data-containment="free" x="666" y="92" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="20.9" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Evidence coverage</text><line x1="630" y1="78" x2="630" y2="500" stroke="#D9E2F2" stroke-width="1.15" opacity="1" stroke-linecap="round"/><rect x="36" y="112" width="510" height="78" rx="8" fill="url(#lane-violet)"/><rect x="36" y="207" width="510" height="78" rx="8" fill="url(#lane-teal)"/><rect x="36" y="302" width="510" height="86" rx="8" fill="url(#lane-blue)"/><text id="txt-literature-positioning-v7-007" data-containment="free" x="18" y="246" transform="rotate(-90 18 246)" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" fill="#58677E" text-anchor="middle">modeled layer · categorical</text><g id="asset-literature-positioning-v7-strategic-trust-ledger-43-119" transform="translate(43 119) scale(0.2791666666666667)" opacity="0.7">
+  
+  <defs>
+    <linearGradient id="literature-positioning-v7-strategic-trust-ledger-43-119-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="literature-positioning-v7-strategic-trust-ledger-43-119-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="literature-positioning-v7-strategic-trust-ledger-43-119-evidence-stream">
+    <circle cx="30" cy="54" r="4" fill="#6F79F7"/>
+    <circle cx="30" cy="88" r="4" fill="#008FA8"/>
+    <circle cx="30" cy="122" r="4" fill="#FF3D8D"/>
+    <path d="M36 54C58 54 63 66 78 72M36 88h42M36 122c22 0 27-12 42-18" class="guide"/>
+  </g>
+  <g id="literature-positioning-v7-strategic-trust-ledger-43-119-evidence-ledger">
+    <path d="M79 39h74l10 10v92H79Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <path d="M153 39v10h10" class="fine"/>
+    <path d="M94 65h48M94 86h36M94 107h45M94 128h29" class="guide"/>
+    <circle cx="88" cy="65" r="2.8" fill="#6F79F7"/>
+    <circle cx="88" cy="86" r="2.8" fill="#008FA8"/>
+    <circle cx="88" cy="107" r="2.8" fill="#FF3D8D"/>
+    <circle cx="88" cy="128" r="2.8" fill="#9A72E8"/>
+  </g>
+  <g id="literature-positioning-v7-strategic-trust-ledger-43-119-strategic-branches">
+    <path d="M163 88h22M185 88c8-15 15-22 27-25M185 88c8 15 15 22 27 25" class="trust"/>
+    <circle cx="214" cy="62" r="8" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.55"/>
+    <circle cx="214" cy="114" r="8" fill="#FFFFFF" stroke="#FF3D8D" stroke-width="1.55"/>
+    <path d="M210 62h8M210 114l8 0M214 110v8" class="fine"/>
+  </g>
+  <path d="M170 139c12 4 26 2 36-5" class="caution" stroke-dasharray="2.5 3.5"/>
+</g><g id="asset-literature-positioning-v7-quantum-network-stock-43-214" transform="translate(43 214) scale(0.2791666666666667)" opacity="0.7">
+  
+  <defs>
+    <linearGradient id="literature-positioning-v7-quantum-network-stock-43-214-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="literature-positioning-v7-quantum-network-stock-43-214-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="literature-positioning-v7-quantum-network-stock-43-214-network-topology">
+    <path d="M120 45C85 45 64 65 51 90M120 45c35 0 56 20 69 45" class="network"/>
+    <path d="M116 49C82 51 63 69 56 93M124 49c34 2 53 20 60 44" class="network" opacity=".48"/>
+    <path d="M52 103C83 138 157 138 188 103" class="guide"/>
+    <circle cx="120" cy="45" r="10" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.7"/>
+    <path d="M113 45c4-7 10 7 14 0" class="network"/>
+    <circle cx="48" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="192" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+  </g>
+  <g id="literature-positioning-v7-quantum-network-stock-43-214-pair-memory">
+    <path d="M78 118h84" class="guide"/>
+    <rect x="84" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="110" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".10" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="136" y="110" width="20" height="16" rx="3" fill="none" stroke="#58677E" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M94 110C90 91 98 71 113 54M146 110c4-19-4-39-19-56" class="guide"/>
+  </g>
+  <g id="literature-positioning-v7-quantum-network-stock-43-214-decay">
+    <circle cx="120" cy="148" r="12" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.45"/>
+    <path d="M120 141v8l6 4" class="review"/>
+  </g>
+</g><g id="asset-literature-positioning-v7-objective-circuit-43-309" transform="translate(43 309) scale(0.2791666666666667)" opacity="0.68">
+  
+  <defs>
+    <linearGradient id="literature-positioning-v7-objective-circuit-43-309-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="literature-positioning-v7-objective-circuit-43-309-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="literature-positioning-v7-objective-circuit-43-309-objective-landscape">
+    <path d="M18 128C35 112 45 119 58 96S83 67 103 76" class="guide"/>
+    <path d="M18 143C42 134 53 139 70 118S87 96 105 101" class="guide" opacity=".65"/>
+    <path d="M25 112C43 99 55 103 66 85S86 53 105 62" class="analytical"/>
+    <circle cx="67" cy="84" r="4.2" fill="#315EFB"/>
+    <circle cx="93" cy="62" r="3.2" fill="#6F79F7"/>
+  </g>
+  <path d="M112 91C124 91 129 91 139 91" class="guide"/>
+  <g id="literature-positioning-v7-objective-circuit-43-309-variational-circuit">
+    <path d="M140 55h82M140 91h82M140 127h82" class="fine"/>
+    <circle cx="158" cy="55" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <circle cx="179" cy="91" r="6" fill="#EDF2FF" stroke="#6F79F7" stroke-width="1.5"/>
+    <circle cx="202" cy="127" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <path d="M158 61v70M152 91h12M196 91h12M202 61v70" class="analytical" opacity=".78"/>
+    <circle cx="158" cy="91" r="3.3" fill="#315EFB"/>
+    <circle cx="202" cy="91" r="3.3" fill="#315EFB"/>
+    <path d="M216 48v14M212 55h8M216 84v14M212 91h8M216 120v14M212 127h8" class="guide"/>
+  </g>
+</g><g id="asset-literature-positioning-v7-selective-adoption-553-119" transform="translate(553 119) scale(0.21666666666666667)" opacity="0.58">
+  
+  <defs>
+    <linearGradient id="literature-positioning-v7-selective-adoption-553-119-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="literature-positioning-v7-selective-adoption-553-119-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <ellipse cx="120" cy="89" rx="70" ry="62" fill="url(#literature-positioning-v7-selective-adoption-553-119-soft-halo)"/>
+  <g id="literature-positioning-v7-selective-adoption-553-119-private-sites">
+    <circle cx="42" cy="73" r="23" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35"/>
+    <circle cx="198" cy="73" r="23" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35"/>
+    <circle cx="34" cy="69" r="4" fill="#6F79F7"/>
+    <circle cx="48" cy="61" r="3.2" fill="#58677E"/>
+    <circle cx="50" cy="80" r="5" fill="#315EFB" fill-opacity=".65"/>
+    <path d="M27 87c8-5 22-5 30 0" class="guide"/>
+    <circle cx="190" cy="61" r="4" fill="#00B8D4"/>
+    <circle cx="205" cy="69" r="3.2" fill="#58677E"/>
+    <circle cx="193" cy="82" r="5" fill="#008FA8" fill-opacity=".65"/>
+    <path d="M183 87c8-5 22-5 30 0" class="guide"/>
+  </g>
+  <g id="literature-positioning-v7-selective-adoption-553-119-correlation-field">
+    <path d="M62 72C86 42 105 49 120 66C135 49 154 42 178 72
+             C154 102 135 95 120 78C105 95 86 102 62 72Z"
+          fill="url(#literature-positioning-v7-selective-adoption-553-119-spectral-fade)"/>
+    <path d="M62 72C84 51 101 52 120 72C139 52 156 51 178 72" class="analytical" opacity=".74"/>
+    <path d="M62 77C84 98 101 97 120 77C139 97 156 98 178 77" class="network" opacity=".64"/>
+  </g>
+  <g id="literature-positioning-v7-selective-adoption-553-119-selective-aperture">
+    <path d="M120 55L141 89L120 128L99 89Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.65"/>
+    <path d="M107 86C115 76 125 76 133 86" class="trust"/>
+    <path d="M108 94h24" class="network"/>
+    <circle cx="120" cy="90" r="5.2" fill="#FF3D8D" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <g id="literature-positioning-v7-selective-adoption-553-119-decision-branches">
+    <path d="M120 128v15M120 143c-20 0-32 6-41 17M120 143c20 0 32 6 41 17" class="fine"/>
+    <circle cx="79" cy="160" r="5" fill="#008FA8"/>
+    <path d="M114 160h12" class="guide"/>
+    <circle cx="161" cy="160" r="5" fill="#9A72E8"/>
+  </g>
+</g><text id="txt-literature-positioning-v7-008" data-containment="free" x="118" y="143" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" fill="#0B1636" text-anchor="start"><tspan x="118" dy="0">Strategic trust</tspan><tspan x="118" dy="20.088000000000005">adoption control</tspan></text><text id="txt-literature-positioning-v7-009" data-containment="free" x="118" y="238" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" fill="#0B1636" text-anchor="start"><tspan x="118" dy="0">Physical network</tspan><tspan x="118" dy="20.088000000000005">resource constraints</tspan></text><text id="txt-literature-positioning-v7-010" data-containment="free" x="118" y="333" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" fill="#0B1636" text-anchor="start"><tspan x="118" dy="0">Quantum policy</tspan><tspan x="118" dy="20.088000000000005">coordination</tspan></text><path d="M278 344C350 344 440 344 508 344" fill="none" stroke="#6F79F7" stroke-width="1.55" opacity="0.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M405 249C462 249 508 249 565 249" fill="none" stroke="#008FA8" stroke-width="1.35" opacity="0.72" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M440 154C496 154 535 192 568 238" fill="none" stroke="#8250DF" stroke-width="1.35" opacity="0.72" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M505 344C546 328 566 287 573 260" fill="none" stroke="#6F79F7" stroke-width="1.5" opacity="0.76" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><circle cx="278" cy="344" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-011" data-containment="free" x="278" y="310" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" fill="#0B1636" text-anchor="middle"><tspan x="278" dy="0">Jerbi</tspan><tspan x="278" dy="16.218">2021</tspan></text><circle cx="324" cy="344" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-012" data-containment="free" x="324" y="364" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" fill="#0B1636" text-anchor="middle"><tspan x="324" dy="0">Yun</tspan><tspan x="324" dy="16.218">2022</tspan></text><circle cx="370" cy="344" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-013" data-containment="free" x="370" y="310" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" fill="#0B1636" text-anchor="middle"><tspan x="370" dy="0">Park</tspan><tspan x="370" dy="16.218">2023</tspan></text><circle cx="416" cy="344" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-014" data-containment="free" x="416" y="364" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" fill="#0B1636" text-anchor="middle"><tspan x="416" dy="0">eQMARL</tspan><tspan x="416" dy="16.218">2025</tspan></text><circle cx="462" cy="344" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-015" data-containment="free" x="462" y="310" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" fill="#0B1636" text-anchor="middle"><tspan x="462" dy="0">Gardiner</tspan><tspan x="462" dy="16.218">2026</tspan></text><circle cx="508" cy="344" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-016" data-containment="free" x="508" y="364" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" fill="#0B1636" text-anchor="middle"><tspan x="508" dy="0">Dahia</tspan><tspan x="508" dy="16.218">2026</tspan></text><polygon points="405,243.2 410.8,249 405,254.8 399.2,249" fill="#008FA8" stroke="#F8FAFF" stroke-width="1.25" opacity="1" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-017" data-containment="free" x="405" y="230" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="17.0" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="middle" letter-spacing="0">Wehner / Khatri</text><text id="txt-literature-positioning-v7-018" data-containment="free" x="405" y="272" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">network stack · 2018–21</text><polygon points="440,147.8 446.0,158.9 434.0,158.9" fill="#8250DF" stroke="#F8FAFF" stroke-width="1.25" opacity="1" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-019" data-containment="free" x="425" y="135" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="17.0" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="end" letter-spacing="0">Rabby / Barroso</text><text id="txt-literature-positioning-v7-020" data-containment="free" x="425" y="177" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="end" letter-spacing="0">trust-aware · 2024–25</text><ellipse cx="575" cy="249" rx="43" ry="39" fill="url(#focal-halo)"/><circle cx="575" cy="249" r="10.0" fill="#FF3D8D" stroke="#F8FAFF" stroke-width="2.0" opacity="1"/><circle cx="575" cy="249" r="3.5" fill="#F8FAFF" stroke="#F8FAFF" stroke-width="0" opacity="1"/><text id="txt-literature-positioning-v7-021" data-containment="free" x="622" y="196" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="17.0" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="end" letter-spacing="0">Q-CoTrust</text><path d="M205 410H600" fill="none" stroke="#58677E" stroke-width="1.05" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><text id="txt-literature-positioning-v7-022" data-containment="free" x="205" y="435" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">policy representation</text><text id="txt-literature-positioning-v7-023" data-containment="free" x="598" y="435" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="end" letter-spacing="0">selective adoption</text><text id="txt-literature-positioning-v7-024" data-containment="free" x="402" y="460" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">decision scope · interpretive</text><text id="txt-literature-positioning-v7-025" data-containment="free" x="640" y="119" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Coverage within this selected set</text><text id="txt-literature-positioning-v7-026" data-containment="free" x="640" y="149" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Study line</text><text id="txt-literature-positioning-v7-027" data-containment="free" x="780" y="149" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">A</text><line x1="780" y1="158" x2="780" y2="392" stroke="#D9E2F2" stroke-width="0.75" opacity="0.72" stroke-linecap="round"/><text id="txt-literature-positioning-v7-028" data-containment="free" x="807" y="149" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">E</text><line x1="807" y1="158" x2="807" y2="392" stroke="#D9E2F2" stroke-width="0.75" opacity="0.72" stroke-linecap="round"/><text id="txt-literature-positioning-v7-029" data-containment="free" x="834" y="149" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">I</text><line x1="834" y1="158" x2="834" y2="392" stroke="#D9E2F2" stroke-width="0.75" opacity="0.72" stroke-linecap="round"/><text id="txt-literature-positioning-v7-030" data-containment="free" x="861" y="149" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">T</text><line x1="861" y1="158" x2="861" y2="392" stroke="#D9E2F2" stroke-width="0.75" opacity="0.72" stroke-linecap="round"/><text id="txt-literature-positioning-v7-031" data-containment="free" x="888" y="149" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="18.6" font-weight="600" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">B</text><line x1="888" y1="158" x2="888" y2="392" stroke="#D9E2F2" stroke-width="0.75" opacity="0.72" stroke-linecap="round"/><rect id="figure1-row-focus" x="636" y="362" width="261" height="35" fill="#315EFB" fill-opacity=".055"/><text id="txt-literature-positioning-v7-032" data-containment="free" x="640" y="182" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Quantum policies</text><line x1="640" y1="192" x2="896" y2="192" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><circle cx="780" cy="177" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><line x1="803.3" y1="177" x2="810.7" y2="177" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="830.3" y1="177" x2="837.7" y2="177" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="857.3" y1="177" x2="864.7" y2="177" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="884.3" y1="177" x2="891.7" y2="177" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><text id="txt-literature-positioning-v7-033" data-containment="free" x="640" y="216" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">QMARL / QMACN</text><line x1="640" y1="226" x2="896" y2="226" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><circle cx="780" cy="211" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="807" cy="211" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M807 206.7A4.3 4.3 0 0 0 807 215.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><line x1="830.3" y1="211" x2="837.7" y2="211" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="857.3" y1="211" x2="864.7" y2="211" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="884.3" y1="211" x2="891.7" y2="211" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><text id="txt-literature-positioning-v7-034" data-containment="free" x="640" y="250" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">eQMARL</text><line x1="640" y1="260" x2="896" y2="260" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><circle cx="780" cy="245" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="807" cy="245" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="834" cy="245" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M834 240.7A4.3 4.3 0 0 0 834 249.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><line x1="857.3" y1="245" x2="864.7" y2="245" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="884.3" y1="245" x2="891.7" y2="245" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><text id="txt-literature-positioning-v7-035" data-containment="free" x="640" y="284" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Entangled MARL</text><line x1="640" y1="294" x2="896" y2="294" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><circle cx="780" cy="279" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="807" cy="279" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><line x1="830.3" y1="279" x2="837.7" y2="279" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="857.3" y1="279" x2="864.7" y2="279" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><circle cx="888" cy="279" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M888 274.7A4.3 4.3 0 0 0 888 283.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-036" data-containment="free" x="640" y="318" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Quantum networks</text><line x1="640" y1="328" x2="896" y2="328" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><line x1="776.3" y1="313" x2="783.7" y2="313" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><circle cx="807" cy="313" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M807 308.7A4.3 4.3 0 0 0 807 317.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><circle cx="834" cy="313" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><line x1="857.3" y1="313" x2="864.7" y2="313" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><circle cx="888" cy="313" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M888 308.7A4.3 4.3 0 0 0 888 317.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-037" data-containment="free" x="640" y="352" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Trust-aware MARL</text><line x1="640" y1="362" x2="896" y2="362" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><circle cx="780" cy="347" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M780 342.7A4.3 4.3 0 0 0 780 351.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><line x1="803.3" y1="347" x2="810.7" y2="347" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><line x1="830.3" y1="347" x2="837.7" y2="347" stroke="#D9E2F2" stroke-width="1.1" opacity="1" stroke-linecap="round"/><circle cx="861" cy="347" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="888" cy="347" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M888 342.7A4.3 4.3 0 0 0 888 351.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-038" data-container="figure1-row-focus" data-padding="0" x="640" y="386" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="17.0" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Q-CoTrust</text><line x1="640" y1="396" x2="896" y2="396" stroke="#D9E2F2" stroke-width="0.65" opacity="0.68" stroke-linecap="round"/><circle cx="780" cy="381" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="807" cy="381" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="834" cy="381" r="4.3" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.2" opacity="1"/><path d="M834 376.7A4.3 4.3 0 0 0 834 385.3Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><circle cx="861" cy="381" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="888" cy="381" r="4.2" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><circle cx="644" cy="421" r="4.0" fill="#315EFB" stroke="#315EFB" stroke-width="0.8" opacity="1"/><text id="txt-literature-positioning-v7-039" data-containment="free" x="654" y="426" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">explicit</text><circle cx="718" cy="421" r="4.1" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.15" opacity="1"/><path d="M718 416.9A4.1 4.1 0 0 0 718 425.1Z" fill="#008FA8" stroke="none" stroke-width="0" opacity="0.48" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-040" data-containment="free" x="728" y="426" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">partial</text><line x1="792" y1="421" x2="800" y2="421" stroke="#D9E2F2" stroke-width="1.2" opacity="1" stroke-linecap="round"/><text id="txt-literature-positioning-v7-041" data-containment="free" x="809" y="426" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">not evaluated</text><text id="txt-literature-positioning-v7-042" data-containment="free" x="640" y="455" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">A policy · E entanglement · I pair stock</text><text id="txt-literature-positioning-v7-043" data-containment="free" x="640" y="476" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">T trust gate · B boundary audit</text><line x1="36" y1="480" x2="600" y2="480" stroke="#D9E2F2" stroke-width="0.8" opacity="0.82" stroke-linecap="round"/><circle cx="50" cy="503" r="5.0" fill="#315EFB" stroke="#F8FAFF" stroke-width="1.35" opacity="1"/><text id="txt-literature-positioning-v7-044" data-containment="free" x="63" y="508" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">quantum policy / QMARL</text><polygon points="248,497.2 253.8,503 248,508.8 242.2,503" fill="#008FA8" stroke="#F8FAFF" stroke-width="1.25" opacity="1" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-045" data-containment="free" x="261" y="508" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">physical network</text><polygon points="399,496.8 405.0,507.9 393.0,507.9" fill="#8250DF" stroke="#F8FAFF" stroke-width="1.25" opacity="1" stroke-linejoin="round"/><text id="txt-literature-positioning-v7-046" data-containment="free" x="412" y="508" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">strategic trust</text><circle cx="529" cy="503" r="10.0" fill="#FF3D8D" stroke="#F8FAFF" stroke-width="2.0" opacity="1"/><circle cx="529" cy="503" r="3.5" fill="#F8FAFF" stroke="#F8FAFF" stroke-width="0" opacity="1"/><text id="txt-literature-positioning-v7-047" data-containment="free" x="547" y="508" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Q-CoTrust</text><text id="txt-literature-positioning-v7-048" data-containment="free" x="600" y="539" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="15.9" font-weight="400" font-style="italic" fill="#58677E" text-anchor="end" letter-spacing="0">Layers are categorical; horizontal distances are interpretive.</text>
+</svg>

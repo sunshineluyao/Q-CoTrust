@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Quantum-network pair source, links, memory stock, and decay</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="network-topology">
+    <path d="M120 45C85 45 64 65 51 90M120 45c35 0 56 20 69 45" class="network"/>
+    <path d="M116 49C82 51 63 69 56 93M124 49c34 2 53 20 60 44" class="network" opacity=".48"/>
+    <path d="M52 103C83 138 157 138 188 103" class="guide"/>
+    <circle cx="120" cy="45" r="10" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.7"/>
+    <path d="M113 45c4-7 10 7 14 0" class="network"/>
+    <circle cx="48" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="192" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+  </g>
+  <g id="pair-memory">
+    <path d="M78 118h84" class="guide"/>
+    <rect x="84" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="110" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".10" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="136" y="110" width="20" height="16" rx="3" fill="none" stroke="#58677E" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M94 110C90 91 98 71 113 54M146 110c4-19-4-39-19-56" class="guide"/>
+  </g>
+  <g id="decay">
+    <circle cx="120" cy="148" r="12" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.45"/>
+    <path d="M120 141v8l6 4" class="review"/>
+  </g>
+</svg>

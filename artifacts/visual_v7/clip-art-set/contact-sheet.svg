@@ -1,0 +1,501 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="870" viewBox="0 0 1000 870"><rect width="1000" height="870" fill="#F8FAFF"/><text x="42" y="40" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="21" font-weight="600" fill="#0B1636">Q-CoTrust semantic vector family</text><text x="42" y="64" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.5" fill="#58677E">Editorial-technical vector micro-scenes • live labels remain outside the art • no empirical values encoded</text><g transform="translate(43 90) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-selective-adoption-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-selective-adoption-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <ellipse cx="120" cy="89" rx="70" ry="62" fill="url(#sheet-selective-adoption-soft-halo)"/>
+  <g id="sheet-selective-adoption-private-sites">
+    <circle cx="42" cy="73" r="23" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35"/>
+    <circle cx="198" cy="73" r="23" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35"/>
+    <circle cx="34" cy="69" r="4" fill="#6F79F7"/>
+    <circle cx="48" cy="61" r="3.2" fill="#58677E"/>
+    <circle cx="50" cy="80" r="5" fill="#315EFB" fill-opacity=".65"/>
+    <path d="M27 87c8-5 22-5 30 0" class="guide"/>
+    <circle cx="190" cy="61" r="4" fill="#00B8D4"/>
+    <circle cx="205" cy="69" r="3.2" fill="#58677E"/>
+    <circle cx="193" cy="82" r="5" fill="#008FA8" fill-opacity=".65"/>
+    <path d="M183 87c8-5 22-5 30 0" class="guide"/>
+  </g>
+  <g id="sheet-selective-adoption-correlation-field">
+    <path d="M62 72C86 42 105 49 120 66C135 49 154 42 178 72
+             C154 102 135 95 120 78C105 95 86 102 62 72Z"
+          fill="url(#sheet-selective-adoption-spectral-fade)"/>
+    <path d="M62 72C84 51 101 52 120 72C139 52 156 51 178 72" class="analytical" opacity=".74"/>
+    <path d="M62 77C84 98 101 97 120 77C139 97 156 98 178 77" class="network" opacity=".64"/>
+  </g>
+  <g id="sheet-selective-adoption-selective-aperture">
+    <path d="M120 55L141 89L120 128L99 89Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.65"/>
+    <path d="M107 86C115 76 125 76 133 86" class="trust"/>
+    <path d="M108 94h24" class="network"/>
+    <circle cx="120" cy="90" r="5.2" fill="#FF3D8D" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <g id="sheet-selective-adoption-decision-branches">
+    <path d="M120 128v15M120 143c-20 0-32 6-41 17M120 143c20 0 32 6 41 17" class="fine"/>
+    <circle cx="79" cy="160" r="5" fill="#008FA8"/>
+    <path d="M114 160h12" class="guide"/>
+    <circle cx="161" cy="160" r="5" fill="#9A72E8"/>
+  </g>
+</g><text x="141" y="256" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">selective adoption</text><text x="141" y="274" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(283 90) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-objective-circuit-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-objective-circuit-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-objective-circuit-objective-landscape">
+    <path d="M18 128C35 112 45 119 58 96S83 67 103 76" class="guide"/>
+    <path d="M18 143C42 134 53 139 70 118S87 96 105 101" class="guide" opacity=".65"/>
+    <path d="M25 112C43 99 55 103 66 85S86 53 105 62" class="analytical"/>
+    <circle cx="67" cy="84" r="4.2" fill="#315EFB"/>
+    <circle cx="93" cy="62" r="3.2" fill="#6F79F7"/>
+  </g>
+  <path d="M112 91C124 91 129 91 139 91" class="guide"/>
+  <g id="sheet-objective-circuit-variational-circuit">
+    <path d="M140 55h82M140 91h82M140 127h82" class="fine"/>
+    <circle cx="158" cy="55" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <circle cx="179" cy="91" r="6" fill="#EDF2FF" stroke="#6F79F7" stroke-width="1.5"/>
+    <circle cx="202" cy="127" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <path d="M158 61v70M152 91h12M196 91h12M202 61v70" class="analytical" opacity=".78"/>
+    <circle cx="158" cy="91" r="3.3" fill="#315EFB"/>
+    <circle cx="202" cy="91" r="3.3" fill="#315EFB"/>
+    <path d="M216 48v14M212 55h8M216 84v14M212 91h8M216 120v14M212 127h8" class="guide"/>
+  </g>
+</g><text x="381" y="256" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">objective circuit</text><text x="381" y="274" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(523 90) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-entangled-agents-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-entangled-agents-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <ellipse cx="120" cy="91" rx="88" ry="42" fill="url(#sheet-entangled-agents-spectral-fade)" opacity=".75"/>
+  <g id="sheet-entangled-agents-agents">
+    <circle cx="61" cy="91" r="24" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="179" cy="91" r="24" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="61" cy="82" r="5" fill="#6F79F7"/>
+    <path d="M47 101c7-8 21-8 28 0" class="ink"/>
+    <circle cx="179" cy="82" r="5" fill="#00B8D4"/>
+    <path d="M165 101c7-8 21-8 28 0" class="ink"/>
+  </g>
+  <g id="sheet-entangled-agents-paired-correlation">
+    <path d="M84 82C105 61 135 61 156 82" class="analytical"/>
+    <path d="M84 100C105 121 135 121 156 100" class="network"/>
+    <circle cx="120" cy="70" r="4" fill="#315EFB"/>
+    <circle cx="120" cy="112" r="4" fill="#008FA8"/>
+    <path d="M120 74v34" class="guide" stroke-dasharray="2.5 4"/>
+  </g>
+  <g id="sheet-entangled-agents-private-observations">
+    <circle cx="31" cy="50" r="3.6" fill="#58677E"/>
+    <circle cx="47" cy="43" r="5" fill="#6F79F7" fill-opacity=".72"/>
+    <path d="M45 53l9 17" class="guide"/>
+    <circle cx="209" cy="50" r="3.6" fill="#58677E"/>
+    <circle cx="193" cy="43" r="5" fill="#00B8D4" fill-opacity=".72"/>
+    <path d="M195 53l-9 17" class="guide"/>
+  </g>
+</g><text x="621" y="256" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">entangled agents</text><text x="621" y="274" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(763 90) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-quantum-network-stock-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-quantum-network-stock-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-quantum-network-stock-network-topology">
+    <path d="M120 45C85 45 64 65 51 90M120 45c35 0 56 20 69 45" class="network"/>
+    <path d="M116 49C82 51 63 69 56 93M124 49c34 2 53 20 60 44" class="network" opacity=".48"/>
+    <path d="M52 103C83 138 157 138 188 103" class="guide"/>
+    <circle cx="120" cy="45" r="10" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.7"/>
+    <path d="M113 45c4-7 10 7 14 0" class="network"/>
+    <circle cx="48" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="192" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+  </g>
+  <g id="sheet-quantum-network-stock-pair-memory">
+    <path d="M78 118h84" class="guide"/>
+    <rect x="84" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="110" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".10" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="136" y="110" width="20" height="16" rx="3" fill="none" stroke="#58677E" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M94 110C90 91 98 71 113 54M146 110c4-19-4-39-19-56" class="guide"/>
+  </g>
+  <g id="sheet-quantum-network-stock-decay">
+    <circle cx="120" cy="148" r="12" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.45"/>
+    <path d="M120 141v8l6 4" class="review"/>
+  </g>
+</g><text x="861" y="256" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">quantum network stock</text><text x="861" y="274" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(43 335) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-strategic-trust-ledger-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-strategic-trust-ledger-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-strategic-trust-ledger-evidence-stream">
+    <circle cx="30" cy="54" r="4" fill="#6F79F7"/>
+    <circle cx="30" cy="88" r="4" fill="#008FA8"/>
+    <circle cx="30" cy="122" r="4" fill="#FF3D8D"/>
+    <path d="M36 54C58 54 63 66 78 72M36 88h42M36 122c22 0 27-12 42-18" class="guide"/>
+  </g>
+  <g id="sheet-strategic-trust-ledger-evidence-ledger">
+    <path d="M79 39h74l10 10v92H79Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <path d="M153 39v10h10" class="fine"/>
+    <path d="M94 65h48M94 86h36M94 107h45M94 128h29" class="guide"/>
+    <circle cx="88" cy="65" r="2.8" fill="#6F79F7"/>
+    <circle cx="88" cy="86" r="2.8" fill="#008FA8"/>
+    <circle cx="88" cy="107" r="2.8" fill="#FF3D8D"/>
+    <circle cx="88" cy="128" r="2.8" fill="#9A72E8"/>
+  </g>
+  <g id="sheet-strategic-trust-ledger-strategic-branches">
+    <path d="M163 88h22M185 88c8-15 15-22 27-25M185 88c8 15 15 22 27 25" class="trust"/>
+    <circle cx="214" cy="62" r="8" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.55"/>
+    <circle cx="214" cy="114" r="8" fill="#FFFFFF" stroke="#FF3D8D" stroke-width="1.55"/>
+    <path d="M210 62h8M210 114l8 0M214 110v8" class="fine"/>
+  </g>
+  <path d="M170 139c12 4 26 2 36-5" class="caution" stroke-dasharray="2.5 3.5"/>
+</g><text x="141" y="501" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">strategic trust ledger</text><text x="141" y="519" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">hypothesis</text><g transform="translate(283 335) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-abstention-gate-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-abstention-gate-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-abstention-gate-incoming-evidence">
+    <path d="M22 90h63" class="guide"/>
+    <circle cx="33" cy="90" r="5" fill="#6F79F7"/>
+    <circle cx="53" cy="90" r="4" fill="#00B8D4"/>
+    <circle cx="71" cy="90" r="3" fill="#58677E"/>
+  </g>
+  <g id="sheet-abstention-gate-confidence-aperture">
+    <path d="M85 58L126 90L85 122" class="trust"/>
+    <path d="M91 68C111 76 111 104 91 112" fill="#8250DF" fill-opacity=".09" stroke="none"/>
+    <circle cx="104" cy="90" r="5" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.55"/>
+  </g>
+  <g id="sheet-abstention-gate-decision-branches">
+    <path d="M126 90h20M146 90c12-22 25-33 45-38M146 90h45M146 90c12 22 25 33 45 38" class="fine"/>
+    <circle cx="198" cy="50" r="9" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.5"/>
+    <path d="M192 50h11M199 45l5 5-5 5" class="network"/>
+    <circle cx="198" cy="90" r="9" fill="#EDF2FF" stroke="#58677E" stroke-width="1.4"/>
+    <path d="M193 90h10" class="guide"/>
+    <circle cx="198" cy="130" r="9" fill="#9A72E8" fill-opacity=".14" stroke="#9A72E8" stroke-width="1.5"/>
+    <circle cx="198" cy="127" r="2.8" fill="#9A72E8"/>
+    <path d="M192 136c3-5 9-5 12 0" class="review"/>
+  </g>
+</g><text x="381" y="501" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">abstention gate</text><text x="381" y="519" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(523 335) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-institutional-review-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-institutional-review-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-institutional-review-distributed-claims">
+    <circle cx="38" cy="58" r="7" fill="#6F79F7" fill-opacity=".18" stroke="#6F79F7" stroke-width="1.4"/>
+    <circle cx="38" cy="122" r="7" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.4"/>
+    <path d="M46 58C75 58 79 76 101 83M46 122c29 0 33-18 55-25" class="guide"/>
+  </g>
+  <g id="sheet-institutional-review-review-checkpoint">
+    <circle cx="120" cy="90" r="36" fill="#9A72E8" fill-opacity=".08" stroke="#9A72E8" stroke-width="1.25"/>
+    <circle cx="120" cy="79" r="7" fill="#9A72E8"/>
+    <path d="M104 105c8-12 24-12 32 0" class="review"/>
+    <path d="M94 90h-9M146 90h9" class="guide"/>
+    <path d="M108 117c8 5 16 5 24 0" class="guide"/>
+  </g>
+  <g id="sheet-institutional-review-auditable-outcome">
+    <path d="M156 90h28" class="guide"/>
+    <circle cx="199" cy="90" r="18" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.4"/>
+    <path d="M189 84h20M189 91h15M189 98h18" class="network"/>
+    <path d="M185 120h28M190 127h18" class="guide"/>
+  </g>
+</g><text x="621" y="501" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">institutional review</text><text x="621" y="519" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(763 335) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-evidence-horizon-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-evidence-horizon-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-evidence-horizon-established-region">
+    <path d="M18 118C55 102 88 103 119 116" fill="none" stroke="#315EFB" stroke-width="2.05"/>
+    <path d="M18 126C55 110 88 111 119 124L119 145H18Z" fill="#315EFB" fill-opacity=".07"/>
+    <circle cx="36" cy="112" r="4" fill="#315EFB"/>
+    <circle cx="69" cy="105" r="4" fill="#6F79F7"/>
+    <circle cx="101" cy="112" r="4" fill="#008FA8"/>
+  </g>
+  <g id="sheet-evidence-horizon-scope-boundary">
+    <path d="M120 35v112" stroke="#0B1636" stroke-width="1.2" stroke-dasharray="2.5 4" opacity=".65"/>
+    <circle cx="120" cy="116" r="5" fill="#FFFFFF" stroke="#0B1636" stroke-width="1.4"/>
+  </g>
+  <g id="sheet-evidence-horizon-open-horizon">
+    <path d="M121 116C148 88 176 68 222 64" class="guide" stroke-dasharray="4 5"/>
+    <path d="M121 124C153 113 182 109 222 111" class="guide" stroke-dasharray="4 5"/>
+    <path d="M121 132C151 139 182 147 222 144" class="guide" stroke-dasharray="4 5"/>
+    <circle cx="156" cy="88" r="5" fill="#FFFFFF" stroke="#00B8D4" stroke-width="1.3"/>
+    <circle cx="187" cy="70" r="5" fill="#FFFFFF" stroke="#FF3D8D" stroke-width="1.3"/>
+    <circle cx="164" cy="116" r="5" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.3"/>
+    <circle cx="197" cy="112" r="5" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.3"/>
+    <circle cx="164" cy="142" r="5" fill="#FFFFFF" stroke="#58677E" stroke-width="1.3"/>
+    <circle cx="207" cy="144" r="5" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.3"/>
+  </g>
+</g><text x="861" y="501" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">evidence horizon</text><text x="861" y="519" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(43 580) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-adapter-global-team-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-adapter-global-team-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-adapter-global-team-institutions">
+    <path d="M25 126V62L62 42L99 62v64" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M141 126V62l37-20 37 20v64" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M39 75h9m8 0h9m8 0h9M39 91h9m8 0h9m8 0h9M155 75h9m8 0h9m8 0h9M155 91h9m8 0h9m8 0h9" class="analytical"/>
+  </g>
+  <g id="sheet-adapter-global-team-shared-record">
+    <rect x="94" y="96" width="52" height="38" rx="6" fill="#FFFFFF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M105 108h30M105 116h22M105 124h26" class="guide"/>
+    <path d="M78 101C94 82 109 77 120 77c11 0 26 5 42 24" class="network"/>
+    <circle cx="78" cy="101" r="5" fill="#315EFB"/>
+    <circle cx="162" cy="101" r="5" fill="#00B8D4"/>
+  </g>
+  <path d="M62 42C92 24 148 24 178 42" class="guide" stroke-dasharray="4 5"/>
+  <circle cx="120" cy="28" r="7" fill="#FF3D8D" fill-opacity=".16" stroke="#FF3D8D" stroke-width="1.5"/>
+  <path d="M116 28h8M120 24v8" class="caution"/>
+  
+</g><text x="141" y="746" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">adapter global team</text><text x="141" y="764" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(283 580) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-adapter-claim-verify-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-adapter-claim-verify-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-adapter-claim-verify-records">
+    <path d="M28 42h78l12 12v86H28Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M106 42v12h12M44 67h52M44 83h43M44 99h50M44 115h34" class="guide"/>
+    <circle cx="38" cy="67" r="3" fill="#315EFB"/><circle cx="38" cy="83" r="3" fill="#00B8D4"/><circle cx="38" cy="99" r="3" fill="#FF3D8D"/>
+  </g>
+  <g id="sheet-adapter-claim-verify-comparison-lens">
+    <circle cx="144" cy="92" r="30" fill="#FFFFFF" stroke="#8250DF" stroke-width="2"/>
+    <path d="M166 114l29 29" class="trust"/>
+    <path d="M127 83h35M127 94h22M127 105h31" class="guide"/>
+    <circle cx="155" cy="94" r="5" fill="#FF3D8D" fill-opacity=".18" stroke="#FF3D8D" stroke-width="1.4"/>
+  </g>
+  <g id="sheet-adapter-claim-verify-evidence-branches">
+    <path d="M186 67c15-12 22-17 35-18M186 117c15 12 22 17 35 18" class="network"/>
+    <circle cx="222" cy="48" r="7" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.4"/>
+    <circle cx="222" cy="136" r="7" fill="#FF3D8D" fill-opacity=".16" stroke="#FF3D8D" stroke-width="1.4"/>
+  </g>
+  
+</g><text x="381" y="746" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">adapter claim verify</text><text x="381" y="764" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text><g transform="translate(523 580) scale(.82)">
+  
+  <defs>
+    <linearGradient id="sheet-adapter-public-response-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="sheet-adapter-public-response-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="sheet-adapter-public-response-event-field">
+    <circle cx="120" cy="86" r="25" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <circle cx="120" cy="86" r="7" fill="#FF3D8D"/>
+    <path d="M120 52V35M120 120v17M86 86H69M154 86h17M96 62L84 50M144 62l12-12" class="caution"/>
+  </g>
+  <g id="sheet-adapter-public-response-distributed-response">
+    <path d="M99 69C78 48 60 42 38 44M96 104C73 120 57 129 36 136M141 69c21-21 39-27 61-25M144 104c23 16 39 25 60 32" class="network"/>
+    <circle cx="34" cy="43" r="11" fill="#FFFFFF" stroke="#315EFB" stroke-width="1.55"/>
+    <circle cx="32" cy="139" r="11" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.55"/>
+    <circle cx="206" cy="43" r="11" fill="#FFFFFF" stroke="#00B8D4" stroke-width="1.55"/>
+    <circle cx="208" cy="139" r="11" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.55"/>
+    <circle cx="34" cy="43" r="3" fill="#315EFB"/><circle cx="32" cy="139" r="3" fill="#8250DF"/><circle cx="206" cy="43" r="3" fill="#00B8D4"/><circle cx="208" cy="139" r="3" fill="#008FA8"/>
+  </g>
+  <path d="M92 148C108 157 132 157 148 148" class="guide" stroke-dasharray="4 5"/>
+  
+</g><text x="621" y="746" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13" font-weight="600" fill="#0B1636" text-anchor="middle">adapter public response</text><text x="621" y="764" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="10.5" fill="#58677E" text-anchor="middle">conceptual mechanism</text></svg>

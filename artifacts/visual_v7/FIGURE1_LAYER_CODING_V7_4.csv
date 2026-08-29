@@ -1,0 +1,10 @@
+display_label,year_or_range,modeled_layer,marker,color_hex,scope_note,evidence_status
+Jerbi,2021,quantum policy / QMARL,circle,#315EFB,policy representation,selected interpretive synthesis
+Yun,2022,quantum policy / QMARL,circle,#315EFB,policy representation,selected interpretive synthesis
+Park,2023,quantum policy / QMARL,circle,#315EFB,coordination,selected interpretive synthesis
+DeRieux and Saad (eQMARL),2025,quantum policy / QMARL,circle,#315EFB,coordination,selected interpretive synthesis
+Gardiner et al.,2026,quantum policy / QMARL,circle,#315EFB,coordination,selected interpretive synthesis
+Dahia and Szabo,2026,quantum policy / QMARL,circle,#315EFB,coordination,selected interpretive synthesis
+Wehner and Khatri,2018–2021,physical network / resource constraints,diamond,#008FA8,resource modeling,selected interpretive synthesis
+Rabby and Barroso,2024–2025,strategic trust / adoption control,triangle,#8250DF,trust-aware control,selected interpretive synthesis
+Q-CoTrust,current work,cross-layer adoption boundary,ring,#FF3D8D,selective adoption,focal contribution

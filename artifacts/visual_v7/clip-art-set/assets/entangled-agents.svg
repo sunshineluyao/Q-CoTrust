@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Two distributed agents linked by an entangled correlation field</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <ellipse cx="120" cy="91" rx="88" ry="42" fill="url(#spectral-fade)" opacity=".75"/>
+  <g id="agents">
+    <circle cx="61" cy="91" r="24" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="179" cy="91" r="24" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="61" cy="82" r="5" fill="#6F79F7"/>
+    <path d="M47 101c7-8 21-8 28 0" class="ink"/>
+    <circle cx="179" cy="82" r="5" fill="#00B8D4"/>
+    <path d="M165 101c7-8 21-8 28 0" class="ink"/>
+  </g>
+  <g id="paired-correlation">
+    <path d="M84 82C105 61 135 61 156 82" class="analytical"/>
+    <path d="M84 100C105 121 135 121 156 100" class="network"/>
+    <circle cx="120" cy="70" r="4" fill="#315EFB"/>
+    <circle cx="120" cy="112" r="4" fill="#008FA8"/>
+    <path d="M120 74v34" class="guide" stroke-dasharray="2.5 4"/>
+  </g>
+  <g id="private-observations">
+    <circle cx="31" cy="50" r="3.6" fill="#58677E"/>
+    <circle cx="47" cy="43" r="5" fill="#6F79F7" fill-opacity=".72"/>
+    <path d="M45 53l9 17" class="guide"/>
+    <circle cx="209" cy="50" r="3.6" fill="#58677E"/>
+    <circle cx="193" cy="43" r="5" fill="#00B8D4" fill-opacity=".72"/>
+    <path d="M195 53l-9 17" class="guide"/>
+  </g>
+</svg>

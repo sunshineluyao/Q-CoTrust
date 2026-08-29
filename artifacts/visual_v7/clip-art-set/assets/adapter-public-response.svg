@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Public-interest response coordinated across distributed local actors</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="event-field">
+    <circle cx="120" cy="86" r="25" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <circle cx="120" cy="86" r="7" fill="#FF3D8D"/>
+    <path d="M120 52V35M120 120v17M86 86H69M154 86h17M96 62L84 50M144 62l12-12" class="caution"/>
+  </g>
+  <g id="distributed-response">
+    <path d="M99 69C78 48 60 42 38 44M96 104C73 120 57 129 36 136M141 69c21-21 39-27 61-25M144 104c23 16 39 25 60 32" class="network"/>
+    <circle cx="34" cy="43" r="11" fill="#FFFFFF" stroke="#315EFB" stroke-width="1.55"/>
+    <circle cx="32" cy="139" r="11" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.55"/>
+    <circle cx="206" cy="43" r="11" fill="#FFFFFF" stroke="#00B8D4" stroke-width="1.55"/>
+    <circle cx="208" cy="139" r="11" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.55"/>
+    <circle cx="34" cy="43" r="3" fill="#315EFB"/><circle cx="32" cy="139" r="3" fill="#8250DF"/><circle cx="206" cy="43" r="3" fill="#00B8D4"/><circle cx="208" cy="139" r="3" fill="#008FA8"/>
+  </g>
+  <path d="M92 148C108 157 132 157 148 148" class="guide" stroke-dasharray="4 5"/>
+  
+</svg>

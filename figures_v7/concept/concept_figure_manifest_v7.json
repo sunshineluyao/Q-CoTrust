@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "design_system": "artifacts/visual_v7/FIGURE_DESIGN_SYSTEM_V7.md",
+  "clip_art_manifest": "artifacts/visual_v7/clip-art-set/clip-art-manifest.json",
+  "figures": [
+    {
+      "id": "fig_literature_positioning_v7",
+      "purpose": "Categorical selected-literature landscape and evidence-coverage boundary",
+      "source": "Anonymous manuscript, verified primary citations, and V7 claim ledger",
+      "evidence_boundary": "Conceptual composition; no unreported empirical value is encoded",
+      "files": {
+        "svg": "figures_v7/concept/fig_literature_positioning_v7.svg",
+        "pdf": "figures_v7/concept/fig_literature_positioning_v7.pdf",
+        "png": "figures_v7/concept/fig_literature_positioning_v7.png",
+        "svg_sha256": "8591efabf088e4e622371e4bdce90a9847ea8fdf63e643667f1411d5701c4456",
+        "pdf_sha256": "4767796aee531820a738d62423d3b2dca1cb587d8a7ea0f4ec1a67f33bb4e03a"
+      }
+    },
+    {
+      "id": "fig_general_framework_v7",
+      "purpose": "Role-separated mechanism and selective outcomes",
+      "source": "Anonymous manuscript, verified primary citations, and V7 claim ledger",
+      "evidence_boundary": "Conceptual composition; no unreported empirical value is encoded",
+      "files": {
+        "svg": "figures_v7/concept/fig_general_framework_v7.svg",
+        "pdf": "figures_v7/concept/fig_general_framework_v7.pdf",
+        "png": "figures_v7/concept/fig_general_framework_v7.png",
+        "svg_sha256": "f82466b6ea1021262daf6268581ffbed140200461bbb3dd330343b1c689c9440",
+        "pdf_sha256": "9d82b77b02ce75a277c98aea5e63e81ee8368e49bd7c3fbcdbc2ea072e99bff1"
+      }
+    },
+    {
+      "id": "fig_evidence_open_questions_v7",
+      "purpose": "Current evidence versus external validation horizon",
+      "source": "Anonymous manuscript, verified primary citations, and V7 claim ledger",
+      "evidence_boundary": "Conceptual composition; no unreported empirical value is encoded",
+      "files": {
+        "svg": "figures_v7/concept/fig_evidence_open_questions_v7.svg",
+        "pdf": "figures_v7/concept/fig_evidence_open_questions_v7.pdf",
+        "png": "figures_v7/concept/fig_evidence_open_questions_v7.png",
+        "svg_sha256": "d038d60c855c602f09ffad204512f90f3d10f5bb7753dd1372fd97c0fcd84a04",
+        "pdf_sha256": "4eba36fd88fa6609fbc560bda6721fc64664234d71174630aff3e6f5a61b2d35"
+      }
+    }
+  ]
+}

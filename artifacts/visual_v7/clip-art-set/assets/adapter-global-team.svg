@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Cross-institution work with private local records and a shared auditable task</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="institutions">
+    <path d="M25 126V62L62 42L99 62v64" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M141 126V62l37-20 37 20v64" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M39 75h9m8 0h9m8 0h9M39 91h9m8 0h9m8 0h9M155 75h9m8 0h9m8 0h9M155 91h9m8 0h9m8 0h9" class="analytical"/>
+  </g>
+  <g id="shared-record">
+    <rect x="94" y="96" width="52" height="38" rx="6" fill="#FFFFFF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M105 108h30M105 116h22M105 124h26" class="guide"/>
+    <path d="M78 101C94 82 109 77 120 77c11 0 26 5 42 24" class="network"/>
+    <circle cx="78" cy="101" r="5" fill="#315EFB"/>
+    <circle cx="162" cy="101" r="5" fill="#00B8D4"/>
+  </g>
+  <path d="M62 42C92 24 148 24 178 42" class="guide" stroke-dasharray="4 5"/>
+  <circle cx="120" cy="28" r="7" fill="#FF3D8D" fill-opacity=".16" stroke="#FF3D8D" stroke-width="1.5"/>
+  <path d="M116 28h8M120 24v8" class="caution"/>
+  
+</svg>

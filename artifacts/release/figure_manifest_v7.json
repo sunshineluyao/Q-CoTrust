@@ -1,0 +1,511 @@
+{
+  "manifest_version": "7.5",
+  "interdisciplinary_revision_contract": {
+    "paper_framing": "cooperative AI and responsible technology adoption",
+    "quantitative_evidence_changed": true,
+    "figure_geometry_changed": true,
+    "interpretation_boundary": "normalized synthetic scenario utility is not stakeholder welfare, field benefit, or social trust"
+  },
+  "literature_axis_revision": {
+    "vertical_encoding": "three categorical modeled layers with no ordinal high/low meaning",
+    "horizontal_encoding": "interpretive decision scope from policy representation to selective adoption",
+    "focal_encoding": "Q-CoTrust is a cross-layer convergence, not a higher-ranked literature point",
+    "evidence_boundary": "author-coded selected synthesis; not a bibliometric embedding, systematic review, maturity scale, or priority claim"
+  },
+  "visual_system": "Low-chroma scientific palette, categorical semantic lanes, shape-redundant glyph grammar, thin trajectories, restrained typography, and explicit evidence boundaries",
+  "iconography_mode": "hybrid-technical",
+  "semantic_graphics": [
+    {
+      "concept": "Selective adoption under private evidence",
+      "visual_encoding": "A role-separated aperture combines private evidence, analytical correlation, and physical availability before use, abstention, or review.",
+      "shape_ids": [
+        "private-sites",
+        "selective-aperture"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Objective landscape and variational circuit",
+      "visual_encoding": "A compact optimization landscape leads into a three-rail variational circuit without implying a specific hardware implementation.",
+      "shape_ids": [
+        "objective-landscape",
+        "variational-circuit"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Entangled coordination between distributed agents",
+      "visual_encoding": "Two agents with private observations are joined by paired analytical and physical correlation curves.",
+      "shape_ids": [
+        "agents",
+        "paired-correlation"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Physical pair-stock network",
+      "visual_encoding": "A pair source, parallel physical links, finite memory slots, and a decay clock encode the simulated infrastructure role.",
+      "shape_ids": [
+        "network-topology",
+        "pair-memory"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Strategic trust evidence ledger",
+      "visual_encoding": "An evidence ledger branches toward aligned and adversarial responses, marking strategic trust as an open validation dimension.",
+      "shape_ids": [
+        "evidence-ledger",
+        "strategic-branches"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Use, abstain, or escalate decision gate",
+      "visual_encoding": "Evidence passes through a confidence aperture and branches to accepted use, explicit abstention, or costly review.",
+      "shape_ids": [
+        "confidence-aperture",
+        "decision-branches"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Capacity-limited institutional review",
+      "visual_encoding": "Distributed claims converge on a human or institutional checkpoint before an auditable outcome is emitted.",
+      "shape_ids": [
+        "review-checkpoint",
+        "auditable-outcome"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Current evidence and open validation horizon",
+      "visual_encoding": "A firm simulated-evidence region stops at an explicit boundary; dashed trajectories beyond it denote unevaluated tests.",
+      "shape_ids": [
+        "established-region",
+        "scope-boundary"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Cross-institution work adapter",
+      "visual_encoding": "Two institutions retain local records while coordinating around one auditable shared task.",
+      "shape_ids": [
+        "distributed-sites",
+        "shared-task"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Decentralized claim-verification adapter",
+      "visual_encoding": "A comparison lens inspects structured evidence and exposes a mismatch without implying a verified outcome.",
+      "shape_ids": [
+        "evidence-sheet",
+        "comparison-lens"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Public-interest response adapter",
+      "visual_encoding": "A shared event is observed by distributed actors whose coordinated response remains evidence-dependent.",
+      "shape_ids": [
+        "shared-event",
+        "distributed-response"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Conceptual mechanism only; does not encode measured performance or deployment evidence."
+    },
+    {
+      "concept": "Human-supervised distributed-robot rendezvous",
+      "visual_encoding": "A supervisor presets a value/risk gate, a pair is distributed before separation, two robot glyphs make one local K3 move without a message, and the outcome is audited afterward.",
+      "shape_ids": [
+        "human-supervisor",
+        "pre-shared-pair",
+        "labelled-k3",
+        "distributed-robots",
+        "crossed-radio",
+        "post-mission-audit"
+      ],
+      "origin": "programmatic original vector",
+      "evidence_implication": "Exact game controls and simulated finite-stock evidence only; no motion, sensor, radio, robot, QPU, or participant evidence."
+    }
+  ],
+  "hero_graphic": {
+    "concept": "Selective adoption under private evidence",
+    "shape_ids": [
+      "private-sites",
+      "correlation-field",
+      "selective-aperture"
+    ]
+  },
+  "panel_graphics": {
+    "figure1": [
+      "objective-circuit",
+      "quantum-network-stock",
+      "strategic-trust-ledger",
+      "selective-adoption"
+    ],
+    "figure2": [
+      "quantum-network-stock",
+      "abstention-gate",
+      "institutional-review"
+    ],
+    "figure6": [
+      "robot-protocol-scene",
+      "robot-pilot-data"
+    ],
+    "figure7": [
+      "evidence-horizon",
+      "institutional-review"
+    ]
+  },
+  "palette": {
+    "ink": "#0B1636",
+    "surface": "#EDF2FF",
+    "primary": "#315EFB",
+    "secondary": "#008FA8",
+    "status_accent": "#FF3D8D",
+    "divider": "#D9E2F2"
+  },
+  "technical_detail_plan": {
+    "reading_order": "categorical literature layers to Q-CoTrust cross-layer synthesis, then role-separated mechanism, then evaluated-to-external evidence horizon",
+    "panel_density": "semantic micro-scenes in concept panels; data and intervals only in quantitative panels",
+    "clip_art_role": "original vector micro-scenes determine composition anchors and whitespace"
+  },
+  "clip_art_assets": [
+    {
+      "id": "selective-adoption",
+      "concept": "Selective adoption under private evidence",
+      "panel_id": "figure1",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/selective-adoption.svg",
+      "alt_text": "Two private sites feed a correlation field and central aperture that branches to use, abstention, and review outcomes.",
+      "checksum_sha256": "96a78dd93eb7f0cae4809d51e5e2f8ea2f41d056d542ccc54e7ac16f6106b7de"
+    },
+    {
+      "id": "objective-circuit",
+      "concept": "Objective landscape and variational circuit",
+      "panel_id": "figure1",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/objective-circuit.svg",
+      "alt_text": "Contour-like objective curves connect to a small three-rail variational quantum circuit.",
+      "checksum_sha256": "c8f499abb6352e177823637249adfe6fa2d8a6cda8fe553f6f3f64b92f389472"
+    },
+    {
+      "id": "entangled-agents",
+      "concept": "Entangled coordination between distributed agents",
+      "panel_id": "figure1",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/entangled-agents.svg",
+      "alt_text": "Two agents with private observation points are connected by a muted entangled correlation field.",
+      "checksum_sha256": "c4538d99473f55bdea0be12a340e35613e87cbe5b18afcd62aa2cd94e1ff4c2c"
+    },
+    {
+      "id": "quantum-network-stock",
+      "concept": "Physical pair-stock network",
+      "panel_id": "figure1-and-figure2",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/quantum-network-stock.svg",
+      "alt_text": "A central pair source connects two network nodes above finite memory slots and a decay clock.",
+      "checksum_sha256": "fb613caadf93f2985aaf67c7044e45fb2417587ce8ba6a88e0a2a89868c25516"
+    },
+    {
+      "id": "strategic-trust-ledger",
+      "concept": "Strategic trust evidence ledger",
+      "panel_id": "figure1",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/strategic-trust-ledger.svg",
+      "alt_text": "Colored evidence enters a ledger that branches toward aligned and adversarial agent outcomes.",
+      "checksum_sha256": "b3b5bf73506eb832c39eadb59715d9dd3b17bdfdd8e4987d5235ad6cacd5849f"
+    },
+    {
+      "id": "abstention-gate",
+      "concept": "Use, abstain, or escalate decision gate",
+      "panel_id": "figure2",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/abstention-gate.svg",
+      "alt_text": "Incoming evidence enters a confidence gate with branches to a check, a neutral bar, and a review symbol.",
+      "checksum_sha256": "59d2853a0896854d11cc4ae8ab360a7dfda38bf665df41a06a61a74f828ad950"
+    },
+    {
+      "id": "institutional-review",
+      "concept": "Capacity-limited institutional review",
+      "panel_id": "figure2",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/institutional-review.svg",
+      "alt_text": "Two distributed claim streams meet a central review checkpoint and continue to a verified outcome.",
+      "checksum_sha256": "3d1d6c5c5b5717efec08874fb1db942f038431c9d3f7b2479484dbc1d0c8a8fb"
+    },
+    {
+      "id": "evidence-horizon",
+      "concept": "Current evidence and open validation horizon",
+      "panel_id": "figure7",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/evidence-horizon.svg",
+      "alt_text": "Solid evidence points end at a vertical boundary while dashed paths continue toward unfilled future-validation nodes.",
+      "checksum_sha256": "d3c91e6293570af821a91bf1926d2f918fc1a71751ab35d3d249c3197e532476"
+    },
+    {
+      "id": "adapter-global-team",
+      "concept": "Cross-institution work adapter",
+      "panel_id": "figure2",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/adapter-global-team.svg",
+      "alt_text": "Two institutional buildings connect to a shared record while retaining distinct local evidence.",
+      "checksum_sha256": "b2c2555be93ad8a13184b93358a97a3a6235e96e512c9e14b84215fd8e61eea7"
+    },
+    {
+      "id": "adapter-claim-verify",
+      "concept": "Decentralized claim-verification adapter",
+      "panel_id": "figure2",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/adapter-claim-verify.svg",
+      "alt_text": "A structured evidence sheet is inspected through a comparison lens with one mismatch highlighted.",
+      "checksum_sha256": "bf345e7866dd8adc10b0dca577e5661c11a55735911a5debec8991272dc88f02"
+    },
+    {
+      "id": "adapter-public-response",
+      "concept": "Public-interest response adapter",
+      "panel_id": "figure2",
+      "source_type": "original-vector",
+      "file": "artifacts/visual_v7/clip-art-set/assets/adapter-public-response.svg",
+      "alt_text": "A central event connects to four distributed local actors through restrained response paths.",
+      "checksum_sha256": "6e1bb7b808cfda93b85f0b6bb95e4a4fc011cfcf2e2f0878f99f07be8e630ffe"
+    },
+    {
+      "id": "robot-protocol-scene",
+      "concept": "Human-supervised no-message rendezvous protocol",
+      "panel_id": "figure6",
+      "source_type": "original-vector",
+      "file": "figures_v7/fig_robot_rendezvous_pilot_v75.svg",
+      "alt_text": "A human supervisor presets a gate before a pair is shared and two robots separate on a labelled triangle without a decision-time message.",
+      "checksum_sha256": "2622c778791ce2faca0ffa523958f8c2c85e245d8c4d5d24ca80a9231c340358"
+    },
+    {
+      "id": "robot-pilot-data",
+      "concept": "Exact communication controls and finite-stock adoption evidence",
+      "panel_id": "figure6",
+      "source_type": "original-vector",
+      "file": "figures_v7/fig_robot_rendezvous_pilot_v75.svg",
+      "alt_text": "Exact no-message, Bell, message, and full-information controls appear beside net-utility and pair-use results across visibility centers.",
+      "checksum_sha256": "2622c778791ce2faca0ffa523958f8c2c85e245d8c4d5d24ca80a9231c340358"
+    }
+  ],
+  "raster_disclosure": {
+    "role": "supplementary technical illustration",
+    "evidence_authority": "editable vector layer",
+    "note": "The V7 release uses original vector micro-scenes only; no raster layer is embedded."
+  },
+  "composition_mechanism": "Whitespace, three categorical literature lanes, thin convergence trajectories, and semantic micro-scenes establish hierarchy; repeated paper cards and scalar-looking vertical ranking are excluded.",
+  "grayscale_encoding": "Line style, marker shape, interval position, labels, and solid-versus-dashed scope states redundantly encode every conclusion.",
+  "legend_contract": {
+    "rule": "Every non-obvious color, marker, fill, and line-style channel is directly labeled or decoded in a protected in-figure key; caption-only decoding is insufficient.",
+    "figure1": "blue circle quantum-policy/QMARL; teal diamond physical network; violet triangle strategic trust; pink ring Q-CoTrust cross-layer focus; separate coverage-symbol key; vertical lanes are categorical",
+    "figure2": "A analytical/pair-free; I infrastructure/pair stock; T trust/gating",
+    "figure3": "method color/line plus adapter marker",
+    "figure4": "panel-a interval conclusion plus channel marker; panel-b role color/shape",
+    "figure5": "panel-a method color/line; panels b-c directly labeled metrics and certification floor",
+    "figure6": "panel-b protocol marker/line key; panel-c direct utility and pair-use symbol labels; crossed radio means no decision-time message",
+    "figure7": "evidence status plus external-domain color"
+  },
+  "quantitative_source_mapping": {
+    "path": "figures_v7/source_data_mapping_v7.json",
+    "sha256": "9d56e04bc801f64baabca38b68de82c4e324f69c8fd9dc578316b4ad0c3e7907"
+  },
+  "robot_pilot_source_mapping": {
+    "path": "artifacts/robot_pilot_v1/source_data_mapping_robot_pilot_v1.json",
+    "sha256": "662790c26b74d610ea26782325ecad18da57b82e35094dc9d599e8055224f504"
+  },
+  "clip_art_manifest": {
+    "path": "artifacts/visual_v7/clip-art-set/clip-art-manifest.json",
+    "sha256": "4754039b05e77478441e017b78c482652d51f47b43c44fa2a8e44de66611d795"
+  },
+  "design_system": {
+    "path": "artifacts/visual_v7/FIGURE_DESIGN_SYSTEM_V7.md",
+    "sha256": "02fea75230e3ca9ea7eb8f2b895292cbbc764aa8523c41d78d7a0a2265671fee"
+  },
+  "figure1_layer_coding": {
+    "path": "artifacts/visual_v7/FIGURE1_LAYER_CODING_V7_4.csv",
+    "sha256": "c5f599cc10b4135f3d9729be66cce24d83992821c2bfcad636c55982c7a42a91"
+  },
+  "figures": [
+    {
+      "id": "fig1",
+      "title": "Categorical selected-literature landscape and evidence-coverage boundary",
+      "kind": "categorical selected-literature landscape",
+      "evidence_status": "author-coded selected synthesis; not a systematic review",
+      "source_script": "scripts/make_concept_figures_v7.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/concept/fig_literature_positioning_v7.svg",
+          "bytes": 39132,
+          "sha256": "8591efabf088e4e622371e4bdce90a9847ea8fdf63e643667f1411d5701c4456"
+        },
+        {
+          "path": "figures_v7/concept/fig_literature_positioning_v7.pdf",
+          "bytes": 66981,
+          "sha256": "4767796aee531820a738d62423d3b2dca1cb587d8a7ea0f4ec1a67f33bb4e03a"
+        },
+        {
+          "path": "figures_v7/concept/fig_literature_positioning_v7.png",
+          "bytes": 426133,
+          "sha256": "71f7bea9ffdfb66eecd269ed219db4cf6f97b4c478c5e852ccd86779f0b2d2e3"
+        }
+      ]
+    },
+    {
+      "id": "fig2",
+      "title": "Role-separated distributed-trust mechanism",
+      "kind": "semantic framework diagram",
+      "evidence_status": "method specification; not an empirical result",
+      "source_script": "scripts/make_concept_figures_v7.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/concept/fig_general_framework_v7.svg",
+          "bytes": 23708,
+          "sha256": "f82466b6ea1021262daf6268581ffbed140200461bbb3dd330343b1c689c9440"
+        },
+        {
+          "path": "figures_v7/concept/fig_general_framework_v7.pdf",
+          "bytes": 37259,
+          "sha256": "9d82b77b02ce75a277c98aea5e63e81ee8368e49bd7c3fbcdbc2ea072e99bff1"
+        },
+        {
+          "path": "figures_v7/concept/fig_general_framework_v7.png",
+          "bytes": 320551,
+          "sha256": "3e64312c83314c5c7f9af6d4831819491f3447308342bd66089484703eca5097"
+        }
+      ]
+    },
+    {
+      "id": "fig3",
+      "title": "Learning and cross-adapter hard-cell results",
+      "kind": "statistical data figure",
+      "evidence_status": "30 paired synthetic seeds; adapters aggregated within seed before bootstrap",
+      "source_script": "src/qcotrust/figures_v7.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/fig_learning_and_hard_cell_v7.svg",
+          "bytes": 81440,
+          "sha256": "ef8642318058eaae412eaeb7ccdb7acdab889f88c6e322231c256a4ef3b9082d"
+        },
+        {
+          "path": "figures_v7/fig_learning_and_hard_cell_v7.pdf",
+          "bytes": 37370,
+          "sha256": "7741bc4137a506919cd8af8f450a003d84adabffc5e1e2b2fe127a69438548df"
+        },
+        {
+          "path": "figures_v7/fig_learning_and_hard_cell_v7.png",
+          "bytes": 359106,
+          "sha256": "3913cb0fbd7602ec52668b6da656d17e4670abaaa2d941d722e919b3b74d1937"
+        }
+      ]
+    },
+    {
+      "id": "fig4",
+      "title": "Adoption boundary and separated role effects",
+      "kind": "statistical data figure",
+      "evidence_status": "paired contrasts and complete 2^3 role cube",
+      "source_script": "src/qcotrust/figures_v7.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/fig_boundary_and_roles_v7.svg",
+          "bytes": 40280,
+          "sha256": "b76408771897f53146199e393eb6b3579950d59db5f6e264da9a9562d3a4bb7d"
+        },
+        {
+          "path": "figures_v7/fig_boundary_and_roles_v7.pdf",
+          "bytes": 24333,
+          "sha256": "8e4825c90e741a318f46bc6b70da5445d5f88df2186f7fa70ac7540c2b49dbec"
+        },
+        {
+          "path": "figures_v7/fig_boundary_and_roles_v7.png",
+          "bytes": 279431,
+          "sha256": "50780a0765f608373c10a9c24e40c37630baf999bdf579afe1af2aeab62be1be"
+        }
+      ]
+    },
+    {
+      "id": "fig5",
+      "title": "Reliability and pair-visibility stress tests",
+      "kind": "statistical data figure",
+      "evidence_status": "prespecified synthetic stress grids; 30 paired seed-level means",
+      "source_script": "src/qcotrust/figures_v7.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/fig_stress_tests_v7.svg",
+          "bytes": 42464,
+          "sha256": "b36f8ca1e22829525dbed4aabbe3258306cce41997cc0a8fb2be485ca7ff85f7"
+        },
+        {
+          "path": "figures_v7/fig_stress_tests_v7.pdf",
+          "bytes": 25209,
+          "sha256": "797ce5949d5522918c3c09283d4a062fae8b3be19568728a8bbd65f20362b2a1"
+        },
+        {
+          "path": "figures_v7/fig_stress_tests_v7.png",
+          "bytes": 285414,
+          "sha256": "987d0cc00fec79948c3c62dcc04828399f13a4d38426e06bf77a6b401c3dd870"
+        }
+      ]
+    },
+    {
+      "id": "fig6",
+      "title": "Human-supervised one-step K3 robot-rendezvous pilot",
+      "kind": "hybrid protocol and statistical data figure",
+      "evidence_status": "exact protocol controls plus 30-seed synthetic finite-stock simulation; no robot or QPU",
+      "source_script": "scripts/make_robot_pilot_assets_v1.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/fig_robot_rendezvous_pilot_v75.svg",
+          "bytes": 63759,
+          "sha256": "2622c778791ce2faca0ffa523958f8c2c85e245d8c4d5d24ca80a9231c340358"
+        },
+        {
+          "path": "figures_v7/fig_robot_rendezvous_pilot_v75.pdf",
+          "bytes": 33175,
+          "sha256": "384128eabf199734cdbddedeb71d5fbea9e289b4bf2ae9c75a7fdc3bd1364894"
+        },
+        {
+          "path": "figures_v7/fig_robot_rendezvous_pilot_v75.png",
+          "bytes": 262704,
+          "sha256": "cebcdcb1714091f9e9b1573e7573022e66eec1a76a8933ef01a715596182ac7d"
+        }
+      ]
+    },
+    {
+      "id": "fig7",
+      "title": "Evidence horizon and external validation directions",
+      "kind": "evidence-boundary infographic",
+      "evidence_status": "solid evaluated core; dashed candidate tests requiring new evidence",
+      "source_script": "scripts/make_concept_figures_v7.py",
+      "artifacts": [
+        {
+          "path": "figures_v7/concept/fig_evidence_open_questions_v7.svg",
+          "bytes": 22761,
+          "sha256": "d038d60c855c602f09ffad204512f90f3d10f5bb7753dd1372fd97c0fcd84a04"
+        },
+        {
+          "path": "figures_v7/concept/fig_evidence_open_questions_v7.pdf",
+          "bytes": 34791,
+          "sha256": "4eba36fd88fa6609fbc560bda6721fc64664234d71174630aff3e6f5a61b2d35"
+        },
+        {
+          "path": "figures_v7/concept/fig_evidence_open_questions_v7.png",
+          "bytes": 372028,
+          "sha256": "e1edcf21cfe70575119f16ee164ba2551b64b73499c066ccefd816b80fdb9eec"
+        }
+      ]
+    }
+  ]
+}

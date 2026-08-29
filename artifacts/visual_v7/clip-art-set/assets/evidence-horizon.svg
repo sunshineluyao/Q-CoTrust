@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Evidence boundary separating established simulation results from open validation horizons</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="established-region">
+    <path d="M18 118C55 102 88 103 119 116" fill="none" stroke="#315EFB" stroke-width="2.05"/>
+    <path d="M18 126C55 110 88 111 119 124L119 145H18Z" fill="#315EFB" fill-opacity=".07"/>
+    <circle cx="36" cy="112" r="4" fill="#315EFB"/>
+    <circle cx="69" cy="105" r="4" fill="#6F79F7"/>
+    <circle cx="101" cy="112" r="4" fill="#008FA8"/>
+  </g>
+  <g id="scope-boundary">
+    <path d="M120 35v112" stroke="#0B1636" stroke-width="1.2" stroke-dasharray="2.5 4" opacity=".65"/>
+    <circle cx="120" cy="116" r="5" fill="#FFFFFF" stroke="#0B1636" stroke-width="1.4"/>
+  </g>
+  <g id="open-horizon">
+    <path d="M121 116C148 88 176 68 222 64" class="guide" stroke-dasharray="4 5"/>
+    <path d="M121 124C153 113 182 109 222 111" class="guide" stroke-dasharray="4 5"/>
+    <path d="M121 132C151 139 182 147 222 144" class="guide" stroke-dasharray="4 5"/>
+    <circle cx="156" cy="88" r="5" fill="#FFFFFF" stroke="#00B8D4" stroke-width="1.3"/>
+    <circle cx="187" cy="70" r="5" fill="#FFFFFF" stroke="#FF3D8D" stroke-width="1.3"/>
+    <circle cx="164" cy="116" r="5" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.3"/>
+    <circle cx="197" cy="112" r="5" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.3"/>
+    <circle cx="164" cy="142" r="5" fill="#FFFFFF" stroke="#58677E" stroke-width="1.3"/>
+    <circle cx="207" cy="144" r="5" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.3"/>
+  </g>
+</svg>

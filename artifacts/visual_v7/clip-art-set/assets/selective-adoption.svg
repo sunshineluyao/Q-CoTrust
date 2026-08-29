@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Selective adoption gate with private evidence and role-separated decisions</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <ellipse cx="120" cy="89" rx="70" ry="62" fill="url(#soft-halo)"/>
+  <g id="private-sites">
+    <circle cx="42" cy="73" r="23" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35"/>
+    <circle cx="198" cy="73" r="23" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35"/>
+    <circle cx="34" cy="69" r="4" fill="#6F79F7"/>
+    <circle cx="48" cy="61" r="3.2" fill="#58677E"/>
+    <circle cx="50" cy="80" r="5" fill="#315EFB" fill-opacity=".65"/>
+    <path d="M27 87c8-5 22-5 30 0" class="guide"/>
+    <circle cx="190" cy="61" r="4" fill="#00B8D4"/>
+    <circle cx="205" cy="69" r="3.2" fill="#58677E"/>
+    <circle cx="193" cy="82" r="5" fill="#008FA8" fill-opacity=".65"/>
+    <path d="M183 87c8-5 22-5 30 0" class="guide"/>
+  </g>
+  <g id="correlation-field">
+    <path d="M62 72C86 42 105 49 120 66C135 49 154 42 178 72
+             C154 102 135 95 120 78C105 95 86 102 62 72Z"
+          fill="url(#spectral-fade)"/>
+    <path d="M62 72C84 51 101 52 120 72C139 52 156 51 178 72" class="analytical" opacity=".74"/>
+    <path d="M62 77C84 98 101 97 120 77C139 97 156 98 178 77" class="network" opacity=".64"/>
+  </g>
+  <g id="selective-aperture">
+    <path d="M120 55L141 89L120 128L99 89Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.65"/>
+    <path d="M107 86C115 76 125 76 133 86" class="trust"/>
+    <path d="M108 94h24" class="network"/>
+    <circle cx="120" cy="90" r="5.2" fill="#FF3D8D" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <g id="decision-branches">
+    <path d="M120 128v15M120 143c-20 0-32 6-41 17M120 143c20 0 32 6 41 17" class="fine"/>
+    <circle cx="79" cy="160" r="5" fill="#008FA8"/>
+    <path d="M114 160h12" class="guide"/>
+    <circle cx="161" cy="160" r="5" fill="#9A72E8"/>
+  </g>
+</svg>

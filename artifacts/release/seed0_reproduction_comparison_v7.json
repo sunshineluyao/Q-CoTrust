@@ -1,0 +1,21 @@
+{
+  "version": "7.0",
+  "seed": 0,
+  "seed_metrics": {
+    "reference_rows": 252,
+    "rerun_rows": 252,
+    "columns_equal": true,
+    "numeric_diff_cells": 0,
+    "text_diff_cells": 0,
+    "max_abs_error": 0.0
+  },
+  "learning_curves": {
+    "reference_rows": 480,
+    "rerun_rows": 480,
+    "columns_equal": true,
+    "numeric_diff_cells": 0,
+    "text_diff_cells": 0,
+    "max_abs_error": 0.0
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Evidence ledger with strategic-agent branches and counterevidence</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="evidence-stream">
+    <circle cx="30" cy="54" r="4" fill="#6F79F7"/>
+    <circle cx="30" cy="88" r="4" fill="#008FA8"/>
+    <circle cx="30" cy="122" r="4" fill="#FF3D8D"/>
+    <path d="M36 54C58 54 63 66 78 72M36 88h42M36 122c22 0 27-12 42-18" class="guide"/>
+  </g>
+  <g id="evidence-ledger">
+    <path d="M79 39h74l10 10v92H79Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <path d="M153 39v10h10" class="fine"/>
+    <path d="M94 65h48M94 86h36M94 107h45M94 128h29" class="guide"/>
+    <circle cx="88" cy="65" r="2.8" fill="#6F79F7"/>
+    <circle cx="88" cy="86" r="2.8" fill="#008FA8"/>
+    <circle cx="88" cy="107" r="2.8" fill="#FF3D8D"/>
+    <circle cx="88" cy="128" r="2.8" fill="#9A72E8"/>
+  </g>
+  <g id="strategic-branches">
+    <path d="M163 88h22M185 88c8-15 15-22 27-25M185 88c8 15 15 22 27 25" class="trust"/>
+    <circle cx="214" cy="62" r="8" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.55"/>
+    <circle cx="214" cy="114" r="8" fill="#FFFFFF" stroke="#FF3D8D" stroke-width="1.55"/>
+    <path d="M210 62h8M210 114l8 0M214 110v8" class="fine"/>
+  </g>
+  <path d="M170 139c12 4 26 2 36-5" class="caution" stroke-dasharray="2.5 3.5"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" role="img">
+  <title>Distributed claim verification by comparing evidence records and highlighting a mismatch</title>
+  <defs>
+    <linearGradient id="spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="records">
+    <path d="M28 42h78l12 12v86H28Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.55"/>
+    <path d="M106 42v12h12M44 67h52M44 83h43M44 99h50M44 115h34" class="guide"/>
+    <circle cx="38" cy="67" r="3" fill="#315EFB"/><circle cx="38" cy="83" r="3" fill="#00B8D4"/><circle cx="38" cy="99" r="3" fill="#FF3D8D"/>
+  </g>
+  <g id="comparison-lens">
+    <circle cx="144" cy="92" r="30" fill="#FFFFFF" stroke="#8250DF" stroke-width="2"/>
+    <path d="M166 114l29 29" class="trust"/>
+    <path d="M127 83h35M127 94h22M127 105h31" class="guide"/>
+    <circle cx="155" cy="94" r="5" fill="#FF3D8D" fill-opacity=".18" stroke="#FF3D8D" stroke-width="1.4"/>
+  </g>
+  <g id="evidence-branches">
+    <path d="M186 67c15-12 22-17 35-18M186 117c15 12 22 17 35 18" class="network"/>
+    <circle cx="222" cy="48" r="7" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.4"/>
+    <circle cx="222" cy="136" r="7" fill="#FF3D8D" fill-opacity=".16" stroke="#FF3D8D" stroke-width="1.4"/>
+  </g>
+  
+</svg>

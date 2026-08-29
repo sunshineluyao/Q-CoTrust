@@ -1,0 +1,29 @@
+{
+  "evidence_scope": "synthetic pilot; no robot, QPU, network, or human participant",
+  "export_sha256": {
+    "pdf": "384128eabf199734cdbddedeb71d5fbea9e289b4bf2ae9c75a7fdc3bd1364894",
+    "png": "cebcdcb1714091f9e9b1573e7573022e66eec1a76a8933ef01a715596182ac7d",
+    "svg": "2622c778791ce2faca0ffa523958f8c2c85e245d8c4d5d24ca80a9231c340358"
+  },
+  "exports": {
+    "pdf": "figures_v7/fig_robot_rendezvous_pilot_v75.pdf",
+    "png": "figures_v7/fig_robot_rendezvous_pilot_v75.png",
+    "svg": "figures_v7/fig_robot_rendezvous_pilot_v75.svg"
+  },
+  "figure": "fig_robot_rendezvous_pilot_v75",
+  "input_files": {
+    "config": "results/robot_pilot_v1/config_resolved.json",
+    "protocol_bounds": "results/robot_pilot_v1/protocol_bounds.csv",
+    "seed_metrics": "results/robot_pilot_v1/seed_metrics.csv"
+  },
+  "input_sha256": {
+    "config": "317007054e65fd85dcb114e4d942e3a24179c0e777f3155ee48ad44cbde2d8b1",
+    "protocol_bounds": "a75c4804882bb0e3a0a72a1e2fc0f312af0305df551093ddda09ca08343de5cd",
+    "seed_metrics": "980264339714983198ab0b140350598785db3cc5e7b6f895330f25adb3697af4"
+  },
+  "panels": {
+    "a": "original vector technical scene; illustrative protocol architecture",
+    "b": "exact enumeration and literature closed-form success probabilities",
+    "c": "30-seed finite-pair-stock simulation with exact expected scoring"
+  }
+}

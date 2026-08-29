@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.0",
+  "set_id": "qcotrust-spectral-technical-set-v7",
+  "title": "Q-CoTrust Spectral Quantum technical clip-art family",
+  "purpose": "Provide coherent, recognizable technical micro-scenes that shape the architecture of the V7 scientific figures.",
+  "source": {
+    "kind": "paper",
+    "title": "From Quantum Coordination to Quantum Adoption",
+    "locator": "Anonymous NeurIPS 2026 manuscript and V7 refactoring prompt"
+  },
+  "target_figure": {
+    "type": "conceptual scientific figure suite",
+    "background": "light",
+    "placement": "Integrated into literature, mechanism, and evidence-boundary compositions"
+  },
+  "evidence_boundary": "These original vector assets explain conceptual mechanisms and scope boundaries; they do not encode measured values, physical implementation, social trust, causal certification, or deployment status.",
+  "art_direction": {
+    "mode": "Spectral Quantum editorial-technical vector",
+    "viewpoint": "orthographic with subtle spatial depth",
+    "outline": "1.2\u20132.0 px equivalent dark-navy structure with round caps and joins",
+    "lighting": "flat cool scientific field with one rare dopamine focal halo",
+    "detail_level": "medium technical micro-scene legible at 18\u201335 mm",
+    "palette": {
+      "ink": "#0B1636",
+      "surface": "#EDF2FF",
+      "primary": "#315EFB",
+      "secondary": "#008FA8",
+      "status_accent": "#FF3D8D",
+      "divider": "#D9E2F2"
+    }
+  },
+  "hero_asset_id": "selective-adoption",
+  "contact_sheet": "contact-sheet.png",
+  "assets": [
+    {
+      "id": "selective-adoption",
+      "concept": "Selective adoption under private evidence",
+      "semantic_role": "hero",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/selective-adoption.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "A role-separated aperture combines private evidence, analytical correlation, and physical availability before use, abstention, or review.",
+      "alt_text": "Two private sites feed a correlation field and central aperture that branches to use, abstention, and review outcomes.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "status_accent",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figures 1 and 2",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/selective-adoption.svg"
+      },
+      "checksum_sha256": "96a78dd93eb7f0cae4809d51e5e2f8ea2f41d056d542ccc54e7ac16f6106b7de"
+    },
+    {
+      "id": "objective-circuit",
+      "concept": "Objective landscape and variational circuit",
+      "semantic_role": "process",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/objective-circuit.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "A compact optimization landscape leads into a three-rail variational circuit without implying a specific hardware implementation.",
+      "alt_text": "Contour-like objective curves connect to a small three-rail variational quantum circuit.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figure 1 literature landscape",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/objective-circuit.svg"
+      },
+      "checksum_sha256": "c8f499abb6352e177823637249adfe6fa2d8a6cda8fe553f6f3f64b92f389472"
+    },
+    {
+      "id": "entangled-agents",
+      "concept": "Entangled coordination between distributed agents",
+      "semantic_role": "actor",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/entangled-agents.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "Two agents with private observations are joined by paired analytical and physical correlation curves.",
+      "alt_text": "Two agents with private observation points are connected by a muted entangled correlation field.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figure 1 literature landscape",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/entangled-agents.svg"
+      },
+      "checksum_sha256": "c4538d99473f55bdea0be12a340e35613e87cbe5b18afcd62aa2cd94e1ff4c2c"
+    },
+    {
+      "id": "quantum-network-stock",
+      "concept": "Physical pair-stock network",
+      "semantic_role": "environment",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/quantum-network-stock.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "A pair source, parallel physical links, finite memory slots, and a decay clock encode the simulated infrastructure role.",
+      "alt_text": "A central pair source connects two network nodes above finite memory slots and a decay clock.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "secondary",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figures 1 and 2",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/quantum-network-stock.svg"
+      },
+      "checksum_sha256": "fb613caadf93f2985aaf67c7044e45fb2417587ce8ba6a88e0a2a89868c25516"
+    },
+    {
+      "id": "strategic-trust-ledger",
+      "concept": "Strategic trust evidence ledger",
+      "semantic_role": "risk",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "hypothesis",
+      "file": "assets/strategic-trust-ledger.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "An evidence ledger branches toward aligned and adversarial responses, marking strategic trust as an open validation dimension.",
+      "alt_text": "Colored evidence enters a ledger that branches toward aligned and adversarial agent outcomes.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "status_accent",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figures 1 and 6",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/strategic-trust-ledger.svg"
+      },
+      "checksum_sha256": "b3b5bf73506eb832c39eadb59715d9dd3b17bdfdd8e4987d5235ad6cacd5849f"
+    },
+    {
+      "id": "abstention-gate",
+      "concept": "Use, abstain, or escalate decision gate",
+      "semantic_role": "process",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/abstention-gate.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "Evidence passes through a confidence aperture and branches to accepted use, explicit abstention, or costly review.",
+      "alt_text": "Incoming evidence enters a confidence gate with branches to a check, a neutral bar, and a review symbol.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figure 2 mechanism",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/abstention-gate.svg"
+      },
+      "checksum_sha256": "59d2853a0896854d11cc4ae8ab360a7dfda38bf665df41a06a61a74f828ad950"
+    },
+    {
+      "id": "institutional-review",
+      "concept": "Capacity-limited institutional review",
+      "semantic_role": "instrument",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/institutional-review.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "Distributed claims converge on a human or institutional checkpoint before an auditable outcome is emitted.",
+      "alt_text": "Two distributed claim streams meet a central review checkpoint and continue to a verified outcome.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "secondary",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figures 2 and 6",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/institutional-review.svg"
+      },
+      "checksum_sha256": "3d1d6c5c5b5717efec08874fb1db942f038431c9d3f7b2479484dbc1d0c8a8fb"
+    },
+    {
+      "id": "evidence-horizon",
+      "concept": "Current evidence and open validation horizon",
+      "semantic_role": "output",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/evidence-horizon.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "A firm simulated-evidence region stops at an explicit boundary; dashed trajectories beyond it denote unevaluated tests.",
+      "alt_text": "Solid evidence points end at a vertical boundary while dashed paths continue toward unfilled future-validation nodes.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "status_accent",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Figure 6 evidence horizon",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/evidence-horizon.svg"
+      },
+      "checksum_sha256": "d3c91e6293570af821a91bf1926d2f918fc1a71751ab35d3d249c3197e532476"
+    },
+    {
+      "id": "adapter-global-team",
+      "concept": "Cross-institution work adapter",
+      "semantic_role": "environment",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/adapter-global-team.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "Two institutions retain local records while coordinating around one auditable shared task.",
+      "alt_text": "Two institutional buildings connect to a shared record while retaining distinct local evidence.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "status_accent",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Benchmark adapter explanation and application translation",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/adapter-global-team.svg"
+      },
+      "checksum_sha256": "b2c2555be93ad8a13184b93358a97a3a6235e96e512c9e14b84215fd8e61eea7"
+    },
+    {
+      "id": "adapter-claim-verify",
+      "concept": "Decentralized claim-verification adapter",
+      "semantic_role": "instrument",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/adapter-claim-verify.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "A comparison lens inspects structured evidence and exposes a mismatch without implying a verified outcome.",
+      "alt_text": "A structured evidence sheet is inspected through a comparison lens with one mismatch highlighted.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "status_accent",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Benchmark adapter explanation and application translation",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/adapter-claim-verify.svg"
+      },
+      "checksum_sha256": "bf345e7866dd8adc10b0dca577e5661c11a55735911a5debec8991272dc88f02"
+    },
+    {
+      "id": "adapter-public-response",
+      "concept": "Public-interest response adapter",
+      "semantic_role": "actor",
+      "source_locator": "V7 refactoring prompt: Semantic graphics before layout",
+      "evidence_status": "conceptual-mechanism",
+      "file": "assets/adapter-public-response.svg",
+      "format": "svg",
+      "source_type": "original-vector",
+      "description": "A shared event is observed by distributed actors whose coordinated response remains evidence-dependent.",
+      "alt_text": "A central event connects to four distributed local actors through restrained response paths.",
+      "visual_recipe": [
+        "fine deep-navy outline",
+        "low-chroma semantic fills",
+        "one central scientific operation"
+      ],
+      "unsupported_implications": [
+        "measured hardware behavior",
+        "social trust or institutional legitimacy",
+        "certified deployment performance"
+      ],
+      "palette_roles": [
+        "ink",
+        "surface",
+        "primary",
+        "secondary",
+        "status_accent",
+        "divider"
+      ],
+      "viewpoint": "orthographic editorial micro-scene",
+      "placement": {
+        "preferred_panel": "Benchmark adapter explanation and application translation",
+        "anchor": "center",
+        "min_width_px": 120,
+        "clear_space_percent": 12,
+        "background_compatibility": "light"
+      },
+      "provenance": {
+        "authoring_method": "Programmatic original SVG using manuscript-specific semantic primitives",
+        "created_on": "2026-08-27",
+        "editable_master": "assets/adapter-public-response.svg"
+      },
+      "checksum_sha256": "6e1bb7b808cfda93b85f0b6bb95e4a4fc011cfcf2e2f0878f99f07be8e630ffe"
+    }
+  ]
+}
