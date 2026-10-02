@@ -24,13 +24,13 @@ Worker reliability can enter and recover from a compromised state. Compromised w
 
 ## Quantum role A — analytical method
 
-Four measurement angles parameterize an entangled correlation policy. The code computes exact expected parity success and applies exact expected-reward gradients. A-only results are analytical/simulated policy-class counterfactuals, not deployable hardware results.
+Four measurement angles parameterize an entangled correlation policy. The code computes exact expected parity success and applies exact expected-reward gradients. Pair-free 100/101 centrally sample an ideal nonlocal joint distribution: shared randomness cannot implement it as a separated classical protocol. These are analytical counterfactuals, not deployable alternatives.
 
 ## Quantum role I — infrastructure
 
 A bounded stock receives pairs stochastically. Visibility is sampled around a condition center, decays in memory, and is consumed on use. Infrastructure-only uses a fixed Bell measurement rule. A+I applies learned angles to the realized visibility. Pair generation, quality, and use incur normalized costs.
 
-## Quantum role T — technical trust
+## Role T — classical technical controls
 
 A contextual gate selects:
 

@@ -5,7 +5,8 @@
 - “In this synthetic benchmark, the full system’s net value changes sign across the causal cube.”
 - “The local/high-order/restricted cell is the prespecified structural test.”
 - “The A/I/T cube distinguishes analytical policy value, physical-resource value, and technical-control value.”
-- “A learned analytical quantum policy can help even when a priced physical pair stock does not.”
+- “An ideal nonlocal analytical counterfactual can outperform the backbone even when finite pair stock reduces its utility; the pair-free counterfactual is not an executable separated classical policy.”
+- “At original prices, the matched full-system minus classical-controls contrast is −.003 [−.009,+.003]; it does not establish a quantum participation gain.”
 - “Certification, abstention, and eligibility-limited review prevent indiscriminate use but can themselves drive gains.”
 - “The one-bit, pooled-information, separable-payoff, exact-rule, and centralized-oracle controls constrain attribution.”
 - “In the specified one-step labelled-K3 game, exact enumeration gives a 5/9 no-message classical optimum and the published ideal Bell strategy gives 7/12.”

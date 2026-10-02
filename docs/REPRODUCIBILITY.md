@@ -19,8 +19,10 @@ python -m qcotrust.cli verify --root .
 make smoke
 ```
 
-The test suite contains 17 tests, including exact `K3` probability,
-no-message, and classical-message controls.
+The test suite contains 23 tests, including exact `K3` probability,
+no-message and classical-message controls, weighted XOR bounds, no-signaling,
+review eligibility and quality, matched classical controls, and mission-cost boundaries.
+See `CAMERA_READY_EVIDENCE.md` for the additional evidence and figure commands.
 
 ## Figure regeneration
 
