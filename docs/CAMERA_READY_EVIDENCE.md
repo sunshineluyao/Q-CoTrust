@@ -29,9 +29,10 @@ python scripts/repair_concept_layout.py --paper /absolute/path/to/NeurIPS-Quantu
 python -m qcotrust.cli figures --results results/reference_v2 --output figures_camera_ready
 python scripts/make_robot_pilot_assets_v1.py --output figures_camera_ready
 python scripts/classify_camera_ready_vectors.py figures_camera_ready /absolute/path/to/NeurIPS-Quantum2/figs
+python scripts/export_camera_ready_previews.py --paper /absolute/path/to/NeurIPS-Quantum2
 ```
 
-The sensitivity runner resumes completed checkpoints. Inkscape is required only for concept-vector PDF export. Quantitative plots remain reproducible from the frozen CSVs. Copy matching SVG/PDF exports from `figures_camera_ready` to the manuscript `figs` directory. The larger pilot plot is in the appendix; all eight role means and aggregate uncertainty are in the main text.
+The sensitivity runner resumes completed checkpoints. Inkscape is required for concept-vector PDF export and the optional consistent PNG-preview export. Quantitative plots remain reproducible from the frozen CSVs. Copy matching SVG/PDF exports from `figures_camera_ready` to the manuscript `figs` directory. The larger pilot plot is in the appendix; all eight role means and aggregate uncertainty are in the main text.
 
 Review is eligibility-limited: only high-risk tasks with value at least 1.5 qualify. It has no shared queue or capacity quota. The stipulated expert accuracy, cost and latency assumptions require measurement before any field translation.
 

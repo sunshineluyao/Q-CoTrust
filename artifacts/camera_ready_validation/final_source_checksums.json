@@ -95,6 +95,7 @@
     "tests/test_policies.py": "0540debe1e69d4417fcc1f7aab9102ad88f9d19882772945bb793590169cb8b8",
     "tests/test_quantum.py": "4f94911e1d9927f536f5e8015a260a876bde8f9aed710e23ab6bcee84a9bc8fe",
     "tests/test_rendezvous.py": "7912e35c00157e7c3e664818695dccb4c703d19d818a223c6b8e534f9652b92e",
-    "tests/test_reproduction.py": "5a7725e676cac1852632432bd5708d808357f401ada893e5adafd1491094546c"
+    "tests/test_reproduction.py": "5a7725e676cac1852632432bd5708d808357f401ada893e5adafd1491094546c",
+    "scripts/export_camera_ready_previews.py": "2674d86fa33443f59e9ce90b91e0fa5f3e22d29ce1c446d712a9c8ea1b364f63"
   }
 }

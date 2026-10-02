@@ -65,7 +65,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "results/reference_v2/"
+      "evidence_source": "results/reference_v2/",
+      "preview": "figures_camera_ready/fig_boundary_and_roles_v7.png",
+      "preview_sha256": "d9dbffb9f1d3d22c5e12ed692497730d8c24f297b5c09d9a5aa341eda767f70d",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_camera_ready_sensitivity.svg",
@@ -86,7 +89,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "results/camera_ready_sensitivity/summary.csv"
+      "evidence_source": "results/camera_ready_sensitivity/summary.csv",
+      "preview": "figures_camera_ready/fig_camera_ready_sensitivity.png",
+      "preview_sha256": "11eea1011ad002e0bfef405f1f26f2d2fbc951bd20bb46382162982019781ae5",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_evidence_open_questions_v7.svg",
@@ -107,7 +113,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters"
+      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters",
+      "preview": "figures_camera_ready/fig_evidence_open_questions_v7.png",
+      "preview_sha256": "7edbf35621d62de1c02a7558d399b715e8caec95ec378fc099b5793b925d2218",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_general_framework_v7.svg",
@@ -128,7 +137,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters"
+      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters",
+      "preview": "figures_camera_ready/fig_general_framework_v7.png",
+      "preview_sha256": "f4f094e889b927a92e7fdf3f7d10b971fc0870cf762aed02340d485a123de324",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_learning_and_hard_cell_v7.svg",
@@ -149,7 +161,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "results/reference_v2/"
+      "evidence_source": "results/reference_v2/",
+      "preview": "figures_camera_ready/fig_learning_and_hard_cell_v7.png",
+      "preview_sha256": "5de3fc866bc5502133b844326a2cefb805d269f32607892993dfb2b619cb43ef",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_literature_positioning_v7.svg",
@@ -170,7 +185,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters"
+      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters",
+      "preview": "figures_camera_ready/fig_literature_positioning_v7.png",
+      "preview_sha256": "7393ffd746df3339b12c44cb16cb57766ad0baa91ec743f1242928d0f9d19f1e",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.svg",
@@ -191,7 +209,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "results/robot_pilot_v1/"
+      "evidence_source": "results/robot_pilot_v1/",
+      "preview": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.png",
+      "preview_sha256": "8541f9f2e2c411b7bbd223a4f1dd1dab37ff7d630c39bb77a4604be6d60f0e68",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     },
     {
       "master": "figures_camera_ready/fig_stress_tests_v7.svg",
@@ -212,7 +233,10 @@
         "svg_containment": "PASS",
         "structure": "PASS after reviewed intentional Matplotlib axes clipping"
       },
-      "evidence_source": "results/reference_v2/"
+      "evidence_source": "results/reference_v2/",
+      "preview": "figures_camera_ready/fig_stress_tests_v7.png",
+      "preview_sha256": "50ca8f646af48040242d0178b50ee5541b5350429826ca8a4234188d4f5d9daf",
+      "preview_origin": "scripts/export_camera_ready_previews.py; generated from this exact SVG master."
     }
   ]
 }
