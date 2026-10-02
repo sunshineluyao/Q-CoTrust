@@ -1,0 +1,151 @@
+{
+  "checked_utc": "2026-10-02T17:31:08.416499+00:00",
+  "status": "PASS",
+  "raw_rows": 6210,
+  "conditions": 23,
+  "seeds_per_paired_unit": 30,
+  "undefined_pair_visibility_rows": 4184,
+  "summary_rows": 3312,
+  "mean_max_absolute_difference": 6.000001884221007e-11,
+  "matched_role_mean_max_absolute_difference": 4.666671389597088e-11,
+  "matched_role_results": [
+    {
+      "adapter": "global_team",
+      "contrast": "111--001",
+      "mean": -0.002015555546666714,
+      "ci95_low": -0.0080432144,
+      "ci95_high": 0.0040365903
+    },
+    {
+      "adapter": "global_team",
+      "contrast": "110--000",
+      "mean": -0.008165520829999995,
+      "ci95_low": -0.0210619774,
+      "ci95_high": 0.0052795304
+    },
+    {
+      "adapter": "global_team",
+      "contrast": "111--101",
+      "mean": -0.022397465270000028,
+      "ci95_low": -0.033910796,
+      "ci95_high": -0.0100943394
+    },
+    {
+      "adapter": "global_team",
+      "contrast": "111--000",
+      "mean": 0.03473628473333329,
+      "ci95_low": 0.0223675521,
+      "ci95_high": 0.0475702353
+    },
+    {
+      "adapter": "claim_verify",
+      "contrast": "111--001",
+      "mean": -0.0007988194466667098,
+      "ci95_low": -0.0121241007,
+      "ci95_high": 0.0120983108
+    },
+    {
+      "adapter": "claim_verify",
+      "contrast": "110--000",
+      "mean": -0.0020182638899999272,
+      "ci95_low": -0.01520377,
+      "ci95_high": 0.0116169722
+    },
+    {
+      "adapter": "claim_verify",
+      "contrast": "111--101",
+      "mean": -0.020305173613333338,
+      "ci95_low": -0.0343400547,
+      "ci95_high": -0.0045849149
+    },
+    {
+      "adapter": "claim_verify",
+      "contrast": "111--000",
+      "mean": 0.10077479166333331,
+      "ci95_low": 0.0851314766,
+      "ci95_high": 0.1164942257
+    },
+    {
+      "adapter": "public_response",
+      "contrast": "111--001",
+      "mean": -0.006621006936666618,
+      "ci95_low": -0.0180032917,
+      "ci95_high": 0.0039025608
+    },
+    {
+      "adapter": "public_response",
+      "contrast": "110--000",
+      "mean": -0.001929409719999997,
+      "ci95_low": -0.0129140486,
+      "ci95_high": 0.0088193741
+    },
+    {
+      "adapter": "public_response",
+      "contrast": "111--101",
+      "mean": -0.029085798596666657,
+      "ci95_low": -0.0431033889,
+      "ci95_high": -0.0156454514
+    },
+    {
+      "adapter": "public_response",
+      "contrast": "111--000",
+      "mean": 0.09396590278333333,
+      "ci95_low": 0.078688217,
+      "ci95_high": 0.1084414427
+    },
+    {
+      "adapter": "all",
+      "contrast": "111--001",
+      "mean": -0.00314512730999994,
+      "ci95_low": -0.0085277268,
+      "ci95_high": 0.0026087685
+    },
+    {
+      "adapter": "all",
+      "contrast": "110--000",
+      "mean": -0.004037731479999973,
+      "ci95_low": -0.0105718941,
+      "ci95_high": 0.0026220712
+    },
+    {
+      "adapter": "all",
+      "contrast": "111--101",
+      "mean": -0.02392947915999999,
+      "ci95_low": -0.0316812543,
+      "ci95_high": -0.0159653536
+    },
+    {
+      "adapter": "all",
+      "contrast": "111--000",
+      "mean": 0.07649232639333337,
+      "ci95_low": 0.0695970758,
+      "ci95_high": 0.0830816091
+    }
+  ],
+  "independently_enumerated_weighted_bounds": [
+    {
+      "adapter": "global_team",
+      "independent_classical": 0.7707999999999999,
+      "independent_quantum": 0.854729640644305,
+      "gap": 0.08392964064430508
+    },
+    {
+      "adapter": "claim_verify",
+      "independent_classical": 0.7646,
+      "independent_quantum": 0.8541068531689093,
+      "gap": 0.08950685316890938
+    },
+    {
+      "adapter": "public_response",
+      "independent_classical": 0.7686999999999999,
+      "independent_quantum": 0.8545410836560412,
+      "gap": 0.08584108365604126
+    }
+  ],
+  "cache_reconstruction": {
+    "new_training_runs": 0,
+    "summary_byte_identical": true,
+    "recovered_seed_sha256": "ba71ad14dd99d061d0bd5adc6184768eaac134b6b1de752b64853fcfe00227af"
+  },
+  "scope": "Independent row integrity, summary means, exact classical strategies, and analytic stationary-point quantum ceilings. Bootstrap intervals were reproduced from the complete checkpoint using the release script; this is not independent validation of all scientific assumptions."
+}

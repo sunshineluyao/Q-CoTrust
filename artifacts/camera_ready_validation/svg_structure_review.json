@@ -1,0 +1,1297 @@
+{
+  "status": "PASS",
+  "scope": "Resolve structural auditor manual-review flags for intentional axes clips; full-page inspection and PDF geometry supplement this check.",
+  "files": [
+    {
+      "file": "fig_boundary_and_roles_v7.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": [
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p56dc2a2911)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p0188cc3698)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        }
+      ]
+    },
+    {
+      "file": "fig_camera_ready_sensitivity.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": [
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p4d613debf8)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pfed1681d73)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        }
+      ]
+    },
+    {
+      "file": "fig_evidence_open_questions_v7.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": []
+    },
+    {
+      "file": "fig_general_framework_v7.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": []
+    },
+    {
+      "file": "fig_learning_and_hard_cell_v7.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": [
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pd8b3c67798)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p219d0bb2cd)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        }
+      ]
+    },
+    {
+      "file": "fig_literature_positioning_v7.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": []
+    },
+    {
+      "file": "fig_robot_rendezvous_pilot_v75.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": [
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p322c4b5006)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pbea9904d9c)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pcd314728a4)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#pee89c67827)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        }
+      ]
+    },
+    {
+      "file": "fig_stress_tests_v7.svg",
+      "status": "PASS",
+      "live_text": true,
+      "raster_elements": 0,
+      "reviewed_clips": [
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p28bbd5e8cc)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p1ecd26e80e)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "path",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        },
+        {
+          "element": "g",
+          "clip": "url(#p6d36d36153)",
+          "interpretation": "Intentional Matplotlib axes clipping of data paths; labels are outside the clipped group."
+        }
+      ]
+    }
+  ]
+}

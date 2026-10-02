@@ -1,0 +1,2767 @@
+{
+  "source": "references.bib",
+  "source_sha256": "f71e7aac485a37cc6db8adab3cb42747a8b697a3662b3e43ce84a3c38240cbb4",
+  "entries": [
+    {
+      "key": "clauser1969proposed",
+      "type": "article",
+      "declared": {
+        "title": "Proposed Experiment to Test Local Hidden-Variable Theories",
+        "author": "Clauser, John F. and Horne, Michael A. and Shimony, Abner and Holt, Richard A.",
+        "journal": "Physical Review Letters",
+        "volume": "23",
+        "number": "15",
+        "pages": "880--884",
+        "year": "1969",
+        "doi": "10.1103/PhysRevLett.23.880",
+        "url": "https://doi.org/10.1103/PhysRevLett.23.880"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1103/physrevlett.23.880",
+        "title": [
+          "Proposed Experiment to Test Local Hidden-Variable Theories"
+        ],
+        "author": [
+          {
+            "given": "John F.",
+            "family": "Clauser",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Michael A.",
+            "family": "Horne",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Abner",
+            "family": "Shimony",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Richard A.",
+            "family": "Holt",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Physical Review Letters"
+        ],
+        "volume": "23",
+        "issue": "15",
+        "page": "880-884",
+        "published": {
+          "date-parts": [
+            [
+              1969,
+              10,
+              13
+            ]
+          ]
+        },
+        "published-print": null,
+        "published-online": {
+          "date-parts": [
+            [
+              1969,
+              10,
+              13
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1103/physrevlett.23.880",
+        "link": [
+          {
+            "URL": "http://link.aps.org/article/10.1103/PhysRevLett.23.880",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.23.880/fulltext",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1103/PhysRevLett.23.880",
+      "notes": []
+    },
+    {
+      "key": "cirelson1980quantum",
+      "type": "article",
+      "declared": {
+        "title": "Quantum Generalizations of {Bell}'s Inequality",
+        "author": "Cirel'son, Boris S.",
+        "journal": "Letters in Mathematical Physics",
+        "volume": "4",
+        "number": "2",
+        "pages": "93--100",
+        "year": "1980",
+        "doi": "10.1007/BF00417500",
+        "url": "https://doi.org/10.1007/BF00417500"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1007/bf00417500",
+        "title": [
+          "Quantum generalizations of Bell's inequality"
+        ],
+        "author": [
+          {
+            "given": "B. S.",
+            "family": "Cirel'son",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Letters in Mathematical Physics"
+        ],
+        "volume": "4",
+        "issue": "2",
+        "page": "93-100",
+        "published": {
+          "date-parts": [
+            [
+              1980,
+              3
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1980,
+              3
+            ]
+          ]
+        },
+        "published-online": null,
+        "URL": "https://doi.org/10.1007/bf00417500",
+        "link": [
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/BF00417500.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://link.springer.com/article/10.1007/BF00417500/fulltext.html",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/BF00417500",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1007/BF00417500",
+      "notes": []
+    },
+    {
+      "key": "werner1989quantum",
+      "type": "article",
+      "declared": {
+        "title": "Quantum States with {Einstein--Podolsky--Rosen} Correlations Admitting a Hidden-Variable Model",
+        "author": "Werner, Reinhard F.",
+        "journal": "Physical Review A",
+        "volume": "40",
+        "number": "8",
+        "pages": "4277--4281",
+        "year": "1989",
+        "doi": "10.1103/PhysRevA.40.4277",
+        "url": "https://doi.org/10.1103/PhysRevA.40.4277"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1103/physreva.40.4277",
+        "title": [
+          "Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model"
+        ],
+        "author": [
+          {
+            "given": "Reinhard F.",
+            "family": "Werner",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Physical Review A"
+        ],
+        "volume": "40",
+        "issue": "8",
+        "page": "4277-4281",
+        "published": {
+          "date-parts": [
+            [
+              1989,
+              10,
+              1
+            ]
+          ]
+        },
+        "published-print": null,
+        "published-online": {
+          "date-parts": [
+            [
+              1989,
+              10,
+              1
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1103/physreva.40.4277",
+        "link": [
+          {
+            "URL": "http://link.aps.org/article/10.1103/PhysRevA.40.4277",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRevA.40.4277/fulltext",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1103/PhysRevA.40.4277",
+      "notes": []
+    },
+    {
+      "key": "tan1993multiagent",
+      "type": "inproceedings",
+      "declared": {
+        "title": "Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents",
+        "author": "Tan, Ming",
+        "booktitle": "Proceedings of the Tenth International Conference on Machine Learning",
+        "pages": "330--337",
+        "publisher": "Morgan Kaufmann",
+        "year": "1993",
+        "doi": "10.1016/B978-1-55860-307-3.50049-6",
+        "url": "https://doi.org/10.1016/B978-1-55860-307-3.50049-6"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1016/b978-1-55860-307-3.50049-6",
+        "title": [
+          "Multi-Agent Reinforcement Learning: Independent vs. Cooperative Agents"
+        ],
+        "author": [
+          {
+            "given": "Ming",
+            "family": "Tan",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Machine Learning Proceedings 1993"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": "330-337",
+        "published": {
+          "date-parts": [
+            [
+              1993
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1016/b978-1-55860-307-3.50049-6",
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:B9781558603073500496?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:B9781558603073500496?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "type": "book-chapter"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1016/B978-1-55860-307-3.50049-6",
+      "notes": [
+        "Canonical title and corrected publisher DOI agree with deposited metadata."
+      ]
+    },
+    {
+      "key": "rashid2018qmix",
+      "type": "inproceedings",
+      "declared": {
+        "title": "{QMIX}: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning",
+        "author": "Rashid, Tabish and Samvelyan, Mikayel and Schroeder de Witt, Christian and Farquhar, Gregory and Foerster, Jakob and Whiteson, Shimon",
+        "booktitle": "Proceedings of the 35th International Conference on Machine Learning",
+        "series": "Proceedings of Machine Learning Research",
+        "volume": "80",
+        "pages": "4295--4304",
+        "publisher": "PMLR",
+        "year": "2018",
+        "url": "https://proceedings.mlr.press/v80/rashid18a.html"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://proceedings.mlr.press/v80/rashid18a.html",
+      "notes": []
+    },
+    {
+      "key": "yu2022surprising",
+      "type": "inproceedings",
+      "declared": {
+        "title": "The Surprising Effectiveness of {PPO} in Cooperative Multi-Agent Games",
+        "author": "Yu, Chao and Velu, Akash and Vinitsky, Eugene and Gao, Jiaxuan and Wang, Yu and Bayen, Alexandre and Wu, Yi",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "volume": "35",
+        "pages": "24611--24624",
+        "year": "2022",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9c1535a02f0ce079433344e14d910597-Abstract-Datasets_and_Benchmarks.html"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9c1535a02f0ce079433344e14d910597-Abstract-Datasets_and_Benchmarks.html",
+      "notes": []
+    },
+    {
+      "key": "dafoe2021cooperative",
+      "type": "article",
+      "declared": {
+        "title": "Cooperative {AI}: Machines Must Learn to Find Common Ground",
+        "author": "Dafoe, Allan and Bachrach, Yoram and Hadfield, Gillian and Horvitz, Eric and Larson, Kate and Graepel, Thore",
+        "journal": "Nature",
+        "volume": "593",
+        "number": "7857",
+        "pages": "33--36",
+        "year": "2021",
+        "note": "Comment",
+        "doi": "10.1038/d41586-021-01170-0",
+        "url": "https://doi.org/10.1038/d41586-021-01170-0"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1038/d41586-021-01170-0",
+        "title": [
+          "Cooperative AI: machines must learn to find common ground"
+        ],
+        "author": [
+          {
+            "given": "Allan",
+            "family": "Dafoe",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yoram",
+            "family": "Bachrach",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Gillian",
+            "family": "Hadfield",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Eric",
+            "family": "Horvitz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Kate",
+            "family": "Larson",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Thore",
+            "family": "Graepel",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature"
+        ],
+        "volume": "593",
+        "issue": "7857",
+        "page": "33-36",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              5,
+              4
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2021,
+              5,
+              6
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              5,
+              4
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1038/d41586-021-01170-0",
+        "link": [
+          {
+            "URL": "http://www.nature.com/articles/d41586-021-01170-0.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.nature.com/articles/d41586-021-01170-0",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.nature.com/articles/d41586-021-01170-0.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1038/d41586-021-01170-0",
+      "notes": []
+    },
+    {
+      "key": "huynh2006integrated",
+      "type": "article",
+      "declared": {
+        "title": "An Integrated Trust and Reputation Model for Open Multi-Agent Systems",
+        "author": "Huynh, Trung Dong and Jennings, Nicholas R. and Shadbolt, Nigel R.",
+        "journal": "Autonomous Agents and Multi-Agent Systems",
+        "volume": "13",
+        "number": "2",
+        "pages": "119--154",
+        "year": "2006",
+        "doi": "10.1007/s10458-005-6825-4",
+        "url": "https://doi.org/10.1007/s10458-005-6825-4"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1007/s10458-005-6825-4",
+        "title": [
+          "An integrated trust and reputation model for open multi-agent systems"
+        ],
+        "author": [
+          {
+            "given": "Trung Dong",
+            "family": "Huynh",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nicholas R.",
+            "family": "Jennings",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nigel R.",
+            "family": "Shadbolt",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Autonomous Agents and Multi-Agent Systems"
+        ],
+        "volume": "13",
+        "issue": "2",
+        "page": "119-154",
+        "published": {
+          "date-parts": [
+            [
+              2006,
+              3,
+              10
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2006,
+              9
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2006,
+              3,
+              10
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1007/s10458-005-6825-4",
+        "link": [
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/s10458-005-6825-4.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://link.springer.com/article/10.1007/s10458-005-6825-4/fulltext.html",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/s10458-005-6825-4",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1007/s10458-005-6825-4",
+      "notes": []
+    },
+    {
+      "key": "derieux2025eqmarl",
+      "type": "inproceedings",
+      "declared": {
+        "title": "{eQMARL}: Entangled Quantum Multi-Agent Reinforcement Learning for Distributed Cooperation over Quantum Channels",
+        "author": "DeRieux, Alexander and Saad, Walid",
+        "booktitle": "The Thirteenth International Conference on Learning Representations",
+        "year": "2025",
+        "url": "https://openreview.net/forum?id=cR5GTis5II"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://arxiv.org/abs/2405.17486v2",
+      "notes": [
+        "OpenReview page access was blocked; ICLR publication, title, authors and split-critic description verified from the author-submitted arXiv v2 and official author repository."
+      ]
+    },
+    {
+      "key": "gardiner2026coordinate",
+      "type": "misc",
+      "declared": {
+        "title": "Learning to Coordinate via Quantum Entanglement in Multi-Agent Reinforcement Learning",
+        "author": "Gardiner, John and Romero, Orlando and Tivnan, Brendan and Dal Fabbro, Nicol{\\`o} and Pappas, George J.",
+        "year": "2026",
+        "eprint": "2602.08965",
+        "archiveprefix": "arXiv",
+        "primaryclass": "cs.MA",
+        "note": "Preprint",
+        "doi": "10.48550/arXiv.2602.08965",
+        "url": "https://arxiv.org/abs/2602.08965"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://arxiv.org/abs/2602.08965",
+      "notes": []
+    },
+    {
+      "key": "dahia2026advantage",
+      "type": "misc",
+      "declared": {
+        "title": "Quantum Advantage in Multi Agent Reinforcement Learning",
+        "author": "Dahia, Simranjeet Singh and Szabo, Claudia",
+        "year": "2026",
+        "eprint": "2605.14235",
+        "archiveprefix": "arXiv",
+        "note": "Preprint",
+        "doi": "10.48550/arXiv.2605.14235",
+        "url": "https://arxiv.org/abs/2605.14235"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://arxiv.org/abs/2605.14235",
+      "notes": []
+    },
+    {
+      "key": "wehner2018internet",
+      "type": "article",
+      "declared": {
+        "title": "Quantum Internet: A Vision for the Road Ahead",
+        "author": "Wehner, Stephanie and Elkouss, David and Hanson, Ronald",
+        "journal": "Science",
+        "volume": "362",
+        "number": "6412",
+        "pages": "eaam9288",
+        "year": "2018",
+        "doi": "10.1126/science.aam9288",
+        "url": "https://doi.org/10.1126/science.aam9288"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1126/science.aam9288",
+        "title": [
+          "Quantum internet: A vision for the road ahead"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-8433-0730",
+            "authenticated-orcid": true,
+            "given": "Stephanie",
+            "family": "Wehner",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "QuTech, Delft University of Technology, Post Office Box 5046, 2600 GA Delft, Netherlands."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2023-2768",
+            "authenticated-orcid": true,
+            "given": "David",
+            "family": "Elkouss",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "QuTech, Delft University of Technology, Post Office Box 5046, 2600 GA Delft, Netherlands."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8938-2137",
+            "authenticated-orcid": true,
+            "given": "Ronald",
+            "family": "Hanson",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "QuTech, Delft University of Technology, Post Office Box 5046, 2600 GA Delft, Netherlands."
+              },
+              {
+                "name": "Kavli Institute of Nanoscience, Delft University of Technology, Post Office Box 5046, 2600 GA Delft, Netherlands."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Science"
+        ],
+        "volume": "362",
+        "issue": "6412",
+        "page": null,
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              10,
+              19
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2018,
+              10,
+              19
+            ]
+          ]
+        },
+        "published-online": null,
+        "URL": "https://doi.org/10.1126/science.aam9288",
+        "link": [
+          {
+            "URL": "https://syndication.highwire.org/content/doi/10.1126/science.aam9288",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://www.science.org/doi/pdf/10.1126/science.aam9288",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1126/science.aam9288",
+      "notes": []
+    },
+    {
+      "key": "khatri2021policies",
+      "type": "article",
+      "declared": {
+        "title": "Policies for Elementary Links in a Quantum Network",
+        "author": "Khatri, Sumeet",
+        "journal": "Quantum",
+        "volume": "5",
+        "pages": "537",
+        "year": "2021",
+        "doi": "10.22331/q-2021-09-07-537",
+        "url": "https://doi.org/10.22331/q-2021-09-07-537"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.22331/q-2021-09-07-537",
+        "title": [
+          "Policies for elementary links in a quantum network"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-9858-0511",
+            "authenticated-orcid": false,
+            "given": "Sumeet",
+            "family": "Khatri",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Hearne Institute for Theoretical Physics, Department of Physics and Astronomy, and Center for Computation and Technology, Louisiana State University, Baton Rouge, Louisiana, 70803, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Quantum"
+        ],
+        "volume": "5",
+        "issue": null,
+        "page": "537",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              9,
+              7
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.22331/q-2021-09-07-537",
+        "link": [
+          {
+            "URL": "https://quantum-journal.org/papers/q-2021-09-07-537/pdf/",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.22331/q-2021-09-07-537",
+      "notes": []
+    },
+    {
+      "key": "koch2026qoblib",
+      "type": "article",
+      "declared": {
+        "title": "The Quantum Optimization Benchmarking Library",
+        "author": "Koch, Thorsten and Bernal Neira, David E. and Chen, Ying and Cortiana, Giorgio and Egger, Daniel J. and Heese, Raoul and Hegade, Narendra N. and Gomez Cadavid, Alejandro and Huang, Rhea and Itoko, Toshinari and Kleinert, Thomas and Maciel Xavier, Pedro and Mohseni, Naeimeh and Montanez-Barrera, Jhon A. and Nakano, Koji and Nannicini, Giacomo and O'Meara, Corey and Pauckert, Justin and Proissl, Manuel and Ramesh, Anurag and Schicker, Maximilian and Shimada, Noriaki and Takeori, Mitsuharu and Valls, V{\\'i}ctor and Van Bulck, David and Woerner, Stefan and Zoufal, Christa",
+        "journal": "Nature Computational Science",
+        "volume": "6",
+        "pages": "653--671",
+        "year": "2026",
+        "doi": "10.1038/s43588-026-00991-1",
+        "url": "https://doi.org/10.1038/s43588-026-00991-1"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1038/s43588-026-00991-1",
+        "title": [
+          "The Quantum Optimization Benchmarking Library"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-1967-0077",
+            "authenticated-orcid": false,
+            "given": "Thorsten",
+            "family": "Koch",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8308-5016",
+            "authenticated-orcid": false,
+            "given": "David E.",
+            "family": "Bernal Neira",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ying",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Giorgio",
+            "family": "Cortiana",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5523-9807",
+            "authenticated-orcid": false,
+            "given": "Daniel J.",
+            "family": "Egger",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Raoul",
+            "family": "Heese",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Narendra N.",
+            "family": "Hegade",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alejandro",
+            "family": "Gomez Cadavid",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0009-4167-1226",
+            "authenticated-orcid": false,
+            "given": "Rhea",
+            "family": "Huang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Toshinari",
+            "family": "Itoko",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Thomas",
+            "family": "Kleinert",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Pedro",
+            "family": "Maciel Xavier",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Naeimeh",
+            "family": "Mohseni",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8103-4581",
+            "authenticated-orcid": false,
+            "given": "Jhon A.",
+            "family": "Montanez-Barrera",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Koji",
+            "family": "Nakano",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Giacomo",
+            "family": "Nannicini",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7056-7545",
+            "authenticated-orcid": false,
+            "given": "Corey",
+            "family": "O\u2019Meara",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Justin",
+            "family": "Pauckert",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0006-1083-1133",
+            "authenticated-orcid": false,
+            "given": "Manuel",
+            "family": "Proissl",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Anurag",
+            "family": "Ramesh",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Maximilian",
+            "family": "Schicker",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0006-3307-2221",
+            "authenticated-orcid": false,
+            "given": "Noriaki",
+            "family": "Shimada",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Mitsuharu",
+            "family": "Takeori",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "V\u00edctor",
+            "family": "Valls",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1222-4541",
+            "authenticated-orcid": false,
+            "given": "David",
+            "family": "Van Bulck",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5945-4707",
+            "authenticated-orcid": false,
+            "given": "Stefan",
+            "family": "Woerner",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4126-3141",
+            "authenticated-orcid": false,
+            "given": "Christa",
+            "family": "Zoufal",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature Computational Science"
+        ],
+        "volume": "6",
+        "issue": "6",
+        "page": "653-671",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              23
+            ]
+          ]
+        },
+        "published-print": null,
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              23
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1038/s43588-026-00991-1",
+        "link": [
+          {
+            "URL": "https://www.nature.com/articles/s43588-026-00991-1.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.nature.com/articles/s43588-026-00991-1",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.nature.com/articles/s43588-026-00991-1.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1038/s43588-026-00991-1",
+      "notes": []
+    },
+    {
+      "key": "jerbi2021policies",
+      "type": "inproceedings",
+      "declared": {
+        "title": "Parametrized Quantum Policies for Reinforcement Learning",
+        "author": "Jerbi, Sofiene and Gyurik, Casper and Marshall, Simon C. and Briegel, Hans J. and Dunjko, Vedran",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "volume": "34",
+        "pages": "28362--28375",
+        "year": "2021",
+        "url": "https://proceedings.neurips.cc/paper/2021/hash/eec96a7f788e88184c0e713456026f3f-Abstract.html"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://proceedings.neurips.cc/paper/2021/hash/eec96a7f788e88184c0e713456026f3f-Abstract.html",
+      "notes": []
+    },
+    {
+      "key": "yun2022qmarl",
+      "type": "inproceedings",
+      "declared": {
+        "title": "Quantum Multi-Agent Reinforcement Learning via Variational Quantum Circuit Design",
+        "author": "Yun, Won Joon and Kwak, Yunseok and Kim, Jae Pyoung and Cho, Hyunhee and Jung, Soyi and Park, Jihong and Kim, Joongheon",
+        "booktitle": "2022 IEEE 42nd International Conference on Distributed Computing Systems",
+        "pages": "1332--1335",
+        "publisher": "IEEE",
+        "year": "2022",
+        "doi": "10.1109/ICDCS54860.2022.00151",
+        "url": "https://doi.org/10.1109/ICDCS54860.2022.00151"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1109/icdcs54860.2022.00151",
+        "title": [
+          "Quantum Multi-Agent Reinforcement Learning via Variational Quantum Circuit Design"
+        ],
+        "author": [
+          {
+            "given": "Won Joon",
+            "family": "Yun",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Korea University,School of Electrical Engineering,Seoul,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yunseok",
+            "family": "Kwak",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Korea University,School of Electrical Engineering,Seoul,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jae Pyoung",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Korea University,School of Electrical Engineering,Seoul,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hyunhee",
+            "family": "Cho",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Sungkyunkwan University,School of Electronic and Electrical Engineering,Suwon,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Soyi",
+            "family": "Jung",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Hallym University,School of Software,Chuncheon,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jihong",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Deakin University,School of Information Technology,Geelong,Victoria,Australia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Joongheon",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Korea University,School of Electrical Engineering,Seoul,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "2022 IEEE 42nd International Conference on Distributed Computing Systems (ICDCS)"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": "1332-1335",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              7
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/icdcs54860.2022.00151",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/9912136/9912128/09912289.pdf?arnumber=9912289",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "proceedings-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1109/ICDCS54860.2022.00151",
+      "notes": []
+    },
+    {
+      "key": "park2023qmacn",
+      "type": "article",
+      "declared": {
+        "title": "Quantum Multiagent Actor--Critic Networks for Cooperative Mobile Access in Multi-{UAV} Systems",
+        "author": "Park, Chanyoung and Yun, Won Joon and Kim, Jae Pyoung and Rodrigues, Tiago Koketsu and Park, Soohyun and Jung, Soyi and Kim, Joongheon",
+        "journal": "IEEE Internet of Things Journal",
+        "volume": "10",
+        "number": "22",
+        "pages": "20033--20048",
+        "year": "2023",
+        "doi": "10.1109/JIOT.2023.3282908",
+        "url": "https://doi.org/10.1109/JIOT.2023.3282908"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1109/jiot.2023.3282908",
+        "title": [
+          "Quantum Multiagent Actor\u2013Critic Networks for Cooperative Mobile Access in Multi-UAV Systems"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-7945-2362",
+            "authenticated-orcid": false,
+            "given": "Chanyoung",
+            "family": "Park",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0405-8843",
+            "authenticated-orcid": false,
+            "given": "Won Joon",
+            "family": "Yun",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jae Pyoung",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0881-3818",
+            "authenticated-orcid": false,
+            "given": "Tiago Koketsu",
+            "family": "Rodrigues",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Graduate School of Information Sciences, Tohoku University, Sendai, Japan"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-6556-9746",
+            "authenticated-orcid": false,
+            "given": "Soohyun",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8435-0646",
+            "authenticated-orcid": false,
+            "given": "Soyi",
+            "family": "Jung",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electrical of Computer Engineering, Ajou University, Suwon, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2126-768X",
+            "authenticated-orcid": false,
+            "given": "Joongheon",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE Internet of Things Journal"
+        ],
+        "volume": "10",
+        "issue": "22",
+        "page": "20033-20048",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              11,
+              15
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/jiot.2023.3282908",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/6488907/10301752/10143981.pdf?arnumber=10143981",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1109/JIOT.2023.3282908",
+      "notes": []
+    },
+    {
+      "key": "park2023mobility",
+      "type": "article",
+      "declared": {
+        "title": "Quantum Multi-Agent Reinforcement Learning for Autonomous Mobility Cooperation",
+        "author": "Park, Soohyun and Kim, Jae Pyoung and Park, Chanyoung and Jung, Soyi and Kim, Joongheon",
+        "journal": "IEEE Communications Magazine",
+        "volume": "62",
+        "number": "6",
+        "pages": "106--112",
+        "year": "2024",
+        "doi": "10.1109/MCOM.020.2300199",
+        "url": "https://doi.org/10.1109/MCOM.020.2300199"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1109/mcom.020.2300199",
+        "title": [
+          "Quantum Multi-Agent Reinforcement Learning for Autonomous Mobility Cooperation"
+        ],
+        "author": [
+          {
+            "given": "Soohyun",
+            "family": "Park",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Korea University,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jae Pyoung",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Korea University,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Chanyoung",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Korea University,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Soyi",
+            "family": "Jung",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Ajou University,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Joongheon",
+            "family": "Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Korea University,Republic of Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE Communications Magazine"
+        ],
+        "volume": "62",
+        "issue": "6",
+        "page": "106-112",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              6
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              6
+            ]
+          ]
+        },
+        "published-online": null,
+        "URL": "https://doi.org/10.1109/mcom.020.2300199",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/35/10549530/10232949.pdf?arnumber=10232949",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1109/MCOM.020.2300199",
+      "notes": []
+    },
+    {
+      "key": "oliehoek2016dec",
+      "type": "book",
+      "declared": {
+        "title": "A Concise Introduction to Decentralized {POMDPs}",
+        "author": "Oliehoek, Frans A. and Amato, Christopher",
+        "publisher": "Springer",
+        "series": "SpringerBriefs in Intelligent Systems",
+        "year": "2016",
+        "doi": "10.1007/978-3-319-28929-8",
+        "url": "https://doi.org/10.1007/978-3-319-28929-8"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1007/978-3-319-28929-8",
+        "title": [
+          "A Concise Introduction to Decentralized POMDPs"
+        ],
+        "author": [
+          {
+            "given": "Frans A.",
+            "family": "Oliehoek",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Christopher",
+            "family": "Amato",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SpringerBriefs in Intelligent Systems"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "published": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "published-online": null,
+        "URL": "https://doi.org/10.1007/978-3-319-28929-8",
+        "link": [
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/978-3-319-28929-8.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/978-3-319-28929-8",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "book"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1007/978-3-319-28929-8",
+      "notes": []
+    },
+    {
+      "key": "lowe2017maddpg",
+      "type": "inproceedings",
+      "declared": {
+        "title": "Multi-Agent Actor--Critic for Mixed Cooperative--Competitive Environments",
+        "author": "Lowe, Ryan and Wu, Yi and Tamar, Aviv and Harb, Jean and Abbeel, Pieter and Mordatch, Igor",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "volume": "30",
+        "year": "2017",
+        "url": "https://papers.neurips.cc/paper/7217-multi-agent-actor-critic-for-mixed-cooperative-competitive-environments"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://papers.neurips.cc/paper/7217-multi-agent-actor-critic-for-mixed-cooperative-competitive-environments",
+      "notes": []
+    },
+    {
+      "key": "rabby2024performance",
+      "type": "article",
+      "declared": {
+        "title": "Performance-Aware Trust Modeling within a Human--Multi-Robot Collaboration Setting",
+        "author": "Rabby, Md Khurram Monir and Khan, Mubbashar Altaf and Jiang, Steven Xiaochun and Karimoddini, Ali",
+        "journal": "ACM Transactions on Human-Robot Interaction",
+        "volume": "13",
+        "number": "2",
+        "pages": "1--23",
+        "note": "Article 29",
+        "year": "2024",
+        "doi": "10.1145/3660648",
+        "url": "https://doi.org/10.1145/3660648"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1145/3660648",
+        "title": [
+          "Performance-Aware Trust Modeling within a Human\u2013Multi-Robot Collaboration Setting"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-3081-6388",
+            "authenticated-orcid": false,
+            "given": "Md Khurram Monir",
+            "family": "Rabby",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Electrical and Computer Engineering Department, North Carolina A&amp;T State University, Greensboro, North Carolina, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-6938-5525",
+            "authenticated-orcid": false,
+            "given": "Mubbashar Altaf",
+            "family": "Khan",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Electrical and Computer Engineering Department, North Carolina A&amp;T State University, Greensboro, North Carolina, USA and Manufacturing Engineering Department, Central State University, Wilberforce, Ohio, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-6937-927X",
+            "authenticated-orcid": false,
+            "given": "Steven Xiaochun",
+            "family": "Jiang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Industrial and Systems Engineering Department, North Carolina A&amp;T State University, Greensboro, North Carolina, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-6084-6831",
+            "authenticated-orcid": false,
+            "given": "Ali",
+            "family": "Karimoddini",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Electrical and Computer Engineering Department, North Carolina A&amp;T State University, Greensboro, North Carolina, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "ACM Transactions on Human-Robot Interaction"
+        ],
+        "volume": "13",
+        "issue": "2",
+        "page": "1-23",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              28
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              30
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              28
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1145/3660648",
+        "link": [
+          {
+            "URL": "https://dl.acm.org/doi/10.1145/3660648",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://dl.acm.org/doi/pdf/10.1145/3660648",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1145/3660648",
+      "notes": []
+    },
+    {
+      "key": "barroso2025trust",
+      "type": "inproceedings",
+      "declared": {
+        "title": "Trust-Aware Task Allocation with Quantum Optimization in Adversarial Multi-Agent Systems",
+        "author": "Barroso, Giselle Roman and Ho, Duy and Miller, Luke and Alanazi, Ahmed and Lee, Yugyung",
+        "booktitle": "2025 IEEE International Conference on Data Mining Workshops",
+        "pages": "2716--2725",
+        "publisher": "IEEE",
+        "year": "2025",
+        "doi": "10.1109/ICDMW69685.2025.00348",
+        "url": "https://doi.org/10.1109/ICDMW69685.2025.00348"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1109/icdmw69685.2025.00348",
+        "title": [
+          "Trust-Aware Task Allocation With Quantum Optimization in Adversarial Multi-Agent Systems"
+        ],
+        "author": [
+          {
+            "given": "Giselle Roman",
+            "family": "Barroso",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "California State University, Fullerton,Fullerton,CA,USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Duy",
+            "family": "Ho",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "California State University, Fullerton,Fullerton,CA,USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Luke",
+            "family": "Miller",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Missouri-Kansas City,Kansas City,MO,USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Ahmed",
+            "family": "Alanazi",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Missouri-Kansas City,Kansas City,MO,USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yugyung",
+            "family": "Lee",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Missouri-Kansas City,Kansas City,MO,USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "2025 IEEE International Conference on Data Mining Workshops (ICDMW)"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": "2716-2725",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              12
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              12
+            ]
+          ]
+        },
+        "published-online": null,
+        "URL": "https://doi.org/10.1109/icdmw69685.2025.00348",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx8/11415623/11415713/11415789.pdf?arnumber=11415789",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "proceedings-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1109/ICDMW69685.2025.00348",
+      "notes": []
+    },
+    {
+      "key": "aboumrad2026measuring",
+      "type": "misc",
+      "declared": {
+        "title": "Measuring What Matters: A Scalable Framework for Application-Level Quantum Benchmarking",
+        "author": "Aboumrad, Willie and Girotto, Claudio and Goings, Joshua and Zhao, Luning and Lopez-Ruiz, Miguel Angel and Zhu, Daiwei and Kaushik, Ananth and Ray, Sayonee and Sekwao, Samwel and Iaconis, Jason and Arrasmith, Andrew and Maksymov, Andrii and de Sereville, Yvette and Tripier, Felix and McKon, Far and Collins, Coleman and Epifanovsky, Evgeny and Yamada, Masako and Roetteler, Martin",
+        "year": "2026",
+        "eprint": "2604.11781",
+        "archiveprefix": "arXiv",
+        "note": "Preprint",
+        "doi": "10.48550/arXiv.2604.11781",
+        "url": "https://arxiv.org/abs/2604.11781"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://arxiv.org/abs/2604.11781",
+      "notes": []
+    },
+    {
+      "key": "hayek1945knowledge",
+      "type": "article",
+      "declared": {
+        "title": "The Use of Knowledge in Society",
+        "author": "Hayek, Friedrich A.",
+        "journal": "The American Economic Review",
+        "volume": "35",
+        "number": "4",
+        "pages": "519--530",
+        "year": "1945",
+        "url": "https://www.aeaweb.org/aer/top20/35.4.519-530.pdf"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://www.aeaweb.org/aer/top20/35.4.519-530.pdf",
+      "notes": []
+    },
+    {
+      "key": "coase1937firm",
+      "type": "article",
+      "declared": {
+        "title": "The Nature of the Firm",
+        "author": "Coase, Ronald H.",
+        "journal": "Economica",
+        "volume": "4",
+        "number": "16",
+        "pages": "386--405",
+        "year": "1937",
+        "doi": "10.1111/j.1468-0335.1937.tb00002.x",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1111/j.1468-0335.1937.tb00002.x",
+        "title": [
+          "The Nature of the Firm"
+        ],
+        "author": [
+          {
+            "given": "R. H.",
+            "family": "Coase",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Economica"
+        ],
+        "volume": "4",
+        "issue": "16",
+        "page": "386-405",
+        "published": {
+          "date-parts": [
+            [
+              1937,
+              11
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
+        "link": [
+          {
+            "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1468-0335.1937.tb00002.x",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1468-0335.1937.tb00002.x",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1111/j.1468-0335.1937.tb00002.x",
+      "notes": []
+    },
+    {
+      "key": "ostrom1990commons",
+      "type": "book",
+      "declared": {
+        "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+        "author": "Ostrom, Elinor",
+        "publisher": "Cambridge University Press",
+        "series": "Political Economy of Institutions and Decisions",
+        "year": "1990",
+        "doi": "10.1017/CBO9780511807763",
+        "url": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1017/cbo9780511807763",
+        "title": [
+          "Governing the Commons"
+        ],
+        "author": [
+          {
+            "given": "Elinor",
+            "family": "Ostrom",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [],
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "published": {
+          "date-parts": [
+            [
+              1990,
+              11,
+              30
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1017/cbo9780511807763",
+        "link": null,
+        "type": "monograph"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1017/CBO9780511807763",
+      "notes": [
+        "title/subtitle typography compared with publisher page"
+      ]
+    },
+    {
+      "key": "nobel2022background",
+      "type": "misc",
+      "declared": {
+        "title": "The {Nobel} Prize in Physics 2022: Scientific Background",
+        "author": "{The Royal Swedish Academy of Sciences}",
+        "year": "2022",
+        "note": "Official scientific background for the 2022 physics prize",
+        "url": "https://www.nobelprize.org/prizes/physics/2022/advanced-information/"
+      },
+      "status": "verified_primary_record",
+      "primary_record": "https://www.nobelprize.org/prizes/physics/2022/advanced-information/",
+      "notes": []
+    },
+    {
+      "key": "mironowicz2023rendezvous",
+      "type": "article",
+      "declared": {
+        "title": "Entangled Rendezvous: A Possible Application of {Bell} Non-Locality for Mobile Agents on Networks",
+        "author": "Mironowicz, Piotr",
+        "journal": "New Journal of Physics",
+        "volume": "25",
+        "number": "1",
+        "pages": "013023",
+        "year": "2023",
+        "doi": "10.1088/1367-2630/acb22d",
+        "url": "https://doi.org/10.1088/1367-2630/acb22d"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1088/1367-2630/acb22d",
+        "title": [
+          "Entangled rendezvous: a possible application of Bell non-locality for mobile agents on networks"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-4122-5372",
+            "authenticated-orcid": true,
+            "given": "P",
+            "family": "Mironowicz",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "New Journal of Physics"
+        ],
+        "volume": "25",
+        "issue": "1",
+        "page": "013023",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              26
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1088/1367-2630/acb22d",
+        "link": [
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d",
+            "content-type": "text/html",
+            "content-version": "am",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d/pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d/pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d/pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d/pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d/pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "similarity-checking"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/acb22d/pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1088/1367-2630/acb22d",
+      "notes": []
+    },
+    {
+      "key": "viola2024rendezvous",
+      "type": "article",
+      "declared": {
+        "title": "Quantum Strategies for Rendezvous and Domination Tasks on Graphs with Mobile Agents",
+        "author": "Viola, Giuseppe and Mironowicz, Piotr",
+        "journal": "Physical Review A",
+        "volume": "109",
+        "number": "4",
+        "pages": "042201",
+        "year": "2024",
+        "doi": "10.1103/PhysRevA.109.042201",
+        "url": "https://doi.org/10.1103/PhysRevA.109.042201"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1103/physreva.109.042201",
+        "title": [
+          "Quantum strategies for rendezvous and domination tasks on graphs with mobile agents"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-0495-3039",
+            "authenticated-orcid": true,
+            "given": "Giuseppe",
+            "family": "Viola",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "International Centre for Theory of Quantum Technologies, University of Gda\u0144sk, Wita Stwosza 63, 80-308 Gda\u0144sk, Poland"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4122-5372",
+            "authenticated-orcid": true,
+            "given": "Piotr",
+            "family": "Mironowicz",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "International Centre for Theory of Quantum Technologies, University of Gda\u0144sk, Wita Stwosza 63, 80-308 Gda\u0144sk, Poland"
+              },
+              {
+                "name": "Department of Physics, Stockholm University, S-10691 Stockholm, Sweden"
+              },
+              {
+                "name": "Department of Algorithms and System Modeling, Faculty of Electronics, Telecommunications and Informatics, Gda\u0144sk University of Technology, 80-308 Gda\u0144sk, Poland"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Physical Review A"
+        ],
+        "volume": "109",
+        "issue": "4",
+        "page": null,
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              4
+            ]
+          ]
+        },
+        "published-print": null,
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              4
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1103/physreva.109.042201",
+        "link": [
+          {
+            "URL": "https://link.aps.org/article/10.1103/PhysRevA.109.042201",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRevA.109.042201/fulltext",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1103/PhysRevA.109.042201",
+      "notes": []
+    },
+    {
+      "key": "tucker2024rendezvous",
+      "type": "article",
+      "declared": {
+        "title": "Quantum-Assisted Rendezvous on Graphs: Explicit Algorithms and Quantum Computer Simulations",
+        "author": "Tucker, J. and Strange, P. and Mironowicz, P. and Quintanilla, J.",
+        "journal": "New Journal of Physics",
+        "volume": "26",
+        "number": "9",
+        "pages": "093038",
+        "year": "2024",
+        "doi": "10.1088/1367-2630/ad78f8",
+        "url": "https://doi.org/10.1088/1367-2630/ad78f8"
+      },
+      "status": "verified_publisher_metadata",
+      "metadata": {
+        "DOI": "10.1088/1367-2630/ad78f8",
+        "title": [
+          "Quantum-assisted rendezvous on graphs: explicit algorithms and quantum computer simulations"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0003-8331-0636",
+            "authenticated-orcid": false,
+            "given": "J",
+            "family": "Tucker",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5818-8032",
+            "authenticated-orcid": true,
+            "given": "P",
+            "family": "Strange",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4122-5372",
+            "authenticated-orcid": true,
+            "given": "P",
+            "family": "Mironowicz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8572-730X",
+            "authenticated-orcid": true,
+            "given": "J",
+            "family": "Quintanilla",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "New Journal of Physics"
+        ],
+        "volume": "26",
+        "issue": "9",
+        "page": "093038",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              25
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1088/1367-2630/ad78f8",
+        "link": [
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8",
+            "content-type": "text/html",
+            "content-version": "am",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8/pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8/pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8/pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8/pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8/pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "similarity-checking"
+          },
+          {
+            "URL": "https://iopscience.iop.org/article/10.1088/1367-2630/ad78f8/pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "metadata_url": "https://api.crossref.org/works/10.1088/1367-2630/ad78f8",
+      "notes": []
+    }
+  ],
+  "scope": "All references verified against publisher-deposited bibliographic metadata, official proceedings, author-submitted preprints, AEA reprint, or official Nobel Prize record. Web access restrictions and substantive metadata differences are retained in notes; no claim that every publisher hosts an open PDF."
+}

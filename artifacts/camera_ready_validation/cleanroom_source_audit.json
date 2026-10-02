@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "root": "/workspace/scratch/5b69d24fb872/release/cleanroom",
+  "main": "main.tex",
+  "counts": {
+    "tex_files": 27,
+    "graphics": 8,
+    "bibliographies": 1,
+    "errors": 0,
+    "warnings": 0
+  },
+  "findings": []
+}

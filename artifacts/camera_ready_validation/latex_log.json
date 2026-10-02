@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "log": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/main.log",
+  "pages": 28,
+  "counts": {
+    "errors": 0,
+    "warnings": 13
+  },
+  "findings": [
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 633,
+      "message": "Underfull \\hbox (badness 1502) in paragraph at lines 12--13"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 647,
+      "message": "Underfull \\hbox (badness 10000) in paragraph at lines 17--18"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 653,
+      "message": "Underfull \\hbox (badness 1609) in paragraph at lines 17--18"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 686,
+      "message": "Underfull \\vbox (badness 10000) has occurred while \\output is active []"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 689,
+      "message": "Underfull \\vbox (badness 10000) has occurred while \\output is active []"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 696,
+      "message": "Underfull \\hbox (badness 3919) in paragraph at lines 269--277"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 702,
+      "message": "Underfull \\hbox (badness 10000) in paragraph at lines 269--277"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 708,
+      "message": "Underfull \\hbox (badness 2310) in paragraph at lines 269--277"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 714,
+      "message": "Underfull \\hbox (badness 7796) in paragraph at lines 269--277"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 720,
+      "message": "Underfull \\hbox (badness 10000) in paragraph at lines 24--25"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 729,
+      "message": "Underfull \\hbox (badness 3019) in paragraph at lines 24--25"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 749,
+      "message": "Underfull \\hbox (badness 1490) in paragraph at lines 22--23"
+    },
+    {
+      "severity": "warning",
+      "code": "underfull_box",
+      "line": 783,
+      "message": "Underfull \\vbox (badness 1264) has occurred while \\output is active []"
+    }
+  ]
+}

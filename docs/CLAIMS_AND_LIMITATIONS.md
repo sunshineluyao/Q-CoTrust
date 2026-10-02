@@ -6,7 +6,7 @@
 - “The local/high-order/restricted cell is the prespecified structural test.”
 - “The A/I/T cube distinguishes analytical policy value, physical-resource value, and technical-control value.”
 - “A learned analytical quantum policy can help even when a priced physical pair stock does not.”
-- “Certification, abstention, and capacity-limited review prevent indiscriminate use but can themselves drive gains.”
+- “Certification, abstention, and eligibility-limited review prevent indiscriminate use but can themselves drive gains.”
 - “The one-bit, pooled-information, separable-payoff, exact-rule, and centralized-oracle controls constrain attribution.”
 - “In the specified one-step labelled-K3 game, exact enumeration gives a 5/9 no-message classical optimum and the published ideal Bell strategy gives 7/12.”
 - “The K3 pilot is a structural application check; value-aware pair use remains selective under finite stock and normalized costs.”

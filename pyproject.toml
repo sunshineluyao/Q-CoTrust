@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qcotrust"
-version = "0.3.0"
+version = "0.4.0"
 description = "Role-separated benchmark for quantum adoption in distributed human-AI trust systems"
 readme = "README.md"
 requires-python = ">=3.12"
 license = {text = "MIT"}
-authors = [{name = "Anonymous Authors"}]
+authors = [{name = "Luyao Zhang", email = "lz183@duke.edu"}]
 dependencies = [
   "numpy==2.3.5",
   "pandas==2.2.3",

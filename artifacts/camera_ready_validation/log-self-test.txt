@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "positive_fixture_passed": true,
+  "negative_fixture_failed": true,
+  "negative_codes": [
+    "overfull_box",
+    "rerun_required",
+    "undefined_reference"
+  ]
+}

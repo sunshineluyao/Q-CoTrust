@@ -45,6 +45,11 @@ def annotate_svg(path: Path) -> None:
 
 
 def save_figure(fig: plt.Figure, stem: Path) -> dict[str, str]:
+    from matplotlib.text import Text
+    for ax in fig.axes:
+        ax.patch.set_visible(False)
+    for text in fig.findobj(Text):
+        text.set_fontsize(max(9.5, text.get_fontsize()))
     stem.parent.mkdir(parents=True, exist_ok=True)
     outputs: dict[str, str] = {}
     for suffix in ("pdf", "svg", "png"):
@@ -59,10 +64,10 @@ def save_figure(fig: plt.Figure, stem: Path) -> dict[str, str]:
     return outputs
 
 
-def panel_title(ax: plt.Axes, letter: str, title: str) -> None:
-    ax.text(0.0, 1.055, letter, transform=ax.transAxes, color=SPECTRAL,
+def panel_title(ax: plt.Axes, letter: str, title: str, *, y: float=1.055) -> None:
+    ax.text(0.0, y, letter, transform=ax.transAxes, color=SPECTRAL,
             fontsize=10.8, fontweight="semibold", va="bottom")
-    ax.text(0.085, 1.055, title, transform=ax.transAxes, color=INK,
+    ax.text(0.085, y, title, transform=ax.transAxes, color=INK,
             fontsize=10.8, fontweight="semibold", va="bottom")
 
 
@@ -141,8 +146,8 @@ def draw_scene(ax: plt.Axes) -> None:
     ax.add_patch(FancyArrowPatch((.78, .31), (.69, .50), connectionstyle="arc3,rad=-.12",
                                  arrowstyle="-|>", mutation_scale=8, color=TEAL, lw=1.1))
     draw_no_radio(ax, .66, .33)
-    ax.text(.60, .035, "one local move · no message\naudit after mission",
-            fontsize=7.15, color=INK, ha="center", va="bottom", linespacing=1.28)
+    ax.text(.60, -.025, "one local move · no message\naudit after mission",
+            fontsize=7.15, color=INK, ha="center", va="bottom", linespacing=1.42)
 
 
 def draw_protocol_bounds(ax: plt.Axes, bounds: pd.DataFrame) -> None:
@@ -172,7 +177,7 @@ def draw_protocol_bounds(ax: plt.Axes, bounds: pd.DataFrame) -> None:
         ax.plot([.52, line_end], [yy, yy], color=HAZE, lw=1.0, zorder=1)
         ax.scatter(value, yy, s=36, marker=marker, facecolor=PAPER,
                    edgecolor=color, linewidth=1.35, zorder=3)
-        label_x = value - .04 if value > .98 else value + .032
+        label_x = value - .055 if value > .98 else value + .055
         ax.text(label_x, yy, f"{value:.3f}", fontsize=8.2,
                 va="center", ha="right" if value > .98 else "left", color=INK)
     ax.set_yticks(y, labels)
@@ -186,8 +191,8 @@ def draw_protocol_bounds(ax: plt.Axes, bounds: pd.DataFrame) -> None:
     ax.spines["right"].set_visible(False)
     ax.spines["left"].set_visible(False)
     ax.spines["bottom"].set_color(HAZE)
-    ax.text(.79, 3.47, r"ideal gain $=1/36$", fontsize=7.8,
-            color=SPECTRAL, ha="center")
+    ax.text(.55, 1.20, r"ideal gain $=1/36$", transform=ax.transAxes,
+            fontsize=9.5, color=SPECTRAL, ha="center")
 
 
 def mean_ci(values: np.ndarray, key: str) -> tuple[float, float, float]:
@@ -198,7 +203,7 @@ def mean_ci(values: np.ndarray, key: str) -> tuple[float, float, float]:
 
 
 def draw_resource_results(ax: plt.Axes, seed_metrics: pd.DataFrame) -> None:
-    panel_title(ax, "c", "Resource-adjusted pilot")
+    panel_title(ax, "c", "Resource-adjusted pilot", y=1.48)
     centers = np.asarray(sorted(seed_metrics.visibility_center.unique()), dtype=float)
     deltas, delta_low, delta_high = [], [], []
     rates, rate_low, rate_high = [], [], []
@@ -221,6 +226,7 @@ def draw_resource_results(ax: plt.Axes, seed_metrics: pd.DataFrame) -> None:
     ax.set_ylim(-.001, .0152)
     ax.set_xticks(centers)
     ax.set_xticklabels([f"{item:.2f}" for item in centers])
+    ax.yaxis.set_major_locator(plt.MaxNLocator(4))
     ax.set_xlabel("Pair-visibility center")
     ax.set_ylabel("Full − classical net utility", color=SPECTRAL)
     ax.tick_params(axis="y", colors=SPECTRAL)
@@ -246,13 +252,13 @@ def draw_resource_results(ax: plt.Axes, seed_metrics: pd.DataFrame) -> None:
 
     threshold = float(seed_metrics.break_even_visibility.iloc[0])
     cost = float(seed_metrics.quantum_incremental_cost.iloc[0])
-    ax.text(.02, .96, "○ utility", transform=ax.transAxes, fontsize=7.8,
+    ax.text(.02, 1.30, "○ utility", transform=ax.transAxes, fontsize=9.5,
             color=SPECTRAL, va="top")
-    ax.text(.34, .96, "◇ pair use (%)", transform=ax.transAxes, fontsize=7.8,
+    ax.text(.32, 1.30, "◇ pair use (%)", transform=ax.transAxes, fontsize=9.5,
             color=TEAL, va="top")
-    ax.text(.02, .84, rf"gate: $\nu>{threshold:.3f}$ · $c={cost:.3f}$",
+    ax.text(.02, 1.10, rf"gate: $\nu>{threshold:.3f}$ · $c={cost:.3f}$",
             transform=ax.transAxes, fontsize=7.45, color=SLATE, va="top")
-    ax.text(.02, .74, r"$v=2$ · high risk · 30 seeds", transform=ax.transAxes,
+    ax.text(.55, 1.10, r"$v=2$ · high risk · 30 seeds", transform=ax.transAxes,
             fontsize=7.45, color=SLATE, va="top")
 
 
@@ -264,12 +270,10 @@ def make_figure(bounds: pd.DataFrame, seed_metrics: pd.DataFrame, output_dir: Pa
         "xtick.labelsize": 7.9,
         "ytick.labelsize": 7.9,
     })
-    fig = plt.figure(figsize=(7.2, 3.45))
-    grid = fig.add_gridspec(1, 3, width_ratios=[1.00, 1.03, 1.12], wspace=.72,
-                            left=.035, right=.955, top=.86, bottom=.22)
-    draw_scene(fig.add_subplot(grid[0, 0]))
-    draw_protocol_bounds(fig.add_subplot(grid[0, 1]), bounds)
-    draw_resource_results(fig.add_subplot(grid[0, 2]), seed_metrics)
+    fig = plt.figure(figsize=(7.2, 5.6))
+    draw_scene(fig.add_axes([.025,.54,.37,.34]))
+    draw_protocol_bounds(fig.add_axes([.61,.57,.32,.31]), bounds)
+    draw_resource_results(fig.add_axes([.15,.18,.70,.20]), seed_metrics)
     fig.text(.5, .055,
              "Pilot scope: labelled K3 · one synchronous move · check-later · exact expected scoring; no robot or QPU was run.",
              ha="center", va="center", fontsize=7.8, color=SLATE)

@@ -1,0 +1,2381 @@
+{
+  "files": [
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+    "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg"
+  ],
+  "record_count": 322,
+  "contained_text": 4,
+  "free_text": 318,
+  "passed": 322,
+  "failed": 0,
+  "records": [
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0032",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0033",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0034",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0035",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0036",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0037",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0038",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0039",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0040",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0041",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0042",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0043",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0044",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0045",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0046",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0047",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0048",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0049",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0050",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0051",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0052",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0053",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0054",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg",
+      "text_id": "fig_boundary_and_roles_v7-text-0055",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg",
+      "text_id": "fig_camera_ready_sensitivity-text-0028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg",
+      "text_id": "txt-evidence-open-questions-v7-032",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-011",
+      "container_id": "role-A-container",
+      "padding": 2.0,
+      "status": "PASS",
+      "container_shape": "circle",
+      "container_box": [
+        196.0,
+        90.0,
+        32.0,
+        32.0
+      ],
+      "text_box": [
+        207.213,
+        101.016,
+        9.248,
+        9.384
+      ],
+      "expanded_text_box": [
+        205.713,
+        99.516,
+        12.248,
+        12.384
+      ],
+      "gaps": {
+        "left": 11.212999999999994,
+        "right": 11.539000000000016,
+        "top": 11.016000000000005,
+        "bottom": 11.599999999999994
+      },
+      "failures": {},
+      "boundary_failures": []
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-013",
+      "container_id": "role-I-container",
+      "padding": 2.0,
+      "status": "PASS",
+      "container_shape": "circle",
+      "container_box": [
+        196.0,
+        222.0,
+        32.0,
+        32.0
+      ],
+      "text_box": [
+        209.627,
+        233.206,
+        4.76,
+        9.1936
+      ],
+      "expanded_text_box": [
+        208.127,
+        231.706,
+        7.76,
+        12.1936
+      ],
+      "gaps": {
+        "left": 13.62700000000001,
+        "right": 13.613,
+        "top": 11.205999999999989,
+        "bottom": 11.600400000000008
+      },
+      "failures": {},
+      "boundary_failures": []
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_general_framework_v7.svg",
+      "text_id": "txt-general-framework-v7-015",
+      "container_id": "role-T-container",
+      "padding": 2.0,
+      "status": "PASS",
+      "container_shape": "circle",
+      "container_box": [
+        356.0,
+        96.0,
+        32.0,
+        32.0
+      ],
+      "text_box": [
+        367.886,
+        107.206,
+        8.228,
+        9.1936
+      ],
+      "expanded_text_box": [
+        366.386,
+        105.706,
+        11.228,
+        12.1936
+      ],
+      "gaps": {
+        "left": 11.886000000000024,
+        "right": 11.885999999999967,
+        "top": 11.206000000000003,
+        "bottom": 11.600399999999993
+      },
+      "failures": {},
+      "boundary_failures": []
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0032",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0033",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0034",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0035",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0036",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0037",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0038",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0039",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0040",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg",
+      "text_id": "fig_learning_and_hard_cell_v7-text-0041",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-032",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-033",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-034",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-035",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-036",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-037",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-039",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-040",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-041",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-042",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-043",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-044",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-045",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-046",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-047",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-048",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg",
+      "text_id": "txt-literature-positioning-v7-038",
+      "container_id": "figure1-row-focus",
+      "padding": 0.0,
+      "status": "PASS",
+      "container_shape": "rect",
+      "container_box": [
+        636.0,
+        362.0,
+        261.0,
+        35.0
+      ],
+      "text_box": [
+        640.595,
+        374.253,
+        77.622,
+        14.739
+      ],
+      "expanded_text_box": [
+        640.595,
+        374.253,
+        77.622,
+        14.739
+      ],
+      "gaps": {
+        "left": 4.595000000000027,
+        "right": 178.78300000000002,
+        "top": 12.252999999999986,
+        "bottom": 8.008000000000038
+      },
+      "failures": {},
+      "boundary_failures": []
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0032",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0033",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0034",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0035",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0036",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0037",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0038",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0039",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0040",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0041",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0042",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0043",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0044",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0045",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0046",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg",
+      "text_id": "fig_robot_rendezvous_pilot_v75-text-0047",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0001",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0002",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0003",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0004",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0005",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0006",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0007",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0008",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0009",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0010",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0011",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0012",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0013",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0014",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0015",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0016",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0017",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0018",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0019",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0020",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0021",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0022",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0023",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0024",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0025",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0026",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0027",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0028",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0029",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0030",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0031",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0032",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0033",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0034",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0035",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0036",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0037",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0038",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0039",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    },
+    {
+      "svg": "/workspace/scratch/5b69d24fb872/release/NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg",
+      "text_id": "fig_stress_tests_v7-text-0040",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    }
+  ]
+}

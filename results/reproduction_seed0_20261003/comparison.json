@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-10-02T17:53:58.178006+00:00",
+  "paired_rows": 24,
+  "shared_numeric_columns": [
+    "audit_rate",
+    "certification_rate",
+    "certification_rejection_rate",
+    "coordination_rate",
+    "entanglement_rate",
+    "escalation_rate",
+    "fallback_rate",
+    "gross_utility",
+    "mean_used_visibility",
+    "message_rate",
+    "net_utility",
+    "quantum_model_rate",
+    "resource_cost",
+    "seed",
+    "success_rate",
+    "trust_mae",
+    "verified_value"
+  ],
+  "max_absolute_difference": 4.927136476595706e-11,
+  "tolerance": 1e-09,
+  "mismatched_values": 0,
+  "wall_seconds": 4.105001247000473,
+  "python": "3.12.14",
+  "engine_sha256": "2767c4efa8565684c9eb66447b1790c80e90cdd7045e730fbdc52a718d71d56f",
+  "archive_seed_sha256": "bc24c59ead79b797f952c16c80384de735f8cc7c2007fe064bd170a2ee36e436",
+  "scope": "Fresh retraining of all eight role settings and all three adapters for seed 0; not a rerun of the complete 30-seed archive."
+}

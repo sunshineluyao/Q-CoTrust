@@ -144,11 +144,12 @@ def _panel_title(ax: plt.Axes, letter: str, title: str, *, x_title: float = 0.08
 
 
 def _clean_axis(ax: plt.Axes, *, zero_x: bool = False, zero_y: bool = False) -> None:
+    ax.patch.set_visible(False)
     ax.tick_params(length=2.5, width=0.7, color=HAZE, pad=3)
-    ax.spines["left"].set_color(HAZE)
+    ax.spines["left"].set_visible(False)
     ax.spines["bottom"].set_color(HAZE)
     if zero_x:
-        ax.axvline(0, color=INK, lw=0.9, alpha=.72, zorder=0)
+        ax.axvline(0, ymin=0, ymax=.975, color=INK, lw=0.9, alpha=.72, zorder=0)
     if zero_y:
         ax.axhline(0, color=INK, lw=0.9, alpha=.72, zorder=0)
 
@@ -253,8 +254,6 @@ def learning_and_hard_cell(seed_metrics: pd.DataFrame, learning: pd.DataFrame, o
         )
         ax_l.scatter(episodes[-1], means[-1], s=22 if method == "qcot_ait" else 14,
                      facecolor=PAPER, edgecolor=color, linewidth=1.3, zorder=3)
-        ax_l.text(123.5, means[-1] + label_shift[method], endpoint_short[method],
-                  fontsize=9.2, color=color, va="center", fontweight="semibold" if method == "qcot_ait" else "normal")
     _panel_title(ax_l, "a", "Learning traces in the hard cell")
     ax_l.text(0, 1.015, "adapter mean within seed · 9-episode centered smooth", transform=ax_l.transAxes,
               fontsize=9.3, color=SLATE, va="bottom")
@@ -293,7 +292,7 @@ def learning_and_hard_cell(seed_metrics: pd.DataFrame, learning: pd.DataFrame, o
               fontsize=9.3, color=SLATE, va="bottom")
     ax_r.set_xlabel("Net utility per task")
     ax_r.set_yticks(y, [METHOD_LABEL[item] for item in methods])
-    ax_r.set_xlim(.04, .48)
+    ax_r.set_xlim(0, .48)
     ax_r.set_ylim(-.65, len(methods) - .35)
     ax_r.xaxis.set_major_locator(plt.MaxNLocator(5))
     _clean_axis(ax_r)
@@ -359,8 +358,7 @@ def boundary_and_roles(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str
         ("local", "high_order", "Local · high-order"),
     ]
     y = np.arange(len(rows))[::-1]
-    ax_l.axhspan(y[-1] - .43, y[-1] + .43, color=SPECTRAL, alpha=.05, zorder=0)
-    offsets = {"one_bit": .13, "restricted": -.13}
+    offsets = {"one_bit": .20, "restricted": -.20}
     markers = {"one_bit": "o", "restricted": "D"}
     labels = {"one_bit": "1-bit", "restricted": "Restricted"}
     for row_y, (information, payoff, _) in zip(y, rows):
@@ -381,15 +379,15 @@ def boundary_and_roles(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str
                          facecolor=PAPER if communication == "restricted" else color,
                          edgecolor=color, linewidth=1.35, zorder=3)
             if mean < -.012:
-                ax_l.text(high + .003, yy, f"{mean:+.3f}", ha="left", va="center", fontsize=9.3, color=color)
+                ax_l.text(.105, yy, f"{mean:+.3f}", ha="left", va="center", fontsize=9.3, color=color)
             else:
-                ax_l.text(high + .003, yy, f"{mean:+.3f}", ha="left", va="center", fontsize=9.3, color=color)
+                ax_l.text(.105, yy, f"{mean:+.3f}", ha="left", va="center", fontsize=9.3, color=color)
     _panel_title(ax_l, "a", "Eight-cell adoption boundary")
     ax_l.text(0, 1.015, "full A+I+T − strong trust-classical", transform=ax_l.transAxes,
               fontsize=9.3, color=SLATE, va="bottom")
     ax_l.set_xlabel("Paired net-utility difference")
     ax_l.set_yticks(y, [row[2] for row in rows])
-    ax_l.set_xlim(-.055, .095)
+    ax_l.set_xlim(-.055, .145)
     ax_l.set_ylim(-.58, len(rows) - .42)
     ax_l.xaxis.set_major_locator(plt.MaxNLocator(5))
     _clean_axis(ax_l, zero_x=True)
@@ -419,13 +417,13 @@ def boundary_and_roles(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str
         ax_r.plot([low, high], [row_y, row_y], color=color, lw=1.55, solid_capstyle="round", zorder=2)
         ax_r.scatter(mean, row_y, marker=marker, s=36, facecolor=PAPER,
                      edgecolor=color, linewidth=1.45, zorder=3)
-        ax_r.text(high + .0035, row_y, f"{mean:+.3f}", fontsize=9.3, va="center", color=INK)
+        ax_r.text(.135, row_y, f"{mean:+.3f}", fontsize=9.3, va="center", color=INK)
     _panel_title(ax_r, "b", "Separated role effects")
     ax_r.text(0, 1.015, "paired marginal and conditional contrasts", transform=ax_r.transAxes,
               fontsize=9.3, color=SLATE, va="bottom")
     ax_r.set_xlabel("Paired net-utility effect")
     ax_r.set_yticks(yy, [item[0] for item in contrasts])
-    ax_r.set_xlim(-.04, .13)
+    ax_r.set_xlim(-.04, .185)
     ax_r.set_ylim(-.58, len(contrasts) - .42)
     ax_r.xaxis.set_major_locator(plt.MaxNLocator(5))
     _clean_axis(ax_r, zero_x=True)
@@ -505,8 +503,6 @@ def stress_tests(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str]:
         axes[0].plot(levels, means, color=color, lw=1.9 if method == "qcot_ait" else 1.15,
                      ls=METHOD_LINE[method], marker="o", ms=3.1,
                      markerfacecolor=PAPER, markeredgewidth=.9)
-        axes[0].text(levels[-1] + .012, means[-1] + shift[method], short[method], color=color,
-                     fontsize=9.3, va="center", fontweight="semibold" if method == "qcot_ait" else "normal")
     _panel_title(axes[0], "a", "Strategic unreliability", x_title=.12)
     axes[0].set_xlabel("Unreliable workers")
     axes[0].set_ylabel("Verified task success")
@@ -539,8 +535,6 @@ def stress_tests(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str]:
     _panel_title(axes[1], "b", "Net-value contrast", x_title=.12)
     axes[1].set_xlabel("Mean pair visibility")
     axes[1].set_ylabel("Full − strong classical")
-    axes[1].text(.76, .97, "certification floor", transform=axes[1].get_xaxis_transform(),
-                 ha="right", va="top", fontsize=9.3, color=OCHRE, rotation=90)
     axes[1].yaxis.set_major_locator(plt.MaxNLocator(4))
     _clean_axis(axes[1], zero_y=True)
 
@@ -554,8 +548,6 @@ def stress_tests(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str]:
     axes[2].set_xlabel("Mean pair visibility")
     axes[2].set_ylabel("Pair-use rate")
     axes[2].yaxis.set_major_formatter(lambda x, pos: f"{x:.0%}")
-    axes[2].text(.76, .97, "certification floor", transform=axes[2].get_xaxis_transform(),
-                 ha="right", va="top", fontsize=9.3, color=OCHRE, rotation=90)
     axes[2].yaxis.set_major_locator(plt.MaxNLocator(4))
     _clean_axis(axes[2])
 
@@ -566,7 +558,7 @@ def stress_tests(seed_metrics: pd.DataFrame, output_dir: Path) -> list[str]:
         frameon=False,
         ncol=4,
         loc="lower center",
-        bbox_to_anchor=(.5, .070),
+        bbox_to_anchor=(.5, .040),
         title="Method color / line (panel a)",
         title_fontsize=9.1,
         fontsize=9.1,

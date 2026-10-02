@@ -1,0 +1,218 @@
+{
+  "iconography_mode": "minimal-scientific",
+  "semantic_graphics": [
+    {
+      "concept": "learned analytical correlation",
+      "visual_encoding": "Circuit, network topology or routing branch with a descriptive label and directed modeled flow.",
+      "shape_ids": [
+        "asset-general-framework-v7-objective-circuit-225-90",
+        "txt-general-framework-v7-012"
+      ],
+      "origin": "Original editable Q-CoTrust vector family; protected-band layout repaired without changing semantics.",
+      "evidence_implication": "Ideal CPU-sampled joint probabilities, not separated classical execution.",
+      "file": "figures_camera_ready/fig_general_framework_v7.svg"
+    },
+    {
+      "concept": "finite quantum resource",
+      "visual_encoding": "Circuit, network topology or routing branch with a descriptive label and directed modeled flow.",
+      "shape_ids": [
+        "asset-general-framework-v7-quantum-network-stock-248-222",
+        "txt-general-framework-v7-014"
+      ],
+      "origin": "Original editable Q-CoTrust vector family; protected-band layout repaired without changing semantics.",
+      "evidence_implication": "Modeled stock, decay, visibility and price, not measured hardware.",
+      "file": "figures_camera_ready/fig_general_framework_v7.svg"
+    },
+    {
+      "concept": "classical controls",
+      "visual_encoding": "Circuit, network topology or routing branch with a descriptive label and directed modeled flow.",
+      "shape_ids": [
+        "asset-general-framework-v7-abstention-gate-365-126",
+        "txt-general-framework-v7-016"
+      ],
+      "origin": "Original editable Q-CoTrust vector family; protected-band layout repaired without changing semantics.",
+      "evidence_implication": "Certification, fallback and eligible review; not social trust.",
+      "file": "figures_camera_ready/fig_general_framework_v7.svg"
+    }
+  ],
+  "palette": {
+    "ink": "#0B1636",
+    "surface": "#F4F7FF",
+    "primary": "#315EFB",
+    "secondary": "#008FA8",
+    "status_accent": "#8250DF",
+    "divider": "#D9E2F2"
+  },
+  "composition_mechanism": "Protected heading, metadata, marks, legend and caption bands; separate A/I/T operations and reserved routes.",
+  "grayscale_encoding": "Role letters, descriptive labels, marker shapes, solid/dashed line types and direct protocol names retain distinctions.",
+  "figures": [
+    {
+      "master": "figures_camera_ready/fig_boundary_and_roles_v7.svg",
+      "publication_export": "figures_camera_ready/fig_boundary_and_roles_v7.pdf",
+      "source_sha256": "986fcc6cb1382fe73d0e297ca6d5bf2c6b5630b4f6271f105e9c3f1212927393",
+      "export_sha256": "15116ae8a21de56e11f9af099a60d81a255701f0a22c9162d1da0f240f7517e6",
+      "width": "5.5 in at full text width",
+      "evidence_status": "descriptive synthetic simulation or exact derived bound",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:boundary",
+      "compiled_number": "3",
+      "compiled_page": 7,
+      "source_tex": "sections/05_results.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "results/reference_v2/"
+    },
+    {
+      "master": "figures_camera_ready/fig_camera_ready_sensitivity.svg",
+      "publication_export": "figures_camera_ready/fig_camera_ready_sensitivity.pdf",
+      "source_sha256": "1bea66cc034d0fa3089d3b2b56658295641cb45ae9cfe52eac4ce5b6d8eefd14",
+      "export_sha256": "08341558b6e697afbef65796dd986a7fedb01c514374726109ef2e559c85c2f4",
+      "width": "5.5 in at full text width",
+      "evidence_status": "descriptive synthetic simulation or exact derived bound",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:sensitivity",
+      "compiled_number": "7",
+      "compiled_page": 17,
+      "source_tex": "appendices/g_camera_ready.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "results/camera_ready_sensitivity/summary.csv"
+    },
+    {
+      "master": "figures_camera_ready/fig_evidence_open_questions_v7.svg",
+      "publication_export": "figures_camera_ready/fig_evidence_open_questions_v7.pdf",
+      "source_sha256": "f2c5c9bf7124855e71f671a7c190cb740f2d3955b5327b741fc7bbf7f00235e1",
+      "export_sha256": "6c8d86ad226253bdc0295db87c2c10393f137b58fb963069291813fdc6042068",
+      "width": "5.5 in at full text width",
+      "evidence_status": "conceptual or prospective",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:future",
+      "compiled_number": "6",
+      "compiled_page": 16,
+      "source_tex": "appendices/f_robot_pilot.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters"
+    },
+    {
+      "master": "figures_camera_ready/fig_general_framework_v7.svg",
+      "publication_export": "figures_camera_ready/fig_general_framework_v7.pdf",
+      "source_sha256": "124e1869338816d9e532f97c3408658667401158ee1639ec2e44f599cd25a19f",
+      "export_sha256": "828b9a88102e50fce92f7243eb16a8d2ecfa82715d933e631a624ba5d397ac8b",
+      "width": "5.5 in at full text width",
+      "evidence_status": "conceptual or prospective",
+      "message": "Separate capability, realization and controls.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:framework",
+      "compiled_number": "1",
+      "compiled_page": 4,
+      "source_tex": "sections/03_benchmark.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters"
+    },
+    {
+      "master": "figures_camera_ready/fig_learning_and_hard_cell_v7.svg",
+      "publication_export": "figures_camera_ready/fig_learning_and_hard_cell_v7.pdf",
+      "source_sha256": "1a7baead7021a1acff8d25c3010c427e2cd3da59d994d82d011f1eca2410e101",
+      "export_sha256": "6b6362899d76582c17e079e0301e560fd85988158a2dec74f90679d05abc30b0",
+      "width": "5.5 in at full text width",
+      "evidence_status": "descriptive synthetic simulation or exact derived bound",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:learning",
+      "compiled_number": "2",
+      "compiled_page": 6,
+      "source_tex": "sections/05_results.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "results/reference_v2/"
+    },
+    {
+      "master": "figures_camera_ready/fig_literature_positioning_v7.svg",
+      "publication_export": "figures_camera_ready/fig_literature_positioning_v7.pdf",
+      "source_sha256": "4cddb5e35588359d23e27556e9c30fbe9d29c3cfd377d9657bc818e3912c1734",
+      "export_sha256": "550259cea585939f0de57cc958eeab023afbeba32d710d29be6bf820b29d9e96",
+      "width": "5.5 in at full text width",
+      "evidence_status": "conceptual or prospective",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:literature",
+      "compiled_number": "8",
+      "compiled_page": 22,
+      "source_tex": "appendices/i_literature.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "docs/CAMERA_READY_EVIDENCE.md and original conceptual vector masters"
+    },
+    {
+      "master": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.svg",
+      "publication_export": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.pdf",
+      "source_sha256": "62be10794331e6f4aa7c760734c871c948f958f3fd8c8b19ec0fe0494c3efb09",
+      "export_sha256": "ce8759c63d22c7e1f80e44d12a467a74df1ee074e4d421c5de47a3e296ee3a6c",
+      "width": "5.5 in at full text width",
+      "evidence_status": "descriptive synthetic simulation or exact derived bound",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:robot",
+      "compiled_number": "5",
+      "compiled_page": 15,
+      "source_tex": "appendices/f_robot_pilot.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "results/robot_pilot_v1/"
+    },
+    {
+      "master": "figures_camera_ready/fig_stress_tests_v7.svg",
+      "publication_export": "figures_camera_ready/fig_stress_tests_v7.pdf",
+      "source_sha256": "a809591fde13cad67682e64575952d08244a3e9821a52d94aa371bd27c923a13",
+      "export_sha256": "ad9aa9f9097406ca7a7d29ba9f06a718e96c54f8c3383f1d1b9dd53d0146ed2e",
+      "width": "5.5 in at full text width",
+      "evidence_status": "descriptive synthetic simulation or exact derived bound",
+      "message": "Retain conditional positive, null and negative comparisons.",
+      "editable_live_text": true,
+      "embedded_raster": false,
+      "compiled_label": "fig:stress",
+      "compiled_number": "4",
+      "compiled_page": 8,
+      "source_tex": "sections/05_results.tex",
+      "qa": {
+        "pdf_geometry": "PASS; default 7 pt / 1 pt / .75 pt / 4 pt thresholds",
+        "svg_containment": "PASS",
+        "structure": "PASS after reviewed intentional Matplotlib axes clipping"
+      },
+      "evidence_source": "results/reference_v2/"
+    }
+  ]
+}

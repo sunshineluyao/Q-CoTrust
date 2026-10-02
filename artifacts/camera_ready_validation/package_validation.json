@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "repeated_packaging_identical": true,
+  "files": 77,
+  "symlinks_rejected": true,
+  "source_audit": "PASS",
+  "cleanroom_compilation": "PASS",
+  "cleanroom_render_comparison": "28/28 pages identical",
+  "build_artifacts_excluded": true,
+  "private_review_attachments_excluded": true,
+  "checksum_record": "Final ZIP checksum is recorded in the external delivery receipt, avoiding a self-referential ZIP digest."
+}

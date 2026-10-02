@@ -8,6 +8,14 @@
 
 </div>
 
+## Camera-ready revision
+
+Maintained by Luyao Zhang, Duke Kunshan University. Code: https://github.com/sunshineluyao/Q-CoTrust. Manuscript: https://github.com/sunshineluyao/NeurIPS-Quantum2.
+
+The original full-system gain is `111−000 = +0.076`. It is a combined-system comparison. With the same classical control interface, `111−001 = −0.003 [−0.009, +0.003]`; the interval includes zero. Adding simulated infrastructure to ideal analytical correlation plus controls gives `111−101 = −0.024 [−0.032, −0.016]`. The ideal `100/101` settings are diagnostic counterfactuals and cannot be deployed at separated sites without physical entanglement.
+
+The extension retains the original engine, configurations and archived results, adds six technical tests (23 total), and reports exploratory retraining over six pair prices × three review prices plus five review-success settings. There are 2,970 new fits, 270 reused default fits, and 6,210 expanded seed-level rows. Confidence intervals are paired across 30 seed units, averaging adapters within each seed; they are pointwise, not simultaneous. See [camera-ready evidence](docs/CAMERA_READY_EVIDENCE.md).
+
 ## What is new
 
 Entanglement in sequential MARL and Bell/CHSH demonstrations already exist. This repository does not claim either as a first. It studies the next question: adoption.
@@ -18,7 +26,7 @@ The benchmark separates three roles that are often collapsed into one “quantum
 |---|---|---|---|
 | A — analytical method | Learned entangled correlation policy evaluated exactly | Policy-class value in the synthetic task | QPU speedup or deployability |
 | I — infrastructure | Consumable noisy pair stock with generation, decay, visibility, certification, and cost | Whether analytical value survives a physical-resource model | A real quantum network |
-| T — technical trust | Use/abstain/escalate gate with certification and review capacity | Value of technical controls around adoption | Social trust, legitimacy, or accountability |
+| T — technical trust | Use/abstain/escalate gate with certification and review eligibility | Value of technical controls around adoption | Social trust, legitimacy, or accountability |
 
 All eight A/I/T settings share the same audit-updated worker selector and strong classical coordination backbone.
 
@@ -32,7 +40,7 @@ Three stylized adapters instantiate one interface:
 - `claim_verify`: decentralized claim and dispute verification;
 - `public_response`: distributed public-interest escalation.
 
-Each adapter has two sites with private evidence, one synthetic human and one synthetic AI worker per site, evolving true reliability, strategic over-reporting, delayed audits, task value and risk, classical communication, optional quantum roles, and capacity-limited institutional review.
+Each adapter has two sites with private evidence, one synthetic human and one synthetic AI worker per site, evolving true reliability, strategic over-reporting, delayed audits, task value and risk, classical communication, optional quantum roles, and eligibility-limited institutional review.
 
 The primary causal cube is:
 
@@ -44,7 +52,7 @@ The primary causal cube is:
 
 This framework remains useful in the all-classical `000` configuration. Quantum modules are interventions to test, not assumptions that define the application.
 
-The intellectual contribution is the shift from asking only whether a quantum policy can coordinate to asking which role creates normalized value under matched counterfactuals. The practical implication is staged evaluation: test analytical capability, measure operational infrastructure, and preserve certification, fallback, and capacity-limited review. These are evidence and procurement questions; the synthetic utility score is not a measurement of stakeholder welfare, legitimacy, or field benefit.
+The intellectual contribution is the shift from asking only whether a quantum policy can coordinate to asking which role creates normalized value under matched counterfactuals. The practical implication is staged evaluation: test analytical capability, measure operational infrastructure, and preserve certification, fallback, and eligibility-limited review. These are evidence and procurement questions; the synthetic utility score is not a measurement of stakeholder welfare, legitimacy, or field benefit.
 
 ## Evidence summary
 
@@ -55,7 +63,7 @@ The archived study contains 30 paired seeds across:
 - 5 unreliable-worker levels;
 - 5 pair-visibility levels.
 
-The main estimand is paired full A+I+T minus the strong trust-aware classical backbone. The expected scientific outcome is a boundary map containing positive, null, and negative regions—not universal method dominance.
+The original estimand is paired full A+I+T minus the strong trust-aware classical backbone (111−000). The camera-ready audit foregrounds 111−001, matching the classical control interface. The expected scientific outcome is a boundary map containing positive, null, and negative regions—not universal method dominance.
 
 CHSH is only a unit check: the tests independently recover the classical `0.75` ceiling and ideal Bell probability `0.853553…`. The evaluated application tasks use adapter-weighted input distributions.
 
@@ -170,6 +178,6 @@ artifacts/                   audit reports and figure specifications
 
 See `docs/CLAIMS_AND_LIMITATIONS.md`, `docs/METHOD_CARD.md`, `docs/DATA_CARD.md`, `docs/THREAT_MODEL.md`, and `docs/REPRODUCIBILITY.md`.
 
-## License and anonymous citation
+## License and citation
 
-Code is MIT licensed. Synthetic result tables and original figures are CC BY 4.0; see `LICENSE-DATA.md`. During double-blind review use the anonymous metadata in `CITATION.cff`.
+Code is MIT licensed. Synthetic result tables and original figures are CC BY 4.0; see `LICENSE-DATA.md`. `CITATION.cff` contains camera-ready author metadata; the original anonymous artifact remains linked above.

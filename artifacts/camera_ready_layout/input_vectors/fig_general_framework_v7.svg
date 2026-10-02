@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7.2in" height="3.820in" viewBox="0 0 720 382" role="img">
+  <title>Role-separated benchmark mechanism with selective action</title>
+  <defs>
+    <marker id="open-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="context-stroke" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <linearGradient id="progression-band" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".03"/>
+      <stop offset=".68" stop-color="#315EFB" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#008FA8" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="focal-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="382" fill="#F8FAFF"/>
+  <text id="txt-general-framework-v7-001" data-containment="free" x="24" y="28" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="19.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Role-separated coordination with selective adoption</text><text id="txt-general-framework-v7-002" data-containment="free" x="24" y="48" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Private evidence flows through distinct analytical, infrastructure, and trust-control mechanisms.</text><text id="txt-general-framework-v7-003" data-containment="free" x="38" y="78" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="16.7" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">1  Private evidence</text><text id="txt-general-framework-v7-004" data-containment="free" x="210" y="78" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="16.7" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">2  Role-separated mechanisms</text><text id="txt-general-framework-v7-005" data-containment="free" x="538" y="78" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="16.7" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">3  Selective action</text><line x1="188" y1="66" x2="188" y2="342" stroke="#D9E2F2" stroke-width="0.9" opacity="1" stroke-linecap="round"/><line x1="520" y1="66" x2="520" y2="342" stroke="#D9E2F2" stroke-width="0.9" opacity="1" stroke-linecap="round"/><circle cx="98" cy="103" r="8" fill="#9A72E8" stroke="#9A72E8" stroke-width="1" opacity="1"/><path d="M98 111C98 123 84 127 76 137M98 111c0 12 14 16 22 26" fill="none" stroke="#58677E" stroke-width="0.9" opacity="0.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.5 3"/><text id="txt-general-framework-v7-006" data-containment="free" x="98" y="126" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">shared event</text><circle cx="98" cy="173" r="31" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35" opacity="1"/><circle cx="87" cy="166" r="4.4" fill="#6F79F7" stroke="#6F79F7" stroke-width="0" opacity="1"/><circle cx="104" cy="160" r="3.5" fill="#58677E" stroke="#58677E" stroke-width="0" opacity="1"/><circle cx="110" cy="180" r="5.5" fill="#6F79F7" stroke="#6F79F7" stroke-width="0" opacity="0.65"/><path d="M79 190c10-7 28-7 38 0" fill="none" stroke="#58677E" stroke-width="1.0" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-general-framework-v7-007" data-containment="free" x="98" y="222" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="middle" letter-spacing="0">site 1</text><text id="txt-general-framework-v7-008" data-containment="free" x="98" y="237" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">private state</text><circle cx="98" cy="278" r="31" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.35" opacity="1"/><circle cx="87" cy="271" r="4.4" fill="#00B8D4" stroke="#00B8D4" stroke-width="0" opacity="1"/><circle cx="104" cy="265" r="3.5" fill="#58677E" stroke="#58677E" stroke-width="0" opacity="1"/><circle cx="110" cy="285" r="5.5" fill="#00B8D4" stroke="#00B8D4" stroke-width="0" opacity="0.65"/><path d="M79 295c10-7 28-7 38 0" fill="none" stroke="#58677E" stroke-width="1.0" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-general-framework-v7-009" data-containment="free" x="98" y="327" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="middle" letter-spacing="0">site 2</text><text id="txt-general-framework-v7-010" data-containment="free" x="98" y="342" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="middle" letter-spacing="0">private state</text><g id="asset-general-framework-v7-objective-circuit-225-90" transform="translate(225 90) scale(0.55)" opacity="0.92">
+  
+  <defs>
+    <linearGradient id="general-framework-v7-objective-circuit-225-90-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="general-framework-v7-objective-circuit-225-90-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="general-framework-v7-objective-circuit-225-90-objective-landscape">
+    <path d="M18 128C35 112 45 119 58 96S83 67 103 76" class="guide"/>
+    <path d="M18 143C42 134 53 139 70 118S87 96 105 101" class="guide" opacity=".65"/>
+    <path d="M25 112C43 99 55 103 66 85S86 53 105 62" class="analytical"/>
+    <circle cx="67" cy="84" r="4.2" fill="#315EFB"/>
+    <circle cx="93" cy="62" r="3.2" fill="#6F79F7"/>
+  </g>
+  <path d="M112 91C124 91 129 91 139 91" class="guide"/>
+  <g id="general-framework-v7-objective-circuit-225-90-variational-circuit">
+    <path d="M140 55h82M140 91h82M140 127h82" class="fine"/>
+    <circle cx="158" cy="55" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <circle cx="179" cy="91" r="6" fill="#EDF2FF" stroke="#6F79F7" stroke-width="1.5"/>
+    <circle cx="202" cy="127" r="6" fill="#EDF2FF" stroke="#315EFB" stroke-width="1.5"/>
+    <path d="M158 61v70M152 91h12M196 91h12M202 61v70" class="analytical" opacity=".78"/>
+    <circle cx="158" cy="91" r="3.3" fill="#315EFB"/>
+    <circle cx="202" cy="91" r="3.3" fill="#315EFB"/>
+    <path d="M216 48v14M212 55h8M216 84v14M212 91h8M216 120v14M212 127h8" class="guide"/>
+  </g>
+</g><g id="asset-general-framework-v7-quantum-network-stock-248-222" transform="translate(248 222) scale(0.45)" opacity="0.92">
+  
+  <defs>
+    <linearGradient id="general-framework-v7-quantum-network-stock-248-222-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="general-framework-v7-quantum-network-stock-248-222-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="general-framework-v7-quantum-network-stock-248-222-network-topology">
+    <path d="M120 45C85 45 64 65 51 90M120 45c35 0 56 20 69 45" class="network"/>
+    <path d="M116 49C82 51 63 69 56 93M124 49c34 2 53 20 60 44" class="network" opacity=".48"/>
+    <path d="M52 103C83 138 157 138 188 103" class="guide"/>
+    <circle cx="120" cy="45" r="10" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.7"/>
+    <path d="M113 45c4-7 10 7 14 0" class="network"/>
+    <circle cx="48" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+    <circle cx="192" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45"/>
+  </g>
+  <g id="general-framework-v7-quantum-network-stock-248-222-pair-memory">
+    <path d="M78 118h84" class="guide"/>
+    <rect x="84" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="110" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".10" stroke="#008FA8" stroke-width="1.15"/>
+    <rect x="136" y="110" width="20" height="16" rx="3" fill="none" stroke="#58677E" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M94 110C90 91 98 71 113 54M146 110c4-19-4-39-19-56" class="guide"/>
+  </g>
+  <g id="general-framework-v7-quantum-network-stock-248-222-decay">
+    <circle cx="120" cy="148" r="12" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.45"/>
+    <path d="M120 141v8l6 4" class="review"/>
+  </g>
+</g><g id="asset-general-framework-v7-abstention-gate-365-126" transform="translate(365 126) scale(0.6916666666666667)" opacity="0.96">
+  
+  <defs>
+    <linearGradient id="general-framework-v7-abstention-gate-365-126-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14"/>
+    </linearGradient>
+    <radialGradient id="general-framework-v7-abstention-gate-365-126-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="general-framework-v7-abstention-gate-365-126-incoming-evidence">
+    <path d="M22 90h63" class="guide"/>
+    <circle cx="33" cy="90" r="5" fill="#6F79F7"/>
+    <circle cx="53" cy="90" r="4" fill="#00B8D4"/>
+    <circle cx="71" cy="90" r="3" fill="#58677E"/>
+  </g>
+  <g id="general-framework-v7-abstention-gate-365-126-confidence-aperture">
+    <path d="M85 58L126 90L85 122" class="trust"/>
+    <path d="M91 68C111 76 111 104 91 112" fill="#8250DF" fill-opacity=".09" stroke="none"/>
+    <circle cx="104" cy="90" r="5" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.55"/>
+  </g>
+  <g id="general-framework-v7-abstention-gate-365-126-decision-branches">
+    <path d="M126 90h20M146 90c12-22 25-33 45-38M146 90h45M146 90c12 22 25 33 45 38" class="fine"/>
+    <circle cx="198" cy="50" r="9" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.5"/>
+    <path d="M192 50h11M199 45l5 5-5 5" class="network"/>
+    <circle cx="198" cy="90" r="9" fill="#EDF2FF" stroke="#58677E" stroke-width="1.4"/>
+    <path d="M193 90h10" class="guide"/>
+    <circle cx="198" cy="130" r="9" fill="#9A72E8" fill-opacity=".14" stroke="#9A72E8" stroke-width="1.5"/>
+    <circle cx="198" cy="127" r="2.8" fill="#9A72E8"/>
+    <path d="M192 136c3-5 9-5 12 0" class="review"/>
+  </g>
+</g><circle cx="212" cy="106" r="10" fill="#FFFFFF" stroke="#315EFB" stroke-width="1.6" opacity="1"/><text id="txt-general-framework-v7-011" data-containment="free" x="212" y="110.4" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="600" font-style="normal" fill="#315EFB" text-anchor="middle" letter-spacing="0">A</text><text id="txt-general-framework-v7-012" data-containment="free" x="229" y="110.4" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">analytical policy</text><circle cx="212" cy="218" r="10" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.6" opacity="1"/><text id="txt-general-framework-v7-013" data-containment="free" x="212" y="222.4" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="600" font-style="normal" fill="#008FA8" text-anchor="middle" letter-spacing="0">I</text><text id="txt-general-framework-v7-014" data-containment="free" x="229" y="222.4" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">simulated pair stock</text><circle cx="372" cy="112" r="10" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.6" opacity="1"/><text id="txt-general-framework-v7-015" data-containment="free" x="372" y="116.4" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="600" font-style="normal" fill="#8250DF" text-anchor="middle" letter-spacing="0">T</text><text id="txt-general-framework-v7-016" data-containment="free" x="389" y="116.4" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">use · abstain · review</text><text id="txt-general-framework-v7-017" data-containment="free" x="230" y="194" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">ideal correlation · pair-free</text><text id="txt-general-framework-v7-018" data-containment="free" x="230" y="332" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">finite stock · decay · pair cost</text><path d="M130 165C166 142 190 125 225 122" fill="none" stroke="#315EFB" stroke-width="1.2" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M130 268C168 242 205 244 248 251" fill="none" stroke="#008FA8" stroke-width="1.2" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M130 183C186 189 250 186 365 182" fill="none" stroke="#58677E" stroke-width="0.95" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M130 281C191 291 274 273 365 201" fill="none" stroke="#58677E" stroke-width="0.95" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M357 143C373 145 383 151 394 162" fill="none" stroke="#315EFB" stroke-width="1.15" opacity="0.72" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M356 262C379 245 389 226 399 207" fill="none" stroke="#008FA8" stroke-width="1.15" opacity="0.72" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><circle cx="558" cy="129" r="12" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.6" opacity="1"/><path d="M552 129h11M559 124l5 5-5 5" fill="none" stroke="#008FA8" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-general-framework-v7-019" data-containment="free" x="578" y="127" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">coordinated action</text><text id="txt-general-framework-v7-020" data-containment="free" x="578" y="143" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">certified resource used</text><circle cx="558" cy="207" r="12" fill="#FFFFFF" stroke="#58677E" stroke-width="1.6" opacity="1"/><line x1="552" y1="207" x2="564" y2="207" stroke="#58677E" stroke-width="1.5" opacity="1" stroke-linecap="round"/><text id="txt-general-framework-v7-021" data-containment="free" x="578" y="205" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">classical fallback</text><text id="txt-general-framework-v7-022" data-containment="free" x="578" y="221" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">quantum request declined</text><circle cx="558" cy="285" r="12" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.6" opacity="1"/><circle cx="558" cy="282" r="3" fill="#9A72E8" stroke="#9A72E8" stroke-width="0" opacity="1"/><path d="M551 292c4-7 10-7 14 0" fill="none" stroke="#9A72E8" stroke-width="1.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><text id="txt-general-framework-v7-023" data-containment="free" x="578" y="283" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">institutional review</text><text id="txt-general-framework-v7-024" data-containment="free" x="578" y="299" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">eligible by value + risk</text><path d="M503 170C525 154 537 142 546 132" fill="none" stroke="#008FA8" stroke-width="1.1" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M503 182C524 190 537 200 546 205" fill="none" stroke="#58677E" stroke-width="1.0" opacity="0.58" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><path d="M503 195C525 224 538 256 546 279" fill="none" stroke="#9A72E8" stroke-width="1.1" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)"/><line x1="24" y1="348" x2="696" y2="348" stroke="#D9E2F2" stroke-width="0.7" opacity="0.72" stroke-linecap="round"/><text id="txt-general-framework-v7-025" data-containment="free" x="24" y="370" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Role color</text><circle cx="99" cy="365" r="7.2" fill="#FFFFFF" stroke="#315EFB" stroke-width="1.35" opacity="1"/><text id="txt-general-framework-v7-026" data-containment="free" x="99" y="369" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="600" font-style="normal" fill="#315EFB" text-anchor="middle" letter-spacing="0">A</text><text id="txt-general-framework-v7-027" data-containment="free" x="112" y="369" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">analytical / pair-free</text><circle cx="298" cy="365" r="7.2" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.35" opacity="1"/><text id="txt-general-framework-v7-028" data-containment="free" x="298" y="369" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="600" font-style="normal" fill="#008FA8" text-anchor="middle" letter-spacing="0">I</text><text id="txt-general-framework-v7-029" data-containment="free" x="311" y="369" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">infrastructure / pair stock</text><circle cx="515" cy="365" r="7.2" fill="#FFFFFF" stroke="#8250DF" stroke-width="1.35" opacity="1"/><text id="txt-general-framework-v7-030" data-containment="free" x="515" y="369" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="600" font-style="normal" fill="#8250DF" text-anchor="middle" letter-spacing="0">T</text><text id="txt-general-framework-v7-031" data-containment="free" x="528" y="369" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">classical control / gating</text>
+</svg>

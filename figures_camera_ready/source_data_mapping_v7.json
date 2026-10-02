@@ -1,0 +1,38 @@
+{
+  "evidence_status": "synthetic observed and derived results",
+  "exclusions": "none",
+  "figures": {
+    "boundary_and_roles": [
+      "figures_camera_ready/fig_boundary_and_roles_v7.pdf",
+      "figures_camera_ready/fig_boundary_and_roles_v7.svg",
+      "figures_camera_ready/fig_boundary_and_roles_v7.png"
+    ],
+    "learning_and_hard_cell": [
+      "figures_camera_ready/fig_learning_and_hard_cell_v7.pdf",
+      "figures_camera_ready/fig_learning_and_hard_cell_v7.svg",
+      "figures_camera_ready/fig_learning_and_hard_cell_v7.png"
+    ],
+    "stress_tests": [
+      "figures_camera_ready/fig_stress_tests_v7.pdf",
+      "figures_camera_ready/fig_stress_tests_v7.svg",
+      "figures_camera_ready/fig_stress_tests_v7.png"
+    ]
+  },
+  "learning_preprocessing": "Mean over three adapters within seed and episode, then centered 9-episode smooth within seed",
+  "schema_version": "7.0",
+  "scope": "No QPU, physical network, human-subject, institutional, or deployment measurements",
+  "source_data": {
+    "learning_curves": {
+      "path": "results/reference_v2/learning_curves.csv",
+      "rows": 14400,
+      "sha256": "7f6b68f381dd8af502242fde0727c8912781864ccc64f563e93b0c7ab7c995bf"
+    },
+    "seed_metrics": {
+      "path": "results/reference_v2/seed_metrics.csv",
+      "rows": 7560,
+      "sha256": "bc24c59ead79b797f952c16c80384de735f8cc7c2007fe064bd170a2ee36e436"
+    }
+  },
+  "style_contract": "artifacts/visual_v7/FIGURE_DESIGN_SYSTEM_V7.md",
+  "uncertainty": "95% nonparametric bootstrap over 30 paired seed-level adapter means; 5000 draws (learning: 2000)"
+}

@@ -1,0 +1,18 @@
+FAIL ../NeurIPS-Quantum2/figs/fig_boundary_and_roles_v7.svg
+  - manual review required for clip-path on g
+  - manual review required for clip-path on path
+FAIL ../NeurIPS-Quantum2/figs/fig_camera_ready_sensitivity.svg
+  - manual review required for clip-path on g
+  - manual review required for clip-path on path
+PASS ../NeurIPS-Quantum2/figs/fig_evidence_open_questions_v7.svg
+PASS ../NeurIPS-Quantum2/figs/fig_general_framework_v7.svg
+FAIL ../NeurIPS-Quantum2/figs/fig_learning_and_hard_cell_v7.svg
+  - manual review required for clip-path on g
+  - manual review required for clip-path on path
+PASS ../NeurIPS-Quantum2/figs/fig_literature_positioning_v7.svg
+FAIL ../NeurIPS-Quantum2/figs/fig_robot_rendezvous_pilot_v75.svg
+  - manual review required for clip-path on g
+  - manual review required for clip-path on path
+FAIL ../NeurIPS-Quantum2/figs/fig_stress_tests_v7.svg
+  - manual review required for clip-path on g
+  - manual review required for clip-path on path

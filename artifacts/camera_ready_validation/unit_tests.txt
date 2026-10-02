@@ -1,0 +1,28 @@
+test_local_strategy_is_well_formed (test_adapters.AdapterTests.test_local_strategy_is_well_formed) ... ok
+test_truth_tables (test_adapters.AdapterTests.test_truth_tables) ... ok
+test_classical_controls_cannot_create_a_quantum_resource (test_camera_ready.CameraReadyTests.test_classical_controls_cannot_create_a_quantum_resource) ... ok
+test_no_signaling_and_noise_convexity (test_camera_ready.CameraReadyTests.test_no_signaling_and_noise_convexity) ... ok
+test_review_eligibility_and_quality_are_separate (test_camera_ready.CameraReadyTests.test_review_eligibility_and_quality_are_separate) ... ok
+test_robot_cost_boundary_changes_with_mission_value (test_camera_ready.CameraReadyTests.test_robot_cost_boundary_changes_with_mission_value) ... ok
+test_uniform_quantum_bound_and_or_relabeling (test_camera_ready.CameraReadyTests.test_uniform_quantum_bound_and_or_relabeling) ... ok
+test_weighted_classical_bound_matches_independent_enumeration (test_camera_ready.CameraReadyTests.test_weighted_classical_bound_matches_independent_enumeration) ... ok
+test_disabled_by_no_generation (test_network.PairStockTests.test_disabled_by_no_generation) ... ok
+test_generation_decay_and_consumption (test_network.PairStockTests.test_generation_decay_and_consumption) ... ok
+test_mappo_update_is_finite (test_policies.PolicyTests.test_mappo_update_is_finite) ... ok
+test_quantum_probabilities_bounded (test_policies.PolicyTests.test_quantum_probabilities_bounded) ... ok
+test_classical_chsh_bound (test_quantum.QuantumTests.test_classical_chsh_bound) ... ok
+test_fidelity_visibility_roundtrip (test_quantum.QuantumTests.test_fidelity_visibility_roundtrip) ... ok
+test_ideal_bell_probability (test_quantum.QuantumTests.test_ideal_bell_probability) ... ok
+test_mixed_state_is_random (test_quantum.QuantumTests.test_mixed_state_is_random) ... ok
+test_probabilities_sum_to_one (test_quantum.QuantumTests.test_probabilities_sum_to_one) ... ok
+test_exact_communication_controls (test_rendezvous.RendezvousTests.test_exact_communication_controls) ... ok
+test_published_k3_bounds (test_rendezvous.RendezvousTests.test_published_k3_bounds) ... ok
+test_resource_gate_is_deterministic_and_value_bounded (test_rendezvous.RendezvousTests.test_resource_gate_is_deterministic_and_value_bounded) ... ok
+test_visibility_interpolation_and_probability_normalization (test_rendezvous.RendezvousTests.test_visibility_interpolation_and_probability_normalization) ... ok
+test_role_suite_has_full_factorial_configurations (test_reproduction.ReproductionTests.test_role_suite_has_full_factorial_configurations) ... ok
+test_tiny_run_is_deterministic (test_reproduction.ReproductionTests.test_tiny_run_is_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.820s
+
+OK

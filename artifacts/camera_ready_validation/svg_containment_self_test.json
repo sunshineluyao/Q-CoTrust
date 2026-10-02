@@ -1,0 +1,232 @@
+{
+  "status": "PASS",
+  "positive_fixture_passed": true,
+  "negative_fixture_failed": true,
+  "unclassified_fixture_failed": true,
+  "intentional_free_fixture_passed": true,
+  "curved_boundary_fixture_failed": true,
+  "rounded_boundary_fixture_failed": true,
+  "positive_records": [
+    {
+      "svg": "/tmp/svg-containment-self-test-mr4341ce/good.svg",
+      "text_id": "label",
+      "container_id": "box",
+      "padding": 8.0,
+      "status": "PASS",
+      "container_shape": "rect",
+      "container_box": [
+        10.0,
+        10.0,
+        180.0,
+        80.0
+      ],
+      "text_box": [
+        22.6562,
+        42.8047,
+        153.936,
+        15.4785
+      ],
+      "expanded_text_box": [
+        15.156199999999998,
+        35.3047,
+        168.936,
+        30.4785
+      ],
+      "gaps": {
+        "left": 12.656199999999998,
+        "right": 13.407800000000009,
+        "top": 32.8047,
+        "bottom": 31.716800000000006
+      },
+      "failures": {},
+      "boundary_failures": []
+    }
+  ],
+  "negative_records": [
+    {
+      "svg": "/tmp/svg-containment-self-test-mr4341ce/bad.svg",
+      "text_id": "label",
+      "container_id": "box",
+      "padding": 8.0,
+      "status": "FAIL",
+      "container_shape": "rect",
+      "container_box": [
+        82.0,
+        10.0,
+        36.0,
+        80.0
+      ],
+      "text_box": [
+        22.6562,
+        42.8047,
+        153.936,
+        15.4785
+      ],
+      "expanded_text_box": [
+        15.156199999999998,
+        35.3047,
+        168.936,
+        30.4785
+      ],
+      "gaps": {
+        "left": -59.3438,
+        "right": -58.59219999999999,
+        "top": 32.8047,
+        "bottom": 31.716800000000006
+      },
+      "failures": {
+        "left": -59.3438,
+        "right": -58.59219999999999
+      },
+      "boundary_failures": [
+        {
+          "corner": "top_left",
+          "x": 15.156199999999998,
+          "y": 35.3047
+        },
+        {
+          "corner": "top_right",
+          "x": 184.0922,
+          "y": 35.3047
+        },
+        {
+          "corner": "bottom_right",
+          "x": 184.0922,
+          "y": 65.7832
+        },
+        {
+          "corner": "bottom_left",
+          "x": 15.156199999999998,
+          "y": 65.7832
+        }
+      ]
+    }
+  ],
+  "unclassified_records": [
+    {
+      "svg": "/tmp/svg-containment-self-test-mr4341ce/unclassified.svg",
+      "text_id": "label",
+      "container_id": null,
+      "status": "FAIL",
+      "error": "text must declare data-container or data-containment='free'"
+    }
+  ],
+  "intentional_free_records": [
+    {
+      "svg": "/tmp/svg-containment-self-test-mr4341ce/free.svg",
+      "text_id": "label",
+      "container_id": null,
+      "status": "PASS",
+      "classification": "free"
+    }
+  ],
+  "curved_boundary_records": [
+    {
+      "svg": "/tmp/svg-containment-self-test-mr4341ce/curved.svg",
+      "text_id": "corner-label",
+      "container_id": "circle",
+      "padding": 0.0,
+      "status": "FAIL",
+      "container_shape": "circle",
+      "container_box": [
+        55.0,
+        5.0,
+        90.0,
+        90.0
+      ],
+      "text_box": [
+        134.873,
+        9.70996,
+        6.24023,
+        7.29004
+      ],
+      "expanded_text_box": [
+        134.873,
+        9.70996,
+        6.24023,
+        7.29004
+      ],
+      "gaps": {
+        "left": 79.87299999999999,
+        "right": 3.8867700000000127,
+        "top": 4.709960000000001,
+        "bottom": 78.0
+      },
+      "failures": {},
+      "boundary_failures": [
+        {
+          "corner": "top_left",
+          "x": 134.873,
+          "y": 9.70996
+        },
+        {
+          "corner": "top_right",
+          "x": 141.11323,
+          "y": 9.70996
+        },
+        {
+          "corner": "bottom_right",
+          "x": 141.11323,
+          "y": 17.0
+        },
+        {
+          "corner": "bottom_left",
+          "x": 134.873,
+          "y": 17.0
+        }
+      ]
+    }
+  ],
+  "rounded_boundary_records": [
+    {
+      "svg": "/tmp/svg-containment-self-test-mr4341ce/rounded.svg",
+      "text_id": "rounded-corner-label",
+      "container_id": "rounded-box",
+      "padding": 0.0,
+      "status": "FAIL",
+      "container_shape": "rect",
+      "container_box": [
+        10.0,
+        10.0,
+        180.0,
+        80.0
+      ],
+      "text_box": [
+        14.8726,
+        12.71,
+        6.24023,
+        7.29004
+      ],
+      "expanded_text_box": [
+        14.8726,
+        12.71,
+        6.24023,
+        7.29004
+      ],
+      "gaps": {
+        "left": 4.8726,
+        "right": 168.88717,
+        "top": 2.710000000000001,
+        "bottom": 69.99996
+      },
+      "failures": {},
+      "boundary_failures": [
+        {
+          "corner": "top_left",
+          "x": 14.8726,
+          "y": 12.71
+        },
+        {
+          "corner": "top_right",
+          "x": 21.112830000000002,
+          "y": 12.71
+        },
+        {
+          "corner": "bottom_left",
+          "x": 14.8726,
+          "y": 20.000040000000002
+        }
+      ]
+    }
+  ]
+}

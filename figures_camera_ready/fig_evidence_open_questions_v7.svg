@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720px" height="360px" viewBox="0 0 720 360" role="img">
+  <title>Evidence horizon separating current simulation results from external validation</title>
+  <defs>
+    <marker id="open-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="context-stroke" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <linearGradient id="progression-band" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".03" />
+      <stop offset=".68" stop-color="#315EFB" stop-opacity=".11" />
+      <stop offset="1" stop-color="#008FA8" stop-opacity=".08" />
+    </linearGradient>
+    <radialGradient id="focal-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".24" />
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="720" height="360" fill="#F8FAFF" />
+  <text id="txt-evidence-open-questions-v7-001" data-containment="free" x="24" y="28" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="19.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Evidence horizon: what is established, and what remains external</text><text id="txt-evidence-open-questions-v7-002" data-containment="free" x="24" y="48" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Simulation evidence does not become hardware, social, or deployment evidence by analogy.</text><text id="txt-evidence-open-questions-v7-003" data-containment="free" x="32" y="81" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="16.7" font-weight="600" font-style="normal" fill="#315EFB" text-anchor="start" letter-spacing="0">Established in this benchmark</text><text id="txt-evidence-open-questions-v7-004" data-containment="free" x="423" y="81" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="16.7" font-weight="600" font-style="normal" fill="#FF3D8D" text-anchor="start" letter-spacing="0">Requires new evidence</text><line x1="398" y1="68" x2="398" y2="280" stroke="#0B1636" stroke-width="1.05" opacity="0.58" stroke-linecap="round" stroke-dasharray="3 4" /><text id="txt-evidence-open-questions-v7-005" data-containment="free" x="24" y="278" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" fill="#58677E" text-anchor="start">simulation evidence stops here</text><path d="M70 218C126 190 166 188 215 166S307 111 376 126" fill="none" stroke="#315EFB" stroke-width="16" opacity="0.055" stroke-linecap="round" stroke-linejoin="round" /><path d="M70 218C126 190 166 188 215 166S307 111 376 126" fill="none" stroke="#315EFB" stroke-width="1.55" opacity="0.78" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#open-arrow)" /><circle cx="80" cy="213" r="4.6" fill="#315EFB" stroke="#F8FAFF" stroke-width="1" opacity="1" /><text id="txt-evidence-open-questions-v7-006" data-containment="free" x="44" y="238" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">paired design</text><text id="txt-evidence-open-questions-v7-007" data-containment="free" x="44" y="254" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">30 seeds × 3 adapters</text><circle cx="172" cy="184" r="4.6" fill="#315EFB" stroke="#F8FAFF" stroke-width="1" opacity="1" /><text id="txt-evidence-open-questions-v7-008" data-containment="free" x="133" y="220" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">causal boundary</text><text id="txt-evidence-open-questions-v7-009" data-containment="free" x="133" y="236" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">8 information/payoff/channel cells</text><circle cx="266" cy="145" r="4.6" fill="#315EFB" stroke="#F8FAFF" stroke-width="1" opacity="1" /><text id="txt-evidence-open-questions-v7-010" data-containment="free" x="244" y="182" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">role separation</text><text id="txt-evidence-open-questions-v7-011" data-containment="free" x="244" y="198" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">2³ settings for A / I / T</text><circle cx="346" cy="120" r="4.6" fill="#315EFB" stroke="#F8FAFF" stroke-width="1" opacity="1" /><text id="txt-evidence-open-questions-v7-012" data-containment="free" x="383" y="146" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="end" letter-spacing="0">stress tests</text><text id="txt-evidence-open-questions-v7-013" data-containment="free" x="376" y="162" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="end" letter-spacing="0"><tspan x="376" y="162">visibility · price</tspan><tspan x="376" y="178">reliability</tspan></text><text id="txt-evidence-open-questions-v7-014" data-containment="free" x="44" y="105" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="14.9" font-weight="600" font-style="normal" fill="#315EFB" text-anchor="start" letter-spacing="0">Hard cell: +0.076 [0.070, 0.083]</text><text id="txt-evidence-open-questions-v7-015" data-containment="free" x="44" y="123" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">111–000; matched 111–001 includes zero</text><circle cx="375" cy="126" r="6" fill="#F8FAFF" stroke="#0B1636" stroke-width="1.5" opacity="1" /><circle cx="375" cy="126" r="2.4" fill="#0B1636" stroke="#0B1636" stroke-width="0" opacity="1" /><path d="M399 126C430 112 466 112 500 112" fill="none" stroke="#00B8D4" stroke-width="1.15" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#open-arrow)" /><circle cx="500" cy="112" r="5.2" fill="#F8FAFF" stroke="#008FA8" stroke-width="1.4" opacity="1" /><text id="txt-evidence-open-questions-v7-016" data-containment="free" x="510" y="107" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">physical network</text><text id="txt-evidence-open-questions-v7-017" data-containment="free" x="510" y="124" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">measured fidelity + routing</text><text id="txt-evidence-open-questions-v7-018" data-containment="free" x="510" y="139" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">latency · energy · price</text><path d="M399 126C430 179 466 179 500 179" fill="none" stroke="#8250DF" stroke-width="1.15" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#open-arrow)" /><circle cx="500" cy="179" r="5.2" fill="#F8FAFF" stroke="#FF3D8D" stroke-width="1.4" opacity="1" /><text id="txt-evidence-open-questions-v7-019" data-containment="free" x="510" y="174" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">strategic behavior</text><text id="txt-evidence-open-questions-v7-020" data-containment="free" x="510" y="191" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">adaptive / adversarial agents</text><text id="txt-evidence-open-questions-v7-021" data-containment="free" x="510" y="206" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">counterfactual attack coverage</text><path d="M399 126C430 246 466 246 500 246" fill="none" stroke="#9A72E8" stroke-width="1.15" opacity="0.68" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#open-arrow)" /><circle cx="500" cy="246" r="5.2" fill="#F8FAFF" stroke="#9A72E8" stroke-width="1.4" opacity="1" /><text id="txt-evidence-open-questions-v7-022" data-containment="free" x="510" y="241" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="13.6" font-weight="500" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">human + institutional</text><text id="txt-evidence-open-questions-v7-023" data-containment="free" x="510" y="258" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">review behavior + legitimacy</text><text id="txt-evidence-open-questions-v7-024" data-containment="free" x="510" y="273" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">field safety + who bears cost</text><g id="asset-evidence-open-questions-v7-quantum-network-stock-420-88" transform="translate(420 88) scale(0.175)" opacity="0.78">
+  
+  <defs>
+    <linearGradient id="evidence-open-questions-v7-quantum-network-stock-420-88-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10" />
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24" />
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14" />
+    </linearGradient>
+    <radialGradient id="evidence-open-questions-v7-quantum-network-stock-420-88-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22" />
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="evidence-open-questions-v7-quantum-network-stock-420-88-network-topology">
+    <path d="M120 45C85 45 64 65 51 90M120 45c35 0 56 20 69 45" class="network" />
+    <path d="M116 49C82 51 63 69 56 93M124 49c34 2 53 20 60 44" class="network" opacity=".48" />
+    <path d="M52 103C83 138 157 138 188 103" class="guide" />
+    <circle cx="120" cy="45" r="10" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.7" />
+    <path d="M113 45c4-7 10 7 14 0" class="network" />
+    <circle cx="48" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45" />
+    <circle cx="192" cy="96" r="13" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45" />
+  </g>
+  <g id="evidence-open-questions-v7-quantum-network-stock-420-88-pair-memory">
+    <path d="M78 118h84" class="guide" />
+    <rect x="84" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.15" />
+    <rect x="110" y="110" width="20" height="16" rx="3" fill="#00B8D4" fill-opacity=".10" stroke="#008FA8" stroke-width="1.15" />
+    <rect x="136" y="110" width="20" height="16" rx="3" fill="none" stroke="#58677E" stroke-width="1" stroke-dasharray="2 3" />
+    <path d="M94 110C90 91 98 71 113 54M146 110c4-19-4-39-19-56" class="guide" />
+  </g>
+  <g id="evidence-open-questions-v7-quantum-network-stock-420-88-decay">
+    <circle cx="120" cy="148" r="12" fill="#FFFFFF" stroke="#9A72E8" stroke-width="1.45" />
+    <path d="M120 141v8l6 4" class="review" />
+  </g>
+</g><g id="asset-evidence-open-questions-v7-strategic-trust-ledger-420-155" transform="translate(420 155) scale(0.175)" opacity="0.78">
+  
+  <defs>
+    <linearGradient id="evidence-open-questions-v7-strategic-trust-ledger-420-155-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10" />
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24" />
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14" />
+    </linearGradient>
+    <radialGradient id="evidence-open-questions-v7-strategic-trust-ledger-420-155-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22" />
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="evidence-open-questions-v7-strategic-trust-ledger-420-155-evidence-stream">
+    <circle cx="30" cy="54" r="4" fill="#6F79F7" />
+    <circle cx="30" cy="88" r="4" fill="#008FA8" />
+    <circle cx="30" cy="122" r="4" fill="#FF3D8D" />
+    <path d="M36 54C58 54 63 66 78 72M36 88h42M36 122c22 0 27-12 42-18" class="guide" />
+  </g>
+  <g id="evidence-open-questions-v7-strategic-trust-ledger-420-155-evidence-ledger">
+    <path d="M79 39h74l10 10v92H79Z" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.45" />
+    <path d="M153 39v10h10" class="fine" />
+    <path d="M94 65h48M94 86h36M94 107h45M94 128h29" class="guide" />
+    <circle cx="88" cy="65" r="2.8" fill="#6F79F7" />
+    <circle cx="88" cy="86" r="2.8" fill="#008FA8" />
+    <circle cx="88" cy="107" r="2.8" fill="#FF3D8D" />
+    <circle cx="88" cy="128" r="2.8" fill="#9A72E8" />
+  </g>
+  <g id="evidence-open-questions-v7-strategic-trust-ledger-420-155-strategic-branches">
+    <path d="M163 88h22M185 88c8-15 15-22 27-25M185 88c8 15 15 22 27 25" class="trust" />
+    <circle cx="214" cy="62" r="8" fill="#FFFFFF" stroke="#008FA8" stroke-width="1.55" />
+    <circle cx="214" cy="114" r="8" fill="#FFFFFF" stroke="#FF3D8D" stroke-width="1.55" />
+    <path d="M210 62h8M210 114l8 0M214 110v8" class="fine" />
+  </g>
+  <path d="M170 139c12 4 26 2 36-5" class="caution" stroke-dasharray="2.5 3.5" />
+</g><g id="asset-evidence-open-questions-v7-institutional-review-420-222" transform="translate(420 222) scale(0.175)" opacity="0.78">
+  
+  <defs>
+    <linearGradient id="evidence-open-questions-v7-institutional-review-420-222-spectral-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F79F7" stop-opacity=".10" />
+      <stop offset=".62" stop-color="#315EFB" stop-opacity=".24" />
+      <stop offset="1" stop-color="#00B8D4" stop-opacity=".14" />
+    </linearGradient>
+    <radialGradient id="evidence-open-questions-v7-institutional-review-420-222-soft-halo">
+      <stop offset="0" stop-color="#FF3D8D" stop-opacity=".22" />
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .ink{fill:none;stroke:#0B1636;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .fine{fill:none;stroke:#0B1636;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+      .guide{fill:none;stroke:#58677E;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+      .analytical{fill:none;stroke:#315EFB;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+      .network{fill:none;stroke:#008FA8;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .trust{fill:none;stroke:#8250DF;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .caution{fill:none;stroke:#FF3D8D;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+      .review{fill:none;stroke:#9A72E8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  
+  
+  <g id="evidence-open-questions-v7-institutional-review-420-222-distributed-claims">
+    <circle cx="38" cy="58" r="7" fill="#6F79F7" fill-opacity=".18" stroke="#6F79F7" stroke-width="1.4" />
+    <circle cx="38" cy="122" r="7" fill="#00B8D4" fill-opacity=".18" stroke="#008FA8" stroke-width="1.4" />
+    <path d="M46 58C75 58 79 76 101 83M46 122c29 0 33-18 55-25" class="guide" />
+  </g>
+  <g id="evidence-open-questions-v7-institutional-review-420-222-review-checkpoint">
+    <circle cx="120" cy="90" r="36" fill="#9A72E8" fill-opacity=".08" stroke="#9A72E8" stroke-width="1.25" />
+    <circle cx="120" cy="79" r="7" fill="#9A72E8" />
+    <path d="M104 105c8-12 24-12 32 0" class="review" />
+    <path d="M94 90h-9M146 90h9" class="guide" />
+    <path d="M108 117c8 5 16 5 24 0" class="guide" />
+  </g>
+  <g id="evidence-open-questions-v7-institutional-review-420-222-auditable-outcome">
+    <path d="M156 90h28" class="guide" />
+    <circle cx="199" cy="90" r="18" fill="#EDF2FF" stroke="#0B1636" stroke-width="1.4" />
+    <path d="M189 84h20M189 91h15M189 98h18" class="network" />
+    <path d="M185 120h28M190 127h18" class="guide" />
+  </g>
+</g><line x1="24" y1="287" x2="696" y2="287" stroke="#D9E2F2" stroke-width="0.7" opacity="0.72" stroke-linecap="round" /><text id="txt-evidence-open-questions-v7-025" data-containment="free" x="24" y="306" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">Evidence status</text><line x1="119" y1="302" x2="143" y2="302" stroke="#315EFB" stroke-width="1.4" opacity="1" stroke-linecap="round" /><circle cx="131" cy="302" r="3.5" fill="#315EFB" stroke="#F8FAFF" stroke-width="0.8" opacity="1" /><text id="txt-evidence-open-questions-v7-026" data-containment="free" x="151" y="306" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">evaluated here</text><line x1="251" y1="302" x2="275" y2="302" stroke="#8250DF" stroke-width="1.2" opacity="1" stroke-linecap="round" stroke-dasharray="4 4" /><circle cx="263" cy="302" r="3.7" fill="#F8FAFF" stroke="#8250DF" stroke-width="1.15" opacity="1" /><text id="txt-evidence-open-questions-v7-027" data-containment="free" x="283" y="306" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">requires external evidence</text><text id="txt-evidence-open-questions-v7-028" data-containment="free" x="24" y="326" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">External domain color</text><circle cx="152" cy="322" r="3.2" fill="#008FA8" stroke="#008FA8" stroke-width="0.7" opacity="1" /><text id="txt-evidence-open-questions-v7-029" data-containment="free" x="160" y="326" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">physical network</text><circle cx="290" cy="322" r="3.2" fill="#FF3D8D" stroke="#FF3D8D" stroke-width="0.7" opacity="1" /><text id="txt-evidence-open-questions-v7-030" data-containment="free" x="298" y="326" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">strategic behavior</text><circle cx="443" cy="322" r="3.2" fill="#9A72E8" stroke="#9A72E8" stroke-width="0.7" opacity="1" /><text id="txt-evidence-open-questions-v7-031" data-containment="free" x="451" y="326" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="12.7" font-weight="400" font-style="normal" fill="#58677E" text-anchor="start" letter-spacing="0">human / institutional</text><text id="txt-evidence-open-questions-v7-032" data-containment="free" x="24" y="348" font-family="Nimbus Roman No9 L, Nimbus Roman, TeX Gyre Termes, Times New Roman, serif" font-size="14.9" font-weight="600" font-style="normal" fill="#0B1636" text-anchor="start" letter-spacing="0">Application mappings remain hypotheses until external tests are observed and audited.</text>
+</svg>

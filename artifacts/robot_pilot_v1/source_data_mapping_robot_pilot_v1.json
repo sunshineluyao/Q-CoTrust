@@ -1,14 +1,14 @@
 {
   "evidence_scope": "synthetic pilot; no robot, QPU, network, or human participant",
   "export_sha256": {
-    "pdf": "384128eabf199734cdbddedeb71d5fbea9e289b4bf2ae9c75a7fdc3bd1364894",
-    "png": "cebcdcb1714091f9e9b1573e7573022e66eec1a76a8933ef01a715596182ac7d",
-    "svg": "2622c778791ce2faca0ffa523958f8c2c85e245d8c4d5d24ca80a9231c340358"
+    "pdf": "ce8759c63d22c7e1f80e44d12a467a74df1ee074e4d421c5de47a3e296ee3a6c",
+    "png": "c117e8ca92b892264037d9a3b637d80c38c8015004ed86a5cfef5f5878db690f",
+    "svg": "b766f7a55c3c2bc911cc01125281c2396d74bf1ec506bd121558c259ba8856ce"
   },
   "exports": {
-    "pdf": "figures_v7/fig_robot_rendezvous_pilot_v75.pdf",
-    "png": "figures_v7/fig_robot_rendezvous_pilot_v75.png",
-    "svg": "figures_v7/fig_robot_rendezvous_pilot_v75.svg"
+    "pdf": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.pdf",
+    "png": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.png",
+    "svg": "figures_camera_ready/fig_robot_rendezvous_pilot_v75.svg"
   },
   "figure": "fig_robot_rendezvous_pilot_v75",
   "input_files": {
