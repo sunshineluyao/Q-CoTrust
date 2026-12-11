@@ -74,6 +74,12 @@ The poster’s QR code opens the original benchmark and robot archive. This chec
 
 [Exact protocol probabilities](../results/robot_pilot_v1/protocol_bounds.csv) · [Finite-supply runs](../results/robot_pilot_v1/seed_metrics.csv) · [Panel-to-input map](../artifacts/robot_pilot_v1/source_data_mapping_robot_pilot_v1.json) · [Plot or layout code](../scripts/make_robot_pilot_assets_v1.py) · [Replication instructions](../docs/WALKTHROUGH.md#robots)
 
+**Watch the triangle game.** Two humanoids move from different corners to a common destination in one possible play. The 30-second film then shows how often three rules succeed across all possible starts.
+
+<a href="../media/highlight/Q-CoTrust-30s.mp4"><img src="../media/highlight/cover.jpg" width="640" alt="Play the 30-second highlight. A human supervisor stands beside two humanoids on a triangular floor with three stations."></a>
+
+[Play or download the MP4](../media/highlight/Q-CoTrust-30s.mp4) · [Captions and rebuild instructions](../media/highlight/README.md)
+
 <a id="fig-6"></a>
 ## Figure 6. Which questions need new evidence?
 
