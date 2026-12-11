@@ -1,6 +1,6 @@
 # Coordination 101 · 两个站点，怎样一起做对一件事？
 
-Start with four economics laureates and the two-entrance meeting game. Next identify who can see and who can act in a distributed human–AI team. The payment dispute applies both ideas. / 先读四位经济学奖得主与两扇门的会合博弈，再弄清分布式人机系统里的信息和行动权，最后进入扣款争议。[Econ history](econ-101.md#history) · [Distributed system](ai-101.md#distributed-first) · [Opening slides and bilingual notes](../talks/satquml/speaker-script.md#slide-1)
+Start with four Nobel laureates in economics and the two-entrance meeting game. Next identify who can see and who can act in a distributed human–AI team. The payment dispute applies both ideas. / 先读四位诺贝尔经济学奖得主与两扇门的会合博弈，再弄清分布式人机系统里的信息和行动权，最后进入扣款争议。[Econ history](econ-101.md#history) · [Distributed system](ai-101.md#distributed-first) · [Opening slides and bilingual notes](../talks/satquml/speaker-script.md#slide-1)
 
 Two desks must check **one claim** before a deadline. Each sees one private flag, can delegate to a person or AI, and shares the same score. What could help them coordinate, and how much is it worth? Start with a classic meeting problem, derive what an entangled pair can physically change, then decide whether the institution should pay for it.
 
@@ -52,9 +52,9 @@ The triangle is a physical check with a known solution. The two-desk claim is th
 
 ### Why put economics, physics and AI in one course? 为什么三门要放在一起？
 
-Schelling asked how people find a common point without talking. Aumann asked when a recommendation is worth following. Coase, the 1991 economics laureate, made the costs of coordinating economic activity central to comparisons between institutions. Andrew Yao, the 2000 ACM Turing laureate, studied how much communication computing a joint result requires when inputs are split. The 2022 physics laureates’ experiments established the physical basis for correlations beyond local classical descriptions. These are different questions about the same decision: what information, technology and expenditure can make the two desks’ actions fit together?
+Schelling asked how people find a common point without talking. Aumann asked when a recommendation is worth following. Coase, winner of the 1991 Nobel Prize in Economics, made the costs of coordinating economic activity central to comparisons between institutions. Andrew Yao, the 2000 ACM A.M. Turing Award recipient in computing, studied how much communication computing a joint result requires when inputs are split. The 2022 Nobel laureates in physics’ experiments established the physical basis for correlations beyond local classical descriptions. These are different questions about the same decision: what information, technology and expenditure can make the two desks’ actions fit together?
 
-谢林问“不交谈能否碰头”，奥曼问“拿到建议愿不愿照做”，科斯提醒我们比较制度时要计算协调的代价。图灵奖得主姚期智从计算角度研究“输入分开时，要传多少信息才能得到共同结果”。2022 年物理学奖得主的实验解释了为何物理系统能产生超出局域经典模型的相关性。三条线最终汇入同一项决定：哪些信息、设备和费用，能让两站更好地配合？[Economics prize background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf) · [Coase and transaction costs](https://www.chicagobooth.edu/faculty/nobel-laureates/ronald-coase) · [Yao, STOC 1979](https://doi.org/10.1145/800135.804414) · [Yao’s award](https://iiis.tsinghua.edu.cn/en/info/1020/2659.htm) · [Physics prize announcement](https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022.pdf)
+谢林问“不交谈能否碰头”，奥曼问“拿到建议愿不愿照做”，科斯提醒我们比较制度时要计算协调的代价。图灵奖得主姚期智从计算角度研究“输入分开时，要传多少信息才能得到共同结果”。2022 年诺贝尔物理学奖得主的实验解释了为何物理系统能产生超出局域经典模型的相关性。三条线最终汇入同一项决定：哪些信息、设备和费用，能让两站更好地配合？[Nobel Prize in Economics background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf) · [Coase and transaction costs](https://www.chicagobooth.edu/faculty/nobel-laureates/ronald-coase) · [Yao, STOC 1979](https://doi.org/10.1145/800135.804414) · [Yao’s award](https://iiis.tsinghua.edu.cn/en/info/1020/2659.htm) · [Nobel Prize in Physics announcement](https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022.pdf)
 
 <a id="lab"></a>
 
@@ -96,7 +96,7 @@ The install reads the project’s pinned packages. The labs then run offline on 
 
 | Slides / 页 | Questions / 问题 | Tutorial / 去哪里看 |
 | --- | --- | --- |
-| 1–3 | Who developed coordination games, and why can two people miss? / 四位经济学奖得主分别问了什么？ | [History and representatives](econ-101.md#history) · [Payoff matrix](econ-101.md#players) |
+| 1–3 | Who developed coordination games, and why can two people miss? / 四位诺贝尔经济学奖得主分别问了什么？ | [History and representatives](econ-101.md#history) · [Payoff matrix](econ-101.md#players) |
 | 4–5 | How do separate observations and separate authority change the team's problem? / 信息和行动权怎样分开？ | [Common-payoff team](adoption-theory.md#team101) · [Distributed human–AI system](ai-101.md#distributed-first) |
 | 6–8 | What does each office see in one disputed payment? / 在扣款争议里各站看见什么？ | [Private types and game trees](one-claim.md) |
 | 9–12 | What does a Bell pair change at the ends of the game tree? / 纠缠改变哪些终点概率？ | [Measurement and Bell pairs](quantum-101.md#pair) · [Local bounds](one-claim.md) |

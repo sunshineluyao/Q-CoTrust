@@ -1,6 +1,6 @@
 # Quantum 101 · What can two qubits do for a team? 两个量子比特能怎样帮团队配合？
 
-**Quantum information asks which joint actions the same separated desks can physically produce.** Prepare one Bell pair in PennyLane, let each flag select a local axis, and measure. Compare the joint distribution with the classical game tree and the independent toqito XOR-game optimum. The payoffs, objective and reviewer remain the same. / 物理改变同一棵树各联合行动叶子的概率。本地知道什么、联合行动如何打分、谁有复核权仍由机构决定。 [Worked circuit and bounds](one-claim.md) · [2022 physics Nobel](https://www.nobelprize.org/prizes/physics/2022/press-release/) · [Brunner & Linden, *Nature Communications*](https://doi.org/10.1038/ncomms3057) · [Deshpande & Kulkarni, *IEEE TCNS*, 2026](https://doi.org/10.1109/TCNS.2026.3682171)
+**Quantum information asks which joint actions the same separated desks can physically produce.** Prepare one Bell pair in PennyLane, let each flag select a local axis, and measure. Compare the joint distribution with the classical game tree and the independent toqito XOR-game optimum. The payoffs, objective and reviewer remain the same. / 物理改变同一棵树各联合行动叶子的概率。本地知道什么、联合行动如何打分、谁有复核权仍由机构决定。 [Worked circuit and bounds](one-claim.md) · [2022 Nobel Prize in Physics](https://www.nobelprize.org/prizes/physics/2022/press-release/) · [Brunner & Linden, *Nature Communications*](https://doi.org/10.1038/ncomms3057) · [Deshpande & Kulkarni, *IEEE TCNS*, 2026](https://doi.org/10.1109/TCNS.2026.3682171)
 
 
 [Course map / 导读](README.md) · [Econ 101 / 经济篇](econ-101.md) · [AI 101 / 人机篇](ai-101.md)
@@ -179,7 +179,7 @@ There are nine equally likely ordered starts. Three are on the diagonal, six off
 
 Across 36 rounds, expect 12 same-start rounds and 24 different-start rounds. Among different starts the lower-exit plan wins only for (2,3) and (3,2), two of six equally likely ordered pairs, giving $24\times2/6=8$. The pair wins $24\times3/8=9$ in expectation. 36 局中预计同房 12 局、不同房 24 局。不同房时，小出口计划只赢六种中的两种，期望赢 8 局；纠缠对每种都有 $3/8$ 的机会赢，期望赢 9 局。
 
-### Where do the physics laureates enter? 物理学诺奖得主做了什么？
+### Where do the Nobel laureates in physics enter? 诺贝尔物理学奖得主做了什么？
 
 John Bell (1964) derived a constraint on correlations obtainable from a local hidden-variable model. Here “local” means that a station can use its own setting and shared past information. Alain Aspect, John F. Clauser and Anton Zeilinger shared the **2022 Nobel Prize in Physics** for experiments with entangled photons, Bell-inequality violations and work establishing quantum information science. Their experiments explain why a pair can be a physical resource for correlations; the three-room task is a later protocol studied by Tucker and colleagues. [Bell, 1964; Royal Swedish Academy, 2022; Tucker et al., 2024](#references)
 

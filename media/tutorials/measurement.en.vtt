@@ -7,4 +7,4 @@ Repeat the same receipt-warning case with a fresh pair. Use the two local settin
 Different readings report a warning. About 85 out of 100 trials are scored correct.
 
 00:00:07.100 --> 00:00:11.000
-Matching readings miss the warning about 15 times in 100. These are rounded expected counts.
+About 15 matching readings miss the warning. Entanglement changes the odds; ordinary XOR scores the outputs.

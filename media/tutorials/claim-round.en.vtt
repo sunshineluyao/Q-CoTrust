@@ -1,10 +1,10 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.200
-Now assume fixed XOR. Both records warn. Identical buttons say “no warning.” The team misses the warning.
+00:00:00.000 --> 00:00:03.300
+Read down for what the records require and across for what the team reports. Matching answers win.
 
-00:00:03.200 --> 00:00:06.200
-For the same records, different buttons say “warning.” Both desks earn the team reward.
+00:00:03.300 --> 00:00:06.600
+Both records now warn. Matching buttons report no warning. The highlighted cell is a miss.
 
-00:00:06.200 --> 00:00:10.000
-When neither record warns, identical buttons correctly report “no warning.”
+00:00:06.600 --> 00:00:10.000
+Different buttons report a warning. The report now matches the evidence, so the team wins.

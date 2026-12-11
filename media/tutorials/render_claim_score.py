@@ -1,61 +1,63 @@
-from pathlib import Path
-from PIL import Image,ImageDraw,ImageFont
-import subprocess
+"""Animate ClaimVerify as a comparison of the required and reported answers."""
 import argparse
 from functools import lru_cache
+from pathlib import Path
+import subprocess
+
+from PIL import Image, ImageDraw, ImageFont
 
 @lru_cache(maxsize=32)
-def face(size, heavy):
-    name = "DMSans_700Bold.ttf" if heavy else "DMSans_400Regular.ttf"
-    system_face = Path("/usr/share/fonts/truetype/artifacts/dm-sans") / name
-    fallback = "DejaVuSans-Bold.ttf" if heavy else "DejaVuSans.ttf"
-    return ImageFont.truetype(str(system_face) if system_face.exists() else fallback, size)
+def face(size, bold):
+    name = "DMSans_700Bold.ttf" if bold else "DMSans_400Regular.ttf"
+    path = Path("/usr/share/fonts/truetype/artifacts/dm-sans") / name
+    fallback = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
+    return ImageFont.truetype(str(path) if path.exists() else fallback, size)
 
-def label(d, xy, s, z, c="#302439", heavy=False, anchor="lm"):
-    d.text(xy,s,fill=c,font=face(z,heavy),anchor=anchor)
+def label(draw, point, text, size, color="#302439", bold=False, anchor="mm"):
+    draw.text(point, text, fill=color, font=face(size,bold), anchor=anchor)
+
 def frame(seconds):
-    # Compare reporting the raw flags with another action pair on the same facts.
-    # In the middle segment an alternative output pair can encode a warning.
-    if seconds < 3.2:
-        x, y, a, b = 1, 1, 1, 1
-        report = "Same buttons → no warning. Miss."
-    elif seconds < 6.2:
-        x, y, a, b = 1, 1, 0, 1
-        report = "Different buttons → warning. Correct."
+    if seconds < 3.3:
+        flags, buttons = (0,0), (1,1)
+        example = "Neither record warns. Two matching buttons report no warning."
+    elif seconds < 6.6:
+        flags, buttons = (1,1), (1,1)
+        example = "Both records warn. The same buttons miss the warning."
     else:
-        x, y, a, b = 0, 0, 1, 1
-        report = "Same buttons → no warning. Correct."
-    target = x | y
-    im = Image.new("RGB", (960,540), "#F3EFEB")
-    draw = ImageDraw.Draw(im)
-    label(draw,(32,37),"FIXED XOR   /   EXAMPLE TEAM POINTS",23,"#68506C",True)
-    label(draw,(32,92),"Both records warn" if target else "Neither record warns",42,heavy=True)
-    tag = "Warning" if target else "No warning"
-    draw.rounded_rectangle((590,51,927,122),10,fill="#DCC4AE" if target else "#C8E5D7")
-    label(draw,(759,88),tag,38,"#3F3435" if target else "#005A4C",True,"mm")
-    for col in range(2):
-        label(draw,(385+320*col,161),f"AI sends {col}",28,heavy=True,anchor="mm")
-    for row in range(2):
-        label(draw,(15,246+103*row),f"Human sends {row}",28,heavy=True)
+        flags, buttons = (1,1), (0,1)
+        example = "Both records warn. Different buttons correctly report a warning."
+    required = int(any(flags))
+    reported = int(buttons[0] != buttons[1])
+    im=Image.new("RGB",(960,540),"#F8F5F8")
+    d=ImageDraw.Draw(im)
+    label(d,(600,43),"TEAM REPORTS",32,"#65447E",True)
+    label(d,(95,101),"Records show",28,"#433448",True,"lm")
+    for col,name in enumerate(("No warning","Warning")):
+        label(d,(426+323*col,104),name,35,bold=True)
+    for row,name in enumerate(("No warning","Warning")):
+        label(d,(35,205+135*row),name,33,bold=True,anchor="lm")
         for col in range(2):
-            correct = (row ^ col) == target
-            selected = (row,col) == (a,b)
-            left, top = 228+320*col, 193+103*row
-            draw.rounded_rectangle((left,top,left+308,top+91),10,
-                fill="#D2EBDF" if correct else "#F4DDD3",outline="#2E233A" if selected else None,width=6)
-            label(draw,(left+154,top+47),"+2.00" if correct else "−2.10",48,
-                "#075C4D" if correct else "#854632",True,"mm")
-    draw.rounded_rectangle((24,423,936,516),11,fill="#33283F")
-    label(draw,(480,469),report,33,"white",True,"mm")
+            ok=row==col
+            x,y=269+323*col,146+135*row
+            active=(row,col)==(required,reported)
+            d.rounded_rectangle((x,y,x+305,y+117),13,fill="#D6ECE1" if ok else "#F1DED5",
+                                outline="#3B2A42" if active else None,width=6)
+            name="Correct" if ok else ("False warning" if row==0 else "Missed warning")
+            label(d,(x+152,y+58),name,37 if ok else 29,"#006553" if ok else "#86482F",True)
+    d.rounded_rectangle((19,436,940,524),12,fill="#33283F")
+    label(d,(480,480),example,26,"white",True)
     return im
 
-if __name__ == "__main__":
-    parser=argparse.ArgumentParser(description="Animate the two-bit ClaimVerify score matrix with Pillow and FFmpeg.")
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",type=Path)
-    R=parser.parse_args().output
-    R.mkdir(exist_ok=True,parents=True)
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-s','960x540','-pix_fmt','rgb24','-r','15','-i','-','-c:v','libx264','-threads','2','-crf','17','-preset','veryfast','-pix_fmt','yuv420p',str(R/'claim-round.mp4')],stdin=subprocess.PIPE)
-    for i in range(150):
-     im=frame(i/15);p.stdin.write(im.tobytes())
-     if i==12:im.save(R/'claim-round-poster.png')
-    p.stdin.close();assert p.wait()==0
+    folder=parser.parse_args().output
+    folder.mkdir(exist_ok=True,parents=True)
+    args=["ffmpeg","-v","error","-y","-f","rawvideo","-s","960x540","-pix_fmt","rgb24","-r","15","-i","-","-c:v","libx264","-threads","2","-crf","17","-preset","veryfast","-pix_fmt","yuv420p",str(folder/"claim-round.mp4")]
+    with subprocess.Popen(args,stdin=subprocess.PIPE) as proc:
+        for i in range(150):
+            image=frame(i/15)
+            proc.stdin.write(image.tobytes())
+            if i==12:image.save(folder/"claim-round-poster.png")
+        proc.stdin.close()
+        if proc.wait():raise RuntimeError("FFmpeg could not finish the score animation")

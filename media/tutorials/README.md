@@ -2,7 +2,7 @@
 
 [Watch slides 5–7 in 26 seconds / 26 秒看人机交接与计分](humanoid-handoff-and-score.mp4)
 
-The ten scene MP4s below are the same files embedded in PowerPoint. Each carries selectable English and Chinese subtitles. The Econ film starts with the laureates and the meeting matrix. The AI film starts with the human analyst and a Unitree G1 humanoid carrying out separate actions. Each then replays the scenes listed below. / 以下十个分镜与 PowerPoint 内嵌文件相同，均带中英字幕。经济学整课版先介绍获奖学者与会合矩阵，AI 整课版先解释分布式信息与行动权，再播放表中的案例分镜。
+The twelve scene MP4s below are the same files embedded in PowerPoint. Each carries selectable English and Chinese subtitles. The Econ film starts with the Nobel laureates in economics and the meeting matrix. The AI film starts with the human analyst and a Unitree G1 humanoid carrying out separate actions. Each then replays the scenes listed below. / 以下十二个分镜与 PowerPoint 内嵌文件相同，均带中英字幕。经济学整课版先介绍诺贝尔经济学奖得主与会合矩阵，AI 整课版先解释分布式信息与行动权，再播放表中的案例分镜。
 
 | Lesson film | Slide and scene | Captions |
 | --- | --- | --- |
@@ -21,5 +21,7 @@ Download the pinned model directory with its assets. In an environment with MuJo
 Slide 6 permits timely raw reporting to an OR receiver and gets all four cases right. Slide 7 returns to the station’s two choices, then shows when the assumed warning code rewards matching or differing buttons. [Decoder and two worked examples](../../docs/tutorials/one-claim.md#decode) · [Render the score matrix](render_claim_score.py) · [Slide 7 EN](claim-round.en.vtt) · [中文](claim-round.zh.vtt) · [Original end-to-end claim tutorial GIF](../../docs/tutorials/figures/claim-round.gif) · [Slide 24 case animation source](render_human_ai.py)
 
 In the two new Quantum 101 scenes, follow one bit from each desk and count expected correct warnings in 100 repeats. Rounded icons illustrate expected rates; the PennyLane notebook separately draws finite samples. [Exact inputs and simulation](../../docs/tutorials/quantum-101.md#hundred) · [PennyLane and FFmpeg rendering source](render_bell_readings.py)
+
+[Price comparison on slide 14](adoption-price.mp4) · [Ninety settings on slide 18](adoption-results.mp4) · [Re-render the roles, price comparison and grouped counts](render_adoption_explainers.py). These are teaching animations using the published conditional example and simulated results.
 
 Slide 27 uses the same exit map and settings as the [PennyLane lab](../../docs/tutorials/notebooks/quantum-101.ipynb). The [render script](render_triangle.py) creates the silent triangle video and an optional poster with Pillow, DejaVu Sans and FFmpeg. The [full talk and speaking cues](../../docs/talks/satquml/README.md) link the films to the games and the benchmark. The earlier [30-second research highlight](../highlight/README.md) follows the robot pilot and the organizational results.

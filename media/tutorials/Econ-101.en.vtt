@@ -1,10 +1,10 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:06.000
-Nash asked about stability and Schelling about the landmark both travelers expect.
+Nash and Harsanyi shared the 1994 Nobel Prize in Economics with Selten.
 
 00:00:06.000 --> 00:00:12.000
-Harsanyi modeled private information; Aumann asked when a recipient would follow a recommendation.
+Schelling and Aumann shared the 2005 Nobel Prize in Economics.
 
 00:00:12.000 --> 00:00:17.000
 At either matching entrance the travelers each earn a point. A lone switch earns zero.
@@ -13,7 +13,7 @@ At either matching entrance the travelers each earn a point. A lone switch earns
 A familiar clock can select an entrance. Now apply the idea at two offices.
 
 00:00:22.000 --> 00:00:22.670
-The same two desks. First allow direct reporting.
+Same desks. Direct reporting.
 
 00:00:22.670 --> 00:00:25.300
 The receipt has a warning. The ledger has no warning.
@@ -22,7 +22,7 @@ The receipt has a warning. The ledger has no warning.
 Only the merchant’s one-bit flag needs to reach the platform in time.
 
 00:00:27.400 --> 00:00:30.000
-Direct OR gives the right answer on all four flag pairs, with accurate and timely reports.
+OR is classical logic. Either warning is enough. Timely, truthful reports answer all four cases.
 
 00:00:30.000 --> 00:00:33.600
 Each player is a desk with one private flag and one output.
@@ -36,11 +36,11 @@ For this high-risk, two-point claim, those outputs earn +2 for the team.
 00:00:42.500 --> 00:00:48.000
 Advance advice can correlate actions. The best plan wins three of four equally likely claim types.
 
-00:00:48.000 --> 00:00:51.200
-Now assume fixed XOR. Both records warn. Identical buttons say “no warning.” The team misses the warning.
+00:00:48.000 --> 00:00:51.300
+Read down for what the records require and across for what the team reports. Matching answers win.
 
-00:00:51.200 --> 00:00:54.200
-For the same records, different buttons say “warning.” Both desks earn the team reward.
+00:00:51.300 --> 00:00:54.600
+Both records now warn. Matching buttons report no warning. The highlighted cell is a miss.
 
-00:00:54.200 --> 00:00:58.000
-When neither record warns, identical buttons correctly report “no warning.”
+00:00:54.600 --> 00:00:58.000
+Different buttons report a warning. The report now matches the evidence, so the team wins.
