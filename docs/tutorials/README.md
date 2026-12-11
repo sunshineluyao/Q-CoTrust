@@ -1,5 +1,7 @@
 # Coordination 101 · 两个站点，怎样一起做对一件事？
 
+Start with four economics laureates and the two-entrance meeting game. Next identify who can see and who can act in a distributed human–AI team. The payment dispute applies both ideas. / 先读四位经济学奖得主与两扇门的会合博弈，再弄清分布式人机系统里的信息和行动权，最后进入扣款争议。[Econ history](econ-101.md#history) · [Distributed system](ai-101.md#distributed-first) · [Opening slides and bilingual notes](../talks/satquml/speaker-script.md#slide-1)
+
 Two desks must check **one claim** before a deadline. Each sees one private flag, can delegate to a person or AI, and shares the same score. What could help them coordinate, and how much is it worth? Start with a classic meeting problem, derive what an entangled pair can physically change, then decide whether the institution should pay for it.
 
 **同一件核查案，两个站点，一个截止时间。** 每站有一条私人线索，可以派人或 AI，最后共同得分。事先约好、及时传话、预分纠缠对、送专家复核，各能帮什么忙？先从朋友走散后如何会合学起，再算量子测量究竟改变了什么，最后算机构值不值得花钱。
@@ -94,12 +96,12 @@ The install reads the project’s pinned packages. The labs then run offline on 
 
 | Slides / 页 | Questions / 问题 | Tutorial / 去哪里看 |
 | --- | --- | --- |
-| 1–5 | Why do both offices need a plan if each can read its own record? / 为什么两地各自能查仍需要协调？ | [Players, matrix and information sets](econ-101.md#players) · [Same claim in a distributed system](ai-101.md#human-ai) |
-| 6–9 | What does an entangled pair change in a game tree? / 纠缠改变哪几个结局的概率？ | [Qubits, measurement and Bell states](quantum-101.md#qubit) · [Three trees](one-claim.md) |
-| 10–13 | Who chooses, who executes, when can local handling replace expert review? / 谁选择、谁执行、何时省下人工复核？ | [Team optimum, price thresholds and 96%](adoption-theory.md) |
-| 14–16 | Which outcomes improve at equal workload or equal prices? / 同等资源下谁获益？ | [Fairness and Pareto curves](adoption-theory.md#welfare) · [Archived results and intervals](ai-101.md#evidence) |
-| 17–19 | Does an AI change the pair’s value once all costs are counted? / 计入全部成本，人机分工改变什么？ | [Staffing and break-even price](ai-101.md#staffing) · [Field design](one-claim.md) |
-| 20–22 · Q&A | What happens when a bit arrives in time? Why is the triangle probability 3/8? / 通信是否赶得上？三角形为何是 3/8？ | [Message timing](econ-101.md#message-deadlines) · [Triangle derivation](quantum-101.md#triangle-rooms) |
-| 23–28 · Q&A | Which worker matters, which open tool should we use, and which equilibrium is justified, and how do we read the frontier? / 换人、换工具、选解概念各意味着什么？ | [Matched staffing and software](one-claim.md#labs) · [Team-optimal rule](adoption-theory.md#team101) · [Slides and script](../talks/satquml/speaker-script.md#slide-26) |
+| 1–3 | Who developed coordination games, and why can two people miss? / 四位经济学奖得主分别问了什么？ | [History and representatives](econ-101.md#history) · [Payoff matrix](econ-101.md#players) |
+| 4–5 | How do separate observations and separate authority change the team's problem? / 信息和行动权怎样分开？ | [Common-payoff team](adoption-theory.md#team101) · [Distributed human–AI system](ai-101.md#distributed-first) |
+| 6–8 | What does each office see in one disputed payment? / 在扣款争议里各站看见什么？ | [Private types and game trees](one-claim.md) |
+| 9–12 | What does a Bell pair change at the ends of the game tree? / 纠缠改变哪些终点概率？ | [Measurement and Bell pairs](quantum-101.md#pair) · [Local bounds](one-claim.md) |
+| 13–19 | Who acts, who reviews, what are the three regions, and what did training achieve? / 执行、复核、三个优势区域与实验 | [Three conditional theorems](adoption-theory.md#slices) · [Welfare](adoption-theory.md#welfare) · [90 comparisons](adoption-theory.md#trained90) |
+| 20–22 | When does changing the worker change adoption? / 换人怎样改变净收益？ | [Staffing and break-even price](ai-101.md#staffing) |
+| 23–33 · Q&A | How do advice, execution, communication, the triangle and the frontiers work? / 建议、执行、通信、三角形与前沿 | [Film and question index](../talks/satquml/README.md) · [Six open tools](one-claim.md#labs) |
 
 [Paper and workshop record](https://openreview.net/forum?id=meGaGboi1G) · [30-second robot film and captions](../../media/highlight/README.md) · [Project glossary](../GLOSSARY.md)

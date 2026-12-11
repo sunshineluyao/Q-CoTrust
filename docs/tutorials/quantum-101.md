@@ -9,7 +9,7 @@
 
 [Open the PennyLane Colab / 打开互动实验](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Notebook / 笔记本](notebooks/quantum-101.ipynb)
 
-[Talk and bilingual speaker cues · slides 6–9, 22 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Quantum-101.mp4)
+[Talk and bilingual speaker cues · slides 9–12, 27 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Quantum-101.mp4)
 
 Before either desk sees its private flag, give each desk one half of a specially prepared pair. When the flags arrive, each desk chooses a local measurement and records one bit. Each person’s list of bits looks like fair coin tosses. Lay the two lists side by side afterward and the chance that the bits match depends on both measurement settings. The claim-verification game rewards precisely a relation between bits. How large an effect can that have?
 

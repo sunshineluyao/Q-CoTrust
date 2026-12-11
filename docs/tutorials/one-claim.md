@@ -2,7 +2,7 @@
 
 A resident is waiting for a claim to be checked. Two offices hold different pieces of evidence. A sees a contradiction, B sees none, and the deadline comes before the next call. Suppose that a correct joint decision earns the team 2 points and a mistake costs 2.10. What would it be worth to buy a reliable phone line, a shared quantum resource or a reviewer’s time? ClaimVerify is a teaching benchmark. The two output bits are an internal coordination code. They do not designate which office approves or rejects the resident.
 
-一位申请人正等着两个站点核查同一份材料。甲发现矛盾，乙没有，电话却赶不上截止时间。两站的两位输出是实验里的内部协作编码。判对了全队得 2 分，判错了全队扣 2.10 分。机构下一笔预算该花在通信、量子资源还是人工复核？以下沿同一案区分经典信息约束、量子测量与组织决策。[Slides 5, 8, 10 and 19 / 对应幻灯片](../talks/satquml/README.md)
+一位申请人正等着两个站点核查同一份材料。甲发现矛盾，乙没有，电话却赶不上截止时间。两站的两位输出是实验里的内部协作编码。判对了全队得 2 分，判错了全队扣 2.10 分。机构下一笔预算该花在通信、量子资源还是人工复核？以下沿同一案区分经典信息约束、量子测量与组织决策。[Slides 8, 11, 13 and 22 / 对应幻灯片](../talks/satquml/README.md)
 
 [Team-optimal local rules, Pareto frontiers and paid review / 团队解、帕累托前沿与有偿复核](adoption-theory.md)
 
