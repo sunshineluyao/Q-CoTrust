@@ -3,6 +3,7 @@
 [![Check one result](docs/media/button-check.png)](#reproduce-your-first-result)
 [![Beginner glossary](docs/media/button-glossary.png)](docs/GLOSSARY.md)
 [![Figures and poster](docs/media/button-figures.png)](figures_camera_ready/README.md)
+[![Watch the 30-second highlight](docs/media/button-watch.png)](media/highlight/Q-CoTrust-30s.mp4)
 [![Read the workshop paper](docs/media/button-paper.png)](https://openreview.net/forum?id=meGaGboi1G)
 
 <picture>
@@ -65,6 +66,7 @@ flowchart TD
 | [results/](results/) | Inspect the frozen evidence | [Original simulation](results/reference_v2/), [robot outcomes](results/robot_pilot_v1/), [price and review study](results/camera_ready_sensitivity/) and [seed-zero check](results/reproduction_seed0_20261003/) |
 | [scripts/](scripts/) | Recalculate a result or rebuild an exhibit | [First estimate](scripts/check_first_result.py), [gallery builder](scripts/rebuild_gallery.py) and [price study](scripts/run_camera_ready_sensitivity.py) |
 | [figures_camera_ready/](figures_camera_ready/README.md) | Find the figure in the paper or on the poster | [Eight final figures, their inputs and the workshop poster](figures_camera_ready/README.md) |
+| [media/highlight/](media/highlight/README.md) | See two robots play one round, then compare the evidence | [30-second MP4](media/highlight/Q-CoTrust-30s.mp4), [English captions](media/highlight/narration.srt) and [instructions to regenerate the animation](media/highlight/README.md#rebuild-the-film) |
 | [figures_v7/](figures_v7/README.md) | Trace the earlier figure set | [Original plot mapping](figures_v7/source_data_mapping_v7.json) and [concept drawings](figures_v7/concept/) |
 | [artifacts/](artifacts/) | Check how an exhibit was made or validated | [Validation receipts](artifacts/camera_ready_validation/), [editable drawing inputs](artifacts/camera_ready_layout/input_vectors/) and [robot source map](artifacts/robot_pilot_v1/source_data_mapping_robot_pilot_v1.json) |
 | [docs/](docs/) | Follow a recipe or look up a term | [Beginner glossary](docs/GLOSSARY.md), [replication guide](docs/WALKTHROUGH.md), [machine-readable figure index](docs/replication-map.csv), [data card](docs/DATA_CARD.md) and [method card](docs/METHOD_CARD.md) |

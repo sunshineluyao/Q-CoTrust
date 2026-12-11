@@ -1,0 +1,34 @@
+1
+00:00:00,000 --> 00:00:04,000
+A human sets the rules. Two robots each see
+only their own corner of a triangle.
+
+2
+00:00:04,000 --> 00:00:08,250
+They have one move to meet.
+Here, both choose the same corner.
+
+3
+00:00:08,250 --> 00:00:12,500
+Across all starts, the best conventional rule
+without a message succeeds with probability 5/9.
+
+4
+00:00:12,500 --> 00:00:16,750
+An ideal shared quantum pair gives 7/12.
+One timely yes-or-no message gives 2/3.
+
+5
+00:00:16,750 --> 00:00:21,000
+In a separate human–AI simulation, the full system’s
+estimated gain is +0.076 points per task at default prices.
+
+6
+00:00:21,000 --> 00:00:25,500
+With equal safeguards the estimate is −0.003.
+The 95% interval suggests either team could lead.
+
+7
+00:00:25,500 --> 00:00:30,000
+What price would make a quantum pair worthwhile?
+Rerun the comparison at your prices.

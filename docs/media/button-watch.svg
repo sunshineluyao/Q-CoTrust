@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-labelledby="title desc">
+  <title id="title">Watch 30 s</title>
+  <desc id="desc">Play the 30-second triangle game research film</desc>
+  <rect x="0.75" y="0.75" width="158.5" height="42.5" rx="9" fill="#D9D3F4" stroke="#8475B2" stroke-width="1.5"/>
+  <rect x="9" y="8" width="28" height="28" rx="6" fill="#51456C"/>
+  <path d="M20 15.6v12.8L30 22z" fill="#FBF8FF" stroke-linejoin="round"/>
+  <text x="43" y="27.25" fill="#322941" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">Watch 30 s</text>
+</svg>
