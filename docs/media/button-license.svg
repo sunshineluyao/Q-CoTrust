@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-labelledby="title desc">
+  <title id="title">MIT license</title>
+  <desc id="desc">Read the MIT license for the software</desc>
+  <rect x="0.75" y="0.75" width="148.5" height="42.5" rx="9" fill="#282337" stroke="#8B819E" stroke-width="1.5"/>
+  <rect x="9" y="8" width="28" height="28" rx="6" fill="#443956"/>
+  <g transform="translate(14.5 13.5)" fill="none" stroke="#E3D8FF" color="#E3D8FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 2v12.7m-3 0h6M2.1 5.2h12.8M4.5 5.4 2.1 10h4.7Zm7.9 0L10 10h4.7Z"/></g>
+  <text x="43" y="27.25" fill="#F9F6FF" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">MIT license</text>
+</svg>

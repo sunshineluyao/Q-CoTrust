@@ -1,17 +1,20 @@
 # Q-CoTrust
 
+[![Check one result](docs/media/button-check.png)](#reproduce-your-first-result)
+[![Beginner glossary](docs/media/button-glossary.png)](docs/GLOSSARY.md)
+[![Figures and poster](docs/media/button-figures.png)](figures_camera_ready/README.md)
+[![Read the workshop paper](docs/media/button-paper.png)](https://openreview.net/forum?id=meGaGboi1G)
+
 <picture>
   <source media="(max-width: 760px)" srcset="docs/media/q-cotrust-hero-mobile.svg">
   <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="Two simulated sites share a quantum pair. The full system gains 0.076 per task over a classical team without safeguards. With equal safeguards the estimate is −0.003 and the interval includes zero.">
 </picture>
 
-<a href="#first-result"><img src="docs/media/button-check.svg" alt="Check one result"></a> <a href="docs/WALKTHROUGH.md"><img src="docs/media/button-walk.svg" alt="Open the replication guide"></a> <a href="figures_camera_ready/README.md"><img src="docs/media/button-figures.svg" alt="Browse figures and the workshop poster"></a>
+**When does sharing a quantum pair help two sites make a better decision before a deadline?** Imagine two offices checking a claim. Each sees a different clue. They can act on local evidence, use a conventional message if it arrives in time, or use measurements on a pair of particles shared in advance. The last option can link their choices. Sending a clue from one office to the other still requires a message. The simulation charges each option for the resources it uses. [How the study works](figures_camera_ready/README.md#fig-1) · [Phone-size figure](docs/media/q-cotrust-hero-mobile.svg)
 
-**Would two teams make a better decision if they shared a quantum pair?** Q-CoTrust compares teams that see different evidence and face the same deadline. An entangled pair can link the outcomes at two sites. A timely conventional message can carry information between them. The benchmark charges each option for the resources it uses. [How the study works](figures_camera_ready/README.md#fig-1) · [Phone-size figure](docs/media/q-cotrust-hero-mobile.svg)
+At the study’s default prices, the complete system gains **+0.076** units of net value per task (value after costs) over a conventional team without the extra safeguards. Give that team the same checks, backup decision rule and access to review, and the difference is **−0.003**. Its 95% interval runs from **−0.009 to +0.003**, so the simulation leaves open which system leads. The teams, workers and pair supply were simulated on an ordinary computer. [Read the comparison](docs/GLOSSARY.md#how-to-read-the-results) · [Paired estimates](results/camera_ready_sensitivity/matched_role_contrasts.csv)
 
-At the study’s default prices, the complete system gains **+0.076** units of net value per task over a conventional team without safeguards. Give that team the same checks, fallback and access to review, and the difference is **−0.003** (95% interval **−0.009 to +0.003**). Either system could lead in this comparison. The teams, workers and pair supply were simulated on a CPU. [Paired estimates](results/camera_ready_sensitivity/matched_role_contrasts.csv)
-
-**Contents** · [First result](#first-result) · [Suggested order](#route) · [Folder-to-asset map](#folders) · [Results and how to reproduce them](#results) · [Citation and reuse](#cite)
+**Contents** · [First result](#first-result) · [Glossary at a glance](#glossary-at-a-glance) · [Suggested order](#route) · [Folder-to-asset map](#folders) · [Results](#results) · [Figures and poster](figures_camera_ready/README.md) · [Citation and reuse](#cite)
 
 <a id="first-result"></a>
 ## Reproduce your first result
@@ -23,6 +26,19 @@ python3 scripts/check_first_result.py
 ```
 
 On Windows, `py -3.12` can replace `python3`. The command uses only Python’s standard library. It recalculates both differences from individual simulation runs and checks them against the saved estimates. A *seed* identifies the random conditions shared by the compared systems. The three scenarios are averaged within each of 30 seeds. Look for `+0.076`, `-0.003` and `Both recomputed means match the archived estimates.` The intervals printed beside them come from the archive. [Inputs](results/reference_v2/seed_metrics.csv) · [Standalone check](scripts/check_first_result.py) · [Install the simulation environment](docs/WALKTHROUGH.md#setup)
+
+## Glossary at a glance
+
+| Term | What it means in this study |
+| --- | --- |
+| Entangled pair | Two quantum systems prepared together. Each site measures its share. Their outcomes can be correlated even when the sites cannot exchange a message before the deadline. |
+| Classical baseline | The conventional strategy used for comparison. Which safeguards this team receives changes the question the comparison answers. |
+| Safeguards | Rules that check whether a pair is usable, provide a conventional backup and allow eligible cases to go to review. |
+| Net value per task | The task’s payoff after modeled costs. The unit is a point on the simulation’s scale. |
+| Paired seed | The same set of random conditions is used for both teams. The study first compares the teams within each seed. |
+| 95% interval | A range that shows how much the estimated average difference varies when the 30 seeds are resampled. If the range includes zero, either team could have the higher average. |
+
+[Full beginner glossary](docs/GLOSSARY.md) · [Decode the three switches in `111` and `001`](docs/GLOSSARY.md#the-three-switches) · [Read a row of the results](docs/GLOSSARY.md#how-to-read-the-results)
 
 <a id="route"></a>
 ## Suggested order
@@ -51,7 +67,7 @@ flowchart TD
 | [figures_camera_ready/](figures_camera_ready/README.md) | Find the figure in the paper or on the poster | [Eight final figures, their inputs and the workshop poster](figures_camera_ready/README.md) |
 | [figures_v7/](figures_v7/README.md) | Trace the earlier figure set | [Original plot mapping](figures_v7/source_data_mapping_v7.json) and [concept drawings](figures_v7/concept/) |
 | [artifacts/](artifacts/) | Check how an exhibit was made or validated | [Validation receipts](artifacts/camera_ready_validation/), [editable drawing inputs](artifacts/camera_ready_layout/input_vectors/) and [robot source map](artifacts/robot_pilot_v1/source_data_mapping_robot_pilot_v1.json) |
-| [docs/](docs/) | Follow a recipe or look up a term | [Replication guide](docs/WALKTHROUGH.md), [machine-readable figure index](docs/replication-map.csv), [data card](docs/DATA_CARD.md) and [method card](docs/METHOD_CARD.md) |
+| [docs/](docs/) | Follow a recipe or look up a term | [Beginner glossary](docs/GLOSSARY.md), [replication guide](docs/WALKTHROUGH.md), [machine-readable figure index](docs/replication-map.csv), [data card](docs/DATA_CARD.md) and [method card](docs/METHOD_CARD.md) |
 | [tests/](tests/) | Check model behavior and exact probabilities | [Robot protocol checks](tests/test_rendezvous.py) and [matched comparison tests](tests/test_camera_ready.py) |
 | [.github/workflows/](.github/workflows/) | Inspect what GitHub runs on a change | [Continuous-integration workflow](.github/workflows/ci.yml) |
 
@@ -59,6 +75,11 @@ flowchart TD
 
 <a id="results"></a>
 ## Results and how to reproduce them
+
+[![Replication guide](docs/media/button-walk.png)](docs/WALKTHROUGH.md)
+[![Open the seed-level data](docs/media/button-data.png)](results/reference_v2/seed_metrics.csv)
+[![Open the result index](docs/media/button-index.png)](docs/replication-map.csv)
+[![MIT code license](docs/media/button-license.png)](LICENSE)
 
 | Question | What the evidence says | Where to start |
 | --- | --- | --- |

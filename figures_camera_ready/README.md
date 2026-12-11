@@ -1,10 +1,14 @@
 # Paper figures and workshop poster
 
+[![Read the workshop paper](../docs/media/button-paper.png)](https://openreview.net/forum?id=meGaGboi1G)
+[![Beginner glossary](../docs/media/button-glossary.png)](../docs/GLOSSARY.md)
+[![Replication guide](../docs/media/button-walk.png)](../docs/WALKTHROUGH.md#gallery)
+
 *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark* · Luyao Zhang, Duke Kunshan University. Start with the workshop poster for the question and main result. The eight paper figures below follow the numbering in the camera-ready manuscript. Click any preview to open the full-size PDF.
 
 [Workshop poster](#poster) · [Framework](#fig-1) · [Learning](#fig-2) · [Adoption boundary](#fig-3) · [Stress tests](#fig-4) · [Robots](#fig-5) · [Roadmap](#fig-6) · [Prices and review](#fig-7) · [Literature](#fig-8)
 
-[Rebuild all eight figures](../docs/WALKTHROUGH.md#gallery) · [Machine-readable inputs and outputs](../docs/replication-map.csv) · [Return to project README](../README.md)
+[Learning-method labels](../docs/GLOSSARY.md#names-on-the-figures) · [A/I/T switches](../docs/GLOSSARY.md#the-three-switches) · [What the intervals mean](../docs/GLOSSARY.md#how-to-read-the-results) · [Rebuild all eight figures](../docs/WALKTHROUGH.md#gallery) · [Inputs and outputs](../docs/replication-map.csv) · [Project README](../README.md)
 
 <a id="poster"></a>
 ## Workshop poster

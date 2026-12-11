@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" role="img" aria-labelledby="title desc">
+  <title id="title">Seed data</title>
+  <desc id="desc">Open the original seed-level CSV table</desc>
+  <rect x="0.75" y="0.75" width="138.5" height="42.5" rx="9" fill="#282337" stroke="#8B819E" stroke-width="1.5"/>
+  <rect x="9" y="8" width="28" height="28" rx="6" fill="#443956"/>
+  <g transform="translate(14.5 13.5)" fill="none" stroke="#E3D8FF" color="#E3D8FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8.5" cy="4.3" rx="5.7" ry="2.2"/><path d="M2.8 4.3v8c0 1.2 2.6 2.1 5.7 2.1s5.7-.9 5.7-2.1v-8M2.8 8.3c0 1.3 2.6 2.2 5.7 2.2s5.7-.9 5.7-2.2"/></g>
+  <text x="43" y="27.25" fill="#F9F6FF" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">Seed data</text>
+</svg>

@@ -1,6 +1,12 @@
 # Replicate Q-CoTrust
 
+[![Check one result](media/button-check.png)](../README.md#reproduce-your-first-result)
+[![Beginner glossary](media/button-glossary.png)](GLOSSARY.md)
+[![Figures and poster](media/button-figures.png)](../figures_camera_ready/README.md)
+
 Start with [the first result](../README.md#first-result) if you have Python and want to see what the experiment measures. Continue here to generate new observations, redraw the paper figures or change a study assumption. Commands run from the repository root, the directory containing `README.md` and `configs/`.
+
+[What is a terminal, CSV or smoke test?](GLOSSARY.md#how-to-run-the-code)
 
 [Set up](#setup) · [Verify and run a small study](#small) · [Regenerate figures](#gallery) · [Full study](#full) · [Robots](#robots) · [Prices and review](#prices) · [Directory index](#directory-index)
 
@@ -29,7 +35,7 @@ python -m qcotrust.cli all --config configs/smoke_v2.json --output build/smoke/r
 
 The first command checks the original study and robot pilot against their recorded checksums and model conditions. Look for `reference and robot-pilot verification: PASS`. The tests check, among other things, what a message can achieve and when a task qualifies for review. The last command trains and evaluates a reduced experiment. Open `build/smoke/results/seed_metrics.csv` for individual runs and `build/smoke/figures/fig_learning_and_hard_cell_v7.png` for its learning curves. This smaller configuration has its own estimates. [Smoke configuration](../configs/smoke_v2.json) · [Model tests](../tests/)
 
-**How to read one observation.** A *scenario* identifies the application. A *seed* fixes a set of random conditions. A *method* identifies the decision rule. `net_utility` records the task value remaining after modeled costs. For the main comparison, the methods first face the same scenario and seed. The calculation averages differences over the three scenarios within each seed, then over the 30 seeds. [Data dictionary](DATA_CARD.md) · [Paired analysis](../scripts/build_camera_ready_evidence.py)
+**How to read one observation.** A *scenario* identifies the application. A *seed* fixes a set of random conditions. A *method* identifies the decision rule. `net_utility` records the task value remaining after modeled costs. For the main comparison, the methods first face the same scenario and seed. The calculation averages differences over the three scenarios within each seed, then over the 30 seeds. [Read one actual row](GLOSSARY.md#how-to-read-the-results) · [Data dictionary](DATA_CARD.md) · [Paired analysis](../scripts/build_camera_ready_evidence.py)
 
 <a id="gallery"></a>
 ## 3. Rebuild the eight paper figures
@@ -52,7 +58,7 @@ python -m qcotrust.cli run --config configs/paper_v2.json --output build/full
 
 The first command gives 24 rows (three scenarios × eight role settings). To check them, match `seed`, `adapter` and `method` against the `suite=roles, seed=0` rows in the archived `seed_metrics.csv`. The second command runs all four suites and 30 seeds. The original run recorded 7,560 seed-level rows and 14,400 learning-curve rows in about 21 minutes on its recorded machine. Compare numeric tables across runs. Manifests also record the machine and elapsed time. [Original records](../results/reference_v2/) · [Original runtime and counts](../results/reference_v2/run_manifest.json) · [Independent seed-zero receipt](../results/reproduction_seed0_20261003/comparison.json)
 
-**Which switches change?** A controls the rule linking the two choices, I controls the supply and price of usable pairs, and T controls quality checks, fallback and eligible review. A three-digit code lists these switches in A–I–T order, with `1` meaning on. `111` is the full system. `001` gives the conventional team the same safeguards. `000` leaves all three switches off. Ideal correlation with no modeled pair supply is an analytical diagnostic. Separately, the experiment varies how much information is shared, how the two decisions affect task value, and which messages can arrive. [Method card](METHOD_CARD.md) · [Full role comparisons](../results/reference_v2/role_contrasts.csv)
+**Which switches change?** A controls the rule linking the two choices, I controls the supply and price of usable pairs, and T controls quality checks, fallback and eligible review. A three-digit code lists these switches in A–I–T order, with `1` meaning on. `111` is the full system. `001` gives the conventional team the same safeguards. `000` leaves all three switches off. Ideal correlation with no modeled pair supply is an analytical diagnostic. Separately, the experiment varies how much information is shared, how the two decisions affect task value, and which messages can arrive. [Decode the switches](GLOSSARY.md#the-three-switches) · [Method card](METHOD_CARD.md) · [Full role comparisons](../results/reference_v2/role_contrasts.csv)
 
 <a id="robots"></a>
 ## 5. Rerun the robot example
@@ -81,7 +87,7 @@ The [root folder table](../README.md#folders) covers the top level. This index i
 
 | Directory | What it contributes |
 | --- | --- |
-| [.github/](../.github/) → [workflows/](../.github/workflows/) | Defines the automated test, archive verification and plot regeneration jobs. |
+| [.github/](../.github/) → [workflows/](../.github/workflows/) | Checks the rendered README buttons and tables, runs the model tests, verifies the archive and regenerates plots. |
 | [configs/](../configs/) | Holds the original study, reduced smoke study and robot configurations. |
 | [src/](../src/) → [qcotrust/](../src/qcotrust/) | Contains the executable Python package, experiment design, simulation, analysis and plotting. |
 | [scripts/](../scripts/) | Contains entry points for the first result, pilot, sensitivity study, diagrams, figure exports and packaging. |
@@ -98,6 +104,6 @@ The [root folder table](../README.md#folders) covers the top level. This index i
 | [artifacts/robot_pilot_v1/](../artifacts/robot_pilot_v1/) | Maps the robot figure to input tables and provides generated paper macros. |
 | [artifacts/visual_v7/](../artifacts/visual_v7/) → [clip-art-set/](../artifacts/visual_v7/clip-art-set/) | Scientific design specification, icon manifest, color proof and contact sheet. |
 | [clip-art-set/assets/](../artifacts/visual_v7/clip-art-set/assets/) · [clip-art-set/previews/](../artifacts/visual_v7/clip-art-set/previews/) | Editable icon sources and their screen previews. |
-| [docs/](./) → [media/](media/) | Research notes and replication guides, plus the editable README hero, phone composition and navigation artwork. |
+| [docs/](./) → [media/](media/) | Beginner glossary, research notes and walkthrough, plus the README hero and editable SVG sources for the PNG navigation buttons. |
 
 `build/` appears locally after running the commands. Keeping generated results there makes it easy to compare them with the committed reference data. [Return to the project](../README.md)
