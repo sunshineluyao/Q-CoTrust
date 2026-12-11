@@ -1,8 +1,8 @@
 # Can two robots meet in one move?
 
-[![A human at a control desk and two humanoid robots at the corners of a triangle. Play the Q-CoTrust research highlight.](cover.jpg)](Q-CoTrust-30s.mp4)
+[![A human starts the game and two humanoids each move one edge. The animated charts show the exact meeting probabilities and the separate human–AI comparison. Select the animation for the film with sound.](Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
 
-[Play or download the 30-second MP4](Q-CoTrust-30s.mp4) · [English captions](narration.srt) · [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Figure 5 and its source data](../../figures_camera_ready/README.md#fig-5)
+[Full MP4 with sound (0:30)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4) · [English captions](narration.srt) · [Still image for slides](cover.jpg) · [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Figure 5 and its source data](../../figures_camera_ready/README.md#fig-5)
 
 Use the film on the **Application scenario** slide. Pause before the robots move and invite the audience to predict which communication rule gives them the best chance to meet. The film works muted. It includes a quiet original score and optional English subtitles. For a live presentation, you can speak over it.
 
@@ -36,6 +36,10 @@ node media/highlight/render.mjs
 
 1. The [studio script](studio.py) builds the two articulated humanoids, supervisor and triangle. Blender’s Bullet engine handles the starting token landing on the control desk. The script caches 97 studio frames under `build/highlight/studio/`.
 2. The [chart renderer](render.mjs) reads the two CSV tables. Wanim animates the probabilities, means and intervals. The renderer adds labels, a QR code and original sound cues, and generates the English subtitles from the same values.
-3. FFmpeg produces `media/highlight/Q-CoTrust-30s.mp4` at 1920 × 1080 and 24 frames per second. The renderer also writes `cover.jpg` and `narration.srt` beside it. To change the text or update a result, keep the studio frames and rerun only the Node command. Check the narration suggestions above against any new estimates.
+3. FFmpeg produces `media/highlight/Q-CoTrust-30s.mp4` at 1920 × 1080 and 24 frames per second, plus the 800 × 450 looping GIF shown in the READMEs. The renderer also writes `cover.jpg` and `narration.srt` beside it. To change text or update a result, keep the studio frames and rerun only the Node command. Check the narration suggestions above against any new estimates.
+
+To rebuild just the README animation from the finished MP4, run `node media/highlight/preview.mjs` from the repository root with FFmpeg installed. The [preview script](preview.mjs) needs only Node and FFmpeg.
+
+When publishing a revised film, commit the finished MP4 first. Point the animated previews in the project, Figure 5 gallery and media READMEs to that version so their motion and sound correspond to the same edit.
 
 For a quick layout review, run `node media/highlight/render.mjs --stills` after rendering the studio. Open `question.jpg`, `meeting.jpg`, `odds.jpg`, `safeguards.jpg` and `paper.jpg` under `build/highlight/`. To verify the evidence separately, follow the [robot pilot](../../docs/WALKTHROUGH.md#robots) and the [first-result check](../../README.md#first-result).

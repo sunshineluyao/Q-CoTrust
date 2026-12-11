@@ -20,7 +20,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DOCS_REF: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          for page in README.md docs/GLOSSARY.md docs/WALKTHROUGH.md figures_camera_ready/README.md; do
+          for page in README.md docs/GLOSSARY.md docs/WALKTHROUGH.md figures_camera_ready/README.md media/highlight/README.md; do
             gh api --method GET -H 'Accept: application/vnd.github.html+json' \
               "repos/$GITHUB_REPOSITORY/contents/$page" -f "ref=$DOCS_REF" > "$RUNNER_TEMP/rendered.html"
             python3 scripts/check_readme_render.py "$page" "$RUNNER_TEMP/rendered.html"

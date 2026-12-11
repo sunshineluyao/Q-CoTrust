@@ -76,9 +76,9 @@ The poster’s QR code opens the original benchmark and robot archive. This chec
 
 **Watch the triangle game.** Two humanoids move from different corners to a common destination in one possible play. The 30-second film then shows how often three rules succeed across all possible starts.
 
-<a href="../media/highlight/Q-CoTrust-30s.mp4"><img src="../media/highlight/cover.jpg" width="640" alt="Play the 30-second highlight. A human supervisor stands beside two humanoids on a triangular floor with three stations."></a>
+[![Two humanoids each choose one edge of a triangle and finish at the same corner. Select the animation for the full MP4 with sound.](../media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
 
-[Play or download the MP4](../media/highlight/Q-CoTrust-30s.mp4) · [Captions and rebuild instructions](../media/highlight/README.md)
+[Full MP4 with sound (0:30)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4) · [English captions](../media/highlight/narration.srt) · [How to rebuild the animation](../media/highlight/README.md#rebuild-the-film)
 
 <a id="fig-6"></a>
 ## Figure 6. Which questions need new evidence?
