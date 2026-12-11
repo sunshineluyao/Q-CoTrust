@@ -14,6 +14,8 @@ Two desks must check **one claim** before a deadline. Each sees one private flag
 | [Quantum 101 · From one qubit to a Bell pair / 量子](quantum-101.md) | How can fair local bits earn a higher joint score? 每人读数都随机，怎样多得分？ | A Bloch sphere, a Bell-state preparation and the derivation of 3/8 / 布洛赫球、贝尔态制备、推导 3/8 |
 | [AI 101 · Distributed teams, staffing and review / 人机协作](ai-101.md) | If both teams can ask for review, what is the pair worth? 双方都能复核，纠缠对还值多少？ | Trace one case, price a worker choice and recompute matched results / 跟踪一案、计算用工门槛、复算配对结果 |
 
+[Talk slides, bilingual script and slide-by-slide films / 幻灯片、双语讲稿与分镜动画](../talks/satquml/README.md)
+
 ### Launch a notebook / 打开独立的 Colab 实验
 
 Choose a CPU runtime and run the cells in order. Each notebook installs its own packages and includes its teaching inputs. For a private repository, use the authorized GitHub account or download the notebook and use **File → Upload notebook** in Colab. / 每本自含输入，按顺序运行即可。私有仓库需用有权访问的账号，也可下载后在 Colab 选择「文件 → 上传笔记本」。
@@ -81,11 +83,12 @@ The install reads the project’s pinned packages. The labs then run offline on 
 | 1–2 | Why coordinate? When do a landmark, a lottery or talking help? / 协调为何难？地标、抽签、沟通分别有何用？ | [Players and payoffs](econ-101.md#players) · [Advice and obedience](econ-101.md#advice) |
 | 3–5 | What exactly is the claim? Who sees each flag, who acts and who may review? / 一案如何办？谁看见、谁执行、谁复核？ | [Game and payoff matrix](econ-101.md#private-clues) · [Information and timing](ai-101.md#system) |
 | 6–8 | What are a qubit, a Bell pair and a measurement? Can either side send its clue? / 什么是量子比特、贝尔对与测量？能传线索吗？ | [One qubit](quantum-101.md#qubit) · [Derivation and no-signalling](quantum-101.md#pair) |
-| 9 | Why 20 or 21 meetings per 36 rounds? Which outputs meet? / 为何 36 局期望会合 20 或 21 次？ | [Triangle policies](econ-101.md#private-clues) · [The 3/8 calculation](quantum-101.md#games) |
+| 9 | With four equally likely claim types, why 75.00% and 85.36%? / 四类核查案为什么分别答对 75.00% 与 85.36%？ | [Classical bound](econ-101.md#private-clues) · [Four local settings](quantum-101.md#games) |
 | 10–12 | What do A, I and T buy? Which baseline is fair? How are prices read? / 三个开关买到什么？价格与公平对照怎么看？ | [Matched results and price grid](ai-101.md#evidence) |
 | 13 | How can switching routes change staffing? Who pays for mistakes? / 换协调方式为何影响人机分工？ | [Staffing and reservation price](ai-101.md#staffing) |
 | 14–15 | What would a real institution measure? Who has access to review? / 实际应测什么、谁得到复核？ | [Field-test exercise](ai-101.md#evidence) |
-| 16 · Q&A | How often must a bit arrive on time to beat the ideal pair? / 一位消息多常准时才值得？ | [Derive the 25% threshold](econ-101.md#private-clues) |
+| 16 · Q&A | How often must a bit arrive on time to beat the ideal pair? / 一位消息多常准时才值得？ | [ClaimVerify 41.42% and triangle 25%](econ-101.md#message-deadlines) |
 | 17 · Q&A | Can entanglement act as Aumann’s random device? What if a mediator knows both inputs? / 纠缠算相关装置吗？中介若知道两条线索呢？ | [Classical advice](econ-101.md#advice) · [Classical bound](econ-101.md#private-clues) · [Quantum law](quantum-101.md#games) |
+| 18 · Q&A | Why are equal readouts 3/4 but meeting only 3/8 for starts (1,2)? / 起点为 (1,2)，读数相同为何只有一半能会合？ | [One start and nine starts](quantum-101.md#triangle-rooms) · [Triangle film](../../media/tutorials/triangle.mp4) |
 
 [Paper and workshop record](https://openreview.net/forum?id=meGaGboi1G) · [30-second robot film and captions](../../media/highlight/README.md) · [Project glossary](../GLOSSARY.md)

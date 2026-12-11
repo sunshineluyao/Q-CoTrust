@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+The qubit starts at the north pole. A standard measurement gives 0.
+
+00:00:03.000 --> 00:00:06.600
+The arrow shows a pure state. The bars show its standard-basis probabilities.
+
+00:00:06.600 --> 00:00:09.000
+At the plus state on the positive x-axis the two outcomes are equally likely.
+
+00:00:09.000 --> 00:00:12.000
+Start with 00. The first qubit belongs to A, the second to B.
+
+00:00:12.000 --> 00:00:16.000
+The H gate gives 00 and 10 equal amplitudes. The two-qubit state still factors.
+
+00:00:16.000 --> 00:00:20.000
+A controlled flip maps 10 to 11. The resulting Bell state no longer factors into two pure states.
+
+00:00:20.000 --> 00:00:23.000
+A has a warning. B has none. Different outputs win this claim.
+
+00:00:23.000 --> 00:00:27.000
+Each local flag sets an instrument axis. The arrows show the settings.
+
+00:00:27.000 --> 00:00:31.000
+At 135 degrees apart, the bits differ about 85.4% of the time. Each single bit remains fair.
+
+00:00:31.000 --> 00:00:35.000
+A starts in room 1 and B in room 2. Both must move one edge.
+
+00:00:35.000 --> 00:00:40.000
+Readout 00 sends A to 2 and B to 1. Passing each other earns no point.
+
+00:00:40.000 --> 00:00:46.000
+Readout 11 sends both to 3. It has probability 3/8. Adding 00 and 11 gives a 3/4 chance of matching bits.

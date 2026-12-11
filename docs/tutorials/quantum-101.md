@@ -4,6 +4,8 @@
 
 [Open the PennyLane Colab / 打开互动实验](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Notebook / 笔记本](notebooks/quantum-101.ipynb)
 
+[Talk and bilingual speaker cues · slides 6–9, 18 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Quantum-101.mp4)
+
 Before either desk sees its private flag, give each desk one half of a specially prepared pair. When the flags arrive, each desk chooses a local measurement and records one bit. Each person’s list of bits looks like fair coin tosses. Lay the two lists side by side afterward and the chance that the bits match depends on both measurement settings. The claim-verification game rewards precisely a relation between bits. How large an effect can that have?
 
 在两站看到各自的线索之前，先各发一个制备好的量子对的成员。线索来了，各站按自己的线索选择测量方式，记下 0 或 1。单看任何一站的记录，就像在掷公平硬币。事后把两份记录配对，却会发现“两位有多常相同”与双方的测量方式都有关。核查案奖励的正是两位之间的关系。这能改变多少得分机会？
@@ -132,6 +134,8 @@ All four cases win with probability about **85.36%**. The best classical advance
 
 ### Why do the slides say 3/8 for two different rooms? 为什么不同房间会得出 3/8？
 
+<a id="triangle-rooms"></a>
+
 Keep the same Bell preparation. Now the [triangle scoring rule](econ-101.md#private-clues) rewards meeting after one move. Room 1 selects $0^\circ$, room 2 selects $60^\circ$, room 3 selects $120^\circ$ at either site. The bit 0 means “take the lower exit” and 1 means “take the higher exit.” Imagine A starts in 1, B in 2. Their only common destination is room 3. **Both need the higher exit**, so only readout **11** wins.
 
 使用同一种贝尔态，换上[三间屋的判分规则](econ-101.md#private-clues)。两边在 1、2、3 号房时分别把测量轴设为 $0^\circ,60^\circ,120^\circ$。0 走较小出口，1 走较大出口。若 A 在 1 号房、B 在 2 号房，唯一共同目的地是 3 号房。两人**都必须走较大出口**，所以只有 **11** 能会合。
@@ -146,7 +150,7 @@ Keep the same Bell preparation. Now the [triangle scoring rule](econ-101.md#priv
 | 2,3 or 3,2 | 00 / 都取小 | 3/8 |
 | 1,3 or 3,1 | 01 or 10 respectively / 分别对应 01、10 | $(1-\cos120^\circ)/4=3/8$ |
 
-There are nine equally likely ordered starts. Three are on the diagonal, six off it. So $P(\text{meet})=(3/9)\times1+(6/9)\times(3/8)=7/12$. The best classical no-message plan achieves $5/9$. The gain is **$1/36$**, or about 2.78 percentage points. At equal starts both strategies above always meet. A fixed classical plan may beat the pair on a particular off-diagonal start and lose on others. The comparison averages over all starts under the same information restrictions. [Tucker et al., 2024, `3.1](#references)
+There are nine equally likely ordered starts. Three are on the diagonal, six off it. So $P(\text{meet})=(3/9)\times1+(6/9)\times(3/8)=7/12$. The best classical no-message plan achieves $5/9$. The gain is **$1/36$**, or about 2.78 percentage points. At equal starts both strategies above always meet. A fixed classical plan may beat the pair on a particular off-diagonal start and lose on others. The comparison averages over all starts under the same information restrictions. [Tucker et al., 2024, §3.1](#references)
 
 九种有顺序的起点组合等概率，三种同房、六种不同房。按照这两组加权，总会合率为 $7/12$。比经典无消息最优的 $5/9$ 多 **$1/36$**，约 2.78 个百分点。上面两种方案在同房出发时都会合。某一组不同房的起点上，固定经典计划也可能全赢；优势指的是相同限制下对全部起点取平均。
 

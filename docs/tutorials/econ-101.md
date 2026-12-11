@@ -4,6 +4,8 @@
 
 [Open the Nashpy Colab / 打开互动实验](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Notebook / 笔记本](notebooks/econ-101.ipynb)
 
+[Talk and bilingual speaker cues · slides 1–5, 16–17 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Econ-101.mp4)
+
 Two robots carry out decisions for two verification desks. One desk flags a contradiction and the other does not. A timely message can transmit a fresh flag. A plan agreed in advance must work across the possible flags. To see the difference, start with the simplest version: the two robots only need to choose the same output gate. Then restore the private clues and the claim’s actual scoring rule.
 
 两个机器人为两个核查站执行决定。一个站发现矛盾，另一个没有。及时消息能传新线索，事前约定则要适应尚未知晓的各种线索。先把同一任务简化为“两台机器人选同一个输出门”，借谢林的会合问题看懂协调；再把线索和核查的判分规则放回来。
@@ -111,9 +113,22 @@ Take the high-risk case $x=1,y=0$ worth 2 points. Success pays $+2$. Failure pay
 
 **中介什么时候看到线索，决定了它能做什么。** 若中介看到两条线索再及时分别给建议，就能让四类全赢。若它只能事前分发相关的私人指令，这套指令必须适用于以后可能出现的所有线索组合。量子篇比较的正是后一种资源与纠缠对。玩家是否愿意照办还要另算。
 
+<a id="message-deadlines"></a>
+
+### When does a timely bit earn more? / 一位消息何时更有用？
+
+Let $q$ be the probability that A’s one-way message reaches B before they must act, independent of the private inputs. Compare equal costs and an ideal pair already on hand. If the bit arrives late, both desks use their agreed fallback. B knows whether it received the bit. A can use the same action either way.
+
+| Game / 游戏 | Late bit / 迟到 | On-time bit / 准时 | Attempted message / 尝试传话 | Tie with the pair / 与理想对打平的及时率 |
+| --- | ---: | ---: | --- | --- |
+| ClaimVerify, four equally likely flag pairs / 四类等概率核查案 | $3/4$ | $1$ | $3/4+q/4$ | $q=\sqrt{2}-1\approx41.42\%$ (slide 16) |
+| Triangle, nine equally likely starts / 九种等概率起点 | $5/9$ | $2/3$ | $5/9+q/9$ | $q=1/4=25\%$ (slide 18) |
+
+For ClaimVerify, A sends its flag and always outputs 0. If the bit arrives, B outputs the OR of the two flags. If late, B outputs 1. Set $3/4+q/4=(1+1/\sqrt{2})/2$ and solve for $q$. For the triangle, set $5/9+q/9=7/12$. The two thresholds answer questions with different winning actions. / 核查案里，甲发自己的线索并一直报 0。及时，乙按两条线索的“或”作答；迟到，乙报 1。三间房统计的是会合。把两行各自的传话成功率和对应的纠缠成功率画在一起，就能读出两个交点。[Compare both in Colab / 在 Colab 中比较](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb)
+
 ### The triangle, a physical check / 用三间屋检查这套思路
 
-Two couriers start independently in rooms 1, 2 or 3, each room equally likely. Both must move one edge. They earn 1 if they **finish** in the same room. Starting together counts only if they finish together. Passing on an edge earns 0. Let $x,y$ now denote room numbers. Each knows their own room. A local action bit 0 means the lower-numbered exit, 1 the higher. The code’s room indices 0,1,2 correspond to the tutorial’s 1,2,3. [Tucker et al., 2024, `3.1](#references)
+Two couriers start independently in rooms 1, 2 or 3, each room equally likely. Both must move one edge. They earn 1 if they **finish** in the same room. Starting together counts only if they finish together. Passing on an edge earns 0. Let $x,y$ now denote room numbers. Each knows their own room. A local action bit 0 means the lower-numbered exit, 1 the higher. The code’s room indices 0,1,2 correspond to the tutorial’s 1,2,3. [Tucker et al., 2024, §3.1](#references)
 
 两名送件员独立、等概率地从 1、2、3 号房中的一间出发，可能同屋。每人必须走一条边，只看**走完后**是否同屋。途中擦肩不算。此处 $x,y$ 改指起点房号，每人只知自己的起点。动作 0 指编号较小的邻屋，1 指较大的邻屋。程序从 0 开始编号，所以文中的 1、2、3 在代码中是 0、1、2。
 
