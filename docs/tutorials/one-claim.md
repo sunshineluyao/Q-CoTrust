@@ -16,6 +16,24 @@ A **player** is a decision maker. A **strategy** maps each possible private obse
 
 玩家是做决定的一方，策略是“每一种我可能看到的线索，对应我会怎么做”的完整计划；收益是结局的得失。一个信息集包含当前玩家分不清的节点。下图只展开甲看到 1、乙看到 0 的情形。乙的两个决策点连在同一信息集里；乙看不到甲刚选什么，也看不到甲的线索。甲同样只知道自己的线索。四种线索组合都必须使用同一对本地策略。
 
+<a id="decode"></a>
+
+### Why would different bits win? / 为什么两个动作不同，这次就能得分？
+
+Ask one question about the **records**. Did either desk see a warning? Then decode the **report**. Equal output bits report no warning. Different output bits report a warning. A single bit carries no independent vote or verdict. / 先问两份记录中有没有警示，再问两位合起来报告的是什么。每一位都是同一份报告的一部分。
+
+| Evidence $(x,y)$ / 记录 | Correct answer / 标准答案 | Report $(a,b)$ / 提交 | Decoded answer / 读码 | Gross team points / 收益 |
+| --- | --- | --- | --- | ---: |
+| 1, 0 | Warning / 有警示 | 0, 1 | Warning / 有警示 | +2.00 |
+| 1, 0 | Warning / 有警示 | 1, 1 | No warning / 无警示 | −2.10 |
+| 0, 0 | No warning / 无警示 | 1, 1 | No warning / 无警示 | +2.00 |
+
+Hold case value at 2 and the high-risk flag at 1 in every row. The failure multiplier is 0.70 and the high-risk factor is 1.5. A wrong answer therefore costs $0.70 × 2 × 1.5=2.10$ points before resource fees. Changing the evidence reverses the score of the very same report 11. / 三行都固定案值为 2、高风险标记为 1。即使两份记录都查清无异常，这个教学比较仍固定案件的风险等级；风险等级和局部警示是两个变量。
+
+The research design asks how well separated agents can coordinate under one fixed output rule. The target $x\lor y$ equals one when either record warns. The decoder $a\oplus b$ equals one when the two action bits differ. The benchmark scores their equality after commitment. If an authorized decision maker receives both original flags in time and can choose the decoder, computing OR directly answers every case under perfect execution. A real dispute workflow would need evidence for imposing this interface and deadline. / 固定读码方式使我们可以比较不同协调资源。若能及时汇总原始警示，直接判断是否至少有一个 1 即可；实际支付业务是否有这样的接口限制要另行验证。
+
+[Slide 7 animation](../../media/tutorials/claim-round.mp4) · [Change all four bits in the Econ notebook](notebooks/econ-101.ipynb) · [ClaimVerify source](../../src/qcotrust/adapters.py) · [Error cost](../../src/qcotrust/config.py)
+
 ```mermaid
 flowchart TD
     T["Chance draws flags (1,0)"] --> A["A sees 1"]
