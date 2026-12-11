@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="435" viewBox="0 0 980 435" role="img" aria-labelledby="title desc">
+  <title id="title">One qubit and one half of a Bell pair</title>
+  <desc id="desc">Left: the Bloch sphere in an X–Z section. The 60-degree measurement axis points from the centre toward the surface, halfway down from north in Z coordinate. Right: for either half of a Bell pair the Bloch vector is zero. Its locally fair readouts combine to give different joint probabilities as settings change.</desc>
+  <defs>
+    <style>
+      text {font-family: "DejaVu Sans", "Noto Sans CJK SC", sans-serif; fill:#142c42}
+      .title {font-size:29px;font-weight:700}
+      .body {font-size:18px}
+      .small {font-size:15px}
+      .strong {font-size:19px;font-weight:700}
+      .muted {fill:#42576b}
+      .purple {fill:#583997}
+      .sea {fill:#006b68}
+      .line {stroke:#5d7180;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#5d7180"/></marker>
+  </defs>
+  <rect x="1" y="1" width="978" height="433" rx="16" fill="#f8fafc" stroke="#cfdae1"/>
+
+  <text x="28" y="44" class="title">What can one site see? <tspan font-size="21" fill="#546c80">/ 单独一站能看到什么？</tspan></text>
+  <rect x="20" y="66" width="460" height="348" rx="13" fill="#fff" stroke="#ccdbe2"/>
+  <rect x="493" y="66" width="467" height="348" rx="13" fill="#fff" stroke="#ccdbe2"/>
+  <text x="42" y="100" class="strong">One pure qubit <tspan class="muted" font-size="16">/ 单量子比特纯态</tspan></text>
+  <text x="515" y="100" class="strong">One half of Φ⁺ <tspan class="muted" font-size="16">/ 贝尔对的一半</tspan></text>
+  <g transform="translate(222 252)">
+    <circle r="88" fill="#eef5fb" stroke="#8ba3b7" stroke-width="2"/>
+    <path d="M-88 0 A88 22 0 0 1 88 0" fill="none" stroke="#a3b5c3" stroke-dasharray="5 5"/>
+    <path d="M-88 0 A88 22 0 0 0 88 0" fill="none" stroke="#a3b5c3"/>
+    <path d="M0 101V-110 M-100 0H107" class="line" stroke-width="1.5"/>
+    <path d="M0 -110l-4 8h8z M107 0l-8 -4v8z" fill="#5d7180"/>
+    <path d="M0 0L76.21 -44" stroke="#59369b" stroke-width="4"/>
+    <circle cx="76.21" cy="-44" r="5" fill="#59369b"/>
+    <path d="M0 -32 A32 32 0 0 1 27.713 -16" fill="none" stroke="#59369b" stroke-width="2"/>
+    <text x="15" y="-35" class="small purple">60°</text>
+    <circle r="7" fill="#fff" stroke="#577082"/>
+    <path d="M-4 -4L4 4 M4 -4L-4 4" stroke="#577082" stroke-width="1.5"/>
+    <text x="-61" y="-102" class="small">+Z  |0⟩</text><text x="116" y="5" class="small">+X</text><text x="-72" y="104" class="small">−Z  |1⟩</text>
+    <text x="84" y="-49" class="small purple">axis / 测量轴</text>
+  </g>
+  <text x="250" y="386" class="small muted" text-anchor="middle">X–Z plane on page · +Y into page (⊗)</text>
+  <g transform="translate(629 244)">
+    <circle r="70" fill="#eff8f5" stroke="#8daea7" stroke-width="2"/>
+    <path d="M-70 0 A70 18 0 0 1 70 0" fill="none" stroke="#8daea7" stroke-dasharray="5 5"/>
+    <path d="M-70 0 A70 18 0 0 0 70 0 M0 -70V70" fill="none" stroke="#8daea7"/>
+    <circle r="7" fill="#006b68"/>
+    <path d="M8 0H75L91 -15" class="line"/>
+  </g>
+  <text x="727" y="214" class="strong sea">Centre / 球心</text>
+  <text x="727" y="242" class="small">Local result 0: ½</text>
+  <text x="727" y="265" class="small">Local result 1: ½</text>
+  <text x="727" y="292" class="small muted">Every axis / 任意测量轴</text>
+  <text x="726" y="350" class="body" text-anchor="middle">Joint state / 两体的联合态</text>
+  <text x="726" y="382" class="strong purple" text-anchor="middle">|Φ⁺⟩ = (|00⟩ + |11⟩) / √2</text>
+</svg>

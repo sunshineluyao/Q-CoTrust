@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="480" viewBox="0 0 970 480" role="img" aria-labelledby="title desc">
+  <title id="title">One claim, two local decisions</title>
+  <desc id="desc">The shared route rule sees public value, risk and resource summaries. The local path sends each desk only its own flag and the route. Each chooses a local human or AI executor. The eligible review path resolves the case directly. Scoring follows both routes, with later audits.</desc>
+  <defs>
+    <style>
+      text {font-family: "DejaVu Sans", "Noto Sans CJK SC", sans-serif; fill:#142c42}
+      .title {font-size:29px;font-weight:700}
+      .body {font-size:18px}
+      .small {font-size:15px}
+      .strong {font-size:19px;font-weight:700}
+      .muted {fill:#42576b}
+      .purple {fill:#583997}
+      .sea {fill:#006b68}
+      .line {stroke:#5d7180;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#5d7180"/></marker>
+  </defs>
+  <rect x="1" y="1" width="968" height="478" rx="16" fill="#f8fafc" stroke="#cfdae1"/>
+
+  <text x="28" y="43" class="title">Who knows what, and when? <tspan font-size="21" fill="#546c80">/ 谁在什么时候知道什么？</tspan></text>
+  <text x="28" y="73" class="body muted">One synthetic claim · actions must be fixed by the deadline.</text>
+  <rect x="36" y="93" width="889" height="63" rx="10" fill="#e9eff7" stroke="#becddc"/>
+  <text x="55" y="118" class="strong">Shared route rule / 公共路径规则</text>
+  <text x="55" y="143" class="small muted">Public value, risk, available resources and reliability summaries / 价值、风险、资源及可靠性摘要</text>
+  <g class="line" marker-end="url(#arrow)"><path d="M186 157V185"/><path d="M490 157V185"/><path d="M790 157V185"/></g>
+  <rect x="36" y="191" width="280" height="130" rx="11" fill="#f0ebfa" stroke="#b09bce"/>
+  <rect x="343" y="191" width="280" height="130" rx="11" fill="#e8f4f2" stroke="#8dbab2"/>
+  <rect x="650" y="191" width="275" height="130" rx="11" fill="#fff5df" stroke="#d6b56c"/>
+  <text x="52" y="221" class="strong purple">Desk A / A 站</text>
+  <text x="52" y="252" class="body">Private flag x / 本地标记 x</text>
+  <text x="52" y="281" class="small">Local rule or pair measurement</text>
+  <text x="52" y="305" class="small">Human or AI executes a → a′</text>
+  <text x="359" y="221" class="strong sea">Desk B / B 站</text>
+  <text x="359" y="252" class="body">Private flag y / 本地标记 y</text>
+  <text x="359" y="281" class="small">Local rule or pair measurement</text>
+  <text x="359" y="305" class="small">Human or AI executes b → b′</text>
+  <text x="666" y="221" class="strong">Review / 可选复核</text>
+  <text x="666" y="252" class="body">Eligible referral / 合资格送审</text>
+  <text x="666" y="281" class="small">Reviewer handles the case</text>
+  <text x="666" y="305" class="small">A fee is charged / 扣复核费</text>
+  <path d="M176 323V348H330 M483 323V348H330" class="line"/>
+  <path d="M330 348V369 M788 323V369" class="line" marker-end="url(#arrow)"/>
+  <rect x="36" y="375" width="889" height="76" rx="10" fill="#fff" stroke="#bdcdd5"/>
+  <text x="55" y="405" class="strong">Score the chosen route / 按所选路径计分</text>
+  <text x="55" y="433" class="small muted">Local route: compare a′ XOR b′ with x OR y. Review route: score the reviewer. Deduct incurred costs.</text>
+</svg>
