@@ -97,7 +97,7 @@ The [root folder table](../README.md#folders) covers the top level. This index i
 | [results/camera_ready_sensitivity/](../results/camera_ready_sensitivity/) | Retrained price/review runs, matched comparisons, summaries, analytic bounds and source mappings. |
 | [results/reproduction_seed0_20261003/](../results/reproduction_seed0_20261003/) | Independent original-engine role rerun for seed zero and the comparison receipt. |
 | [figures_camera_ready/](../figures_camera_ready/README.md) → [poster/](../figures_camera_ready/poster/) | The eight numbered paper figures in three formats, plus the workshop poster PDF and PNG. |
-| [media/](../media/) → [highlight/](../media/highlight/README.md) | The 30-second film, optional captions, 3D scene and chart renderer. [Rebuild the film from two archived tables](../media/highlight/README.md#rebuild-the-film). |
+| [media/](../media/) → [highlight/](../media/highlight/README.md) → [fonts/](../media/highlight/fonts/) | The 30-second film, captions, 3D scene, chart renderer and original typefaces. Run `make highlight` from the project root. [Rebuild the film from two archived tables](../media/highlight/README.md#rebuild-the-film). |
 | [figures_v7/](../figures_v7/README.md) → [concept/](../figures_v7/concept/) | Earlier data plots and design versions of the framework, evidence boundaries and literature map. |
 | [artifacts/](../artifacts/) → [camera_ready_layout/](../artifacts/camera_ready_layout/) → [input_vectors/](../artifacts/camera_ready_layout/input_vectors/) | The figure manifest and three source drawings for final concept-figure layout. |
 | [artifacts/camera_ready_validation/](../artifacts/camera_ready_validation/) | Recorded independent numeric checks, rendered-figure audits and manuscript build checks. |
