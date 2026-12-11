@@ -217,3 +217,5 @@ B still sees a fair bit on every setting. **Visibility** $v$ is a noise paramete
 - Brunner, N., & Linden, N. (2013). Connection between Bell nonlocality and Bayesian game theory. *Nature Communications*, 4, 2057. [Publisher](https://www.nature.com/articles/ncomms3057)
 - Tucker, J., Strange, P., Mironowicz, P., & Quintanilla, J. (2024). Quantum-assisted rendezvous on graphs: Explicit algorithms and quantum computer simulations. *New Journal of Physics*, 26, 093038. [Full text and equations](https://arxiv.org/html/2405.14951v3) · [DOI](https://doi.org/10.1088/1367-2630/ad78f8)
 - Zhang, L. (2026). *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS SaTQuML workshop. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Pilot inputs](../../configs/robot_pilot_v1.json)
+
+The circuit gives a local joint success probability. Hold that probability fixed and test how economic adoption changes with either price or expert success. 量子线路给出本地联合正确率。固定这个物理量，三条经济边界告诉我们哪些条件下值得用对。 [Three conditional regions / 三个条件区域](adoption-theory.md#slices)

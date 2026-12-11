@@ -29,7 +29,7 @@ Sources / 出处 · [Q-CoTrust workshop paper](https://openreview.net/forum?id=m
 
 ## 02 · Where would two friends meet if they lost touch?
 
-**0:24–0:49** · Economics and the claim / 经济学与案例
+**0:24–0:50** · Economics and the claim / 经济学与案例
 
 **English**  
 Imagine two friends lose contact in a city. Thomas Schelling asked why both might choose the same landmark. Robert Aumann asked why someone would follow a recommendation. They shared the 2005 economics prize for studying conflict and cooperation. In our claim, meeting at one familiar answer is no longer enough: what the offices should do together depends on their separate records.
@@ -47,7 +47,7 @@ Sources / 出处 · [Schelling and Aumann, 2005 economics prize](https://www.nob
 
 ## 03 · What is a distributed human–AI system?
 
-**0:49–1:15** · Economics and the claim / 经济学与案例
+**0:50–1:15** · Economics and the claim / 经济学与案例
 
 **English**  
 What is distributed here? One decision is assembled from two acts of local authority. A checks the receipt. B checks its ledger. Each must commit before the records can be pooled. A human or software may operate each local reader. Andrew Yao, the 2000 Turing laureate, asked how much communication a joint computation needs. Our deadline makes that question tangible.
@@ -65,7 +65,7 @@ Sources / 出处 · [Andrew Yao, 2000 ACM Turing Award](https://iiis.tsinghua.ed
 
 ## 04 · What do two desks decide about one claim?
 
-**1:15–1:41** · Economics and the claim / 经济学与案例
+**1:15–1:42** · Economics and the claim / 经济学与案例
 
 **English**  
 An office is a player. Its strategy says what to do for either local flag. One means it found a warning; zero means it checked its own record and found none. The two outputs should match when both records are clear and differ otherwise. This stylized scoring rule lets us measure coordination. A correct pair earns two points, a mistake loses 2.10.
@@ -83,7 +83,7 @@ Sources / 出处 · [Worked case and open-source solver](https://github.com/suns
 
 ## 05 · What can each office know when it chooses?
 
-**1:41–2:07** · Economics and the claim / 经济学与案例
+**1:42–2:08** · Economics and the claim / 经济学与案例
 
 **English**  
 Follow one case down this tree. A sees a warning, B sees a clear record. The dotted line joins what B cannot distinguish: whether A chose zero or one. B must use the same local rule at both nodes. The four endings show both actions. A rule that always gives opposite answers wins this case and loses when both records are clear.
@@ -101,7 +101,7 @@ Sources / 出处 · [Worked case and open-source solver](https://github.com/suns
 
 ## 06 · What does measuring one qubit tell us?
 
-**2:07–2:41** · Quantum physics / 量子物理
+**2:08–2:42** · Quantum physics / 量子物理
 
 **English**  
 Physicists offer a different kind of shared resource. Before putting two pieces together, take one qubit. It is a system with two possible readings when we ask a particular yes-or-no question. The arrow on the sphere records how this prepared state will respond to different measurement directions. For the state shown, measure along the usual vertical direction and zero and one are equally likely. A single such reading gives either office just one local bit. Why would having two help?
@@ -119,7 +119,7 @@ Sources / 出处 · [PennyLane qubit simulator](https://docs.pennylane.ai/en/sta
 
 ## 07 · How do two qubits become an entangled Bell pair?
 
-**2:41–3:18** · Quantum physics / 量子物理
+**2:42–3:19** · Quantum physics / 量子物理
 
 **English**  
 John Bell was a physicist who showed how to test whether shared instructions written in advance could explain distant measurements. The 2022 physics Nobel went to three experimental physicists, Alain Aspect, John Clauser and Anton Zeilinger, for work with entangled photons. Here we prepare two qubits together and give one to each office. Each local reading is unpredictable. Measure both in the same standard basis and they always agree. A shared coin could do that too. The revealing test is to let each office choose how to measure.
@@ -137,7 +137,7 @@ Sources / 出处 · [CERN on Bell and the 2022 physics prize](https://home.cern/
 
 ## 08 · Which endings does entanglement make more likely?
 
-**3:18–3:55** · Quantum physics / 量子物理
+**3:19–3:56** · Quantum physics / 量子物理
 
 **English**  
 Back to the same claim. A’s warning picks one instrument setting. B’s clear file picks another. They make separate measurements. Read the four endings of our tree again. Zero-one and one-zero each occur about 42.68 percent of the time. Together the winning leaves now get 85.36 percent. A still sees a fair bit, whether B had a warning or not. Entanglement changes which pairs of answers can occur with which probabilities. The desks, their two buttons and the points printed on each leaf are the same.
@@ -155,7 +155,7 @@ Sources / 出处 · [Brunner and Linden (2013), Bell correlations and Bayesian g
 
 ## 09 · What can the offices coordinate without a call?
 
-**3:55–4:23** · Economics and AI / 经济学与人机组织
+**3:56–4:24** · Economics and AI / 经济学与人机组织
 
 **English**  
 What can the offices coordinate without a call? John Harsanyi, a 1994 economics laureate, called information known privately before acting a type. With four equally likely type pairs, every classical local plan misses at least one. Drawing a plan together in advance gives at most 75 percent. Each Bell measurement depends on its own flag and reaches 85.36 percent on every type. Both offices still act separately.
@@ -173,7 +173,7 @@ Sources / 出处 · [Harsanyi's economics Nobel lecture, private information](ht
 
 ## 10 · Who acts locally, and who can review the whole claim?
 
-**4:23–4:49** · Economics and AI / 经济学与人机组织
+**4:24–4:51** · Economics and AI / 经济学与人机组织
 
 **English**  
 Now place that device inside an institution. A stands for the analytical rule, I for infrastructure that supplies a usable pair, and T for safeguards that certify it, switch to a fallback or send an eligible case to an expert. The local worker and the reviewing expert have different jobs. Both comparison teams can choose workers and refer under the same rules.
@@ -191,61 +191,61 @@ Sources / 出处 · [Q-CoTrust model and matched controls](https://github.com/su
 
 ## 11 · Where does a pair strictly improve team value?
 
-**4:49–5:15** · Team theory / 团队决策理论
+**4:51–5:15** · Team theory / 团队决策理论
 
 **English**  
-Where can a quantum advantage exist? Before either record arrives, choose feasible local rules. A consuming policy must beat every conventional option under the same deadline, information and review rights. Every such comparison draws a boundary. The overlap for one policy, and the union across policies, give the adoption region. It may be empty. A price is just one coordinate in it.
+Picture the merchant checking a receipt and the platform checking a ledger. They can act locally before a message arrives or send an eligible claim to an expert. One pair-using plan must beat every conventional alternative. We will now keep two conditions fixed and solve for the third. The same claim will appear on three number lines.
 
 **中文**  
-量子优势在什么条件下存在？案件到来前先约好本地规则。至少有一套用对策略，要能同时胜过同等时限、信息和复核权下的全部经典选择。每次比较划出一条边界；对同一策略取交集，再对不同策略取并集，才得到优势区域。这块区域可能为空。某个粒价只是其中一个坐标。
+商户拿着收据，平台拿着账本。来不及交换记录时，两边可以本地决定，也可以把合资格案件送给专家。至少有一套用对策略要胜过每一个常规备选。接下来每次固定两个条件，把同一个案件放在三条数轴上，看第三个参数在哪些范围内能产生净优势。
 
-*Point to the word “every.” / 强调同一套策略必须超过每种可行备选。*
+*Point from the two local records to the three parameters. / 从两条本地记录带到三个可测参数。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
-Sources / 出处 · [Radner (1962), Team Decision Problems](https://doi.org/10.1214/aoms/1177704455) · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Milgrom & Segal (2002), value envelopes](https://doi.org/10.1111/1468-0262.00296)
+Sources / 出处 · [Three conditional theorems](../../tutorials/adoption-theory.md#slices) · [Radner (1962), Team Decision Problems](https://doi.org/10.1214/aoms/1177704455) · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Milgrom & Segal (2002), value envelopes](https://doi.org/10.1111/1468-0262.00296)
 
 <a id="slide-12"></a>
 
-## 12 · How do the two resource prices move the boundary?
+## 12 · Which values of one parameter favor the pair?
 
-**5:15–5:44** · Team theory / 团队决策理论
+**5:15–5:46** · Team theory / 团队决策理论
 
 **English**  
-The first corollary fixes expert quality and price. Cutting the pair fee saves money to the extent the best team uses pairs; an unused pair saves nothing. The second corollary changes the review fee both teams pay. Which team benefits relatively? The one referring fewer cases. If that ranking switches as prices change, the difference can dip and rise. The theorem predicts a slope, not a confidence interval.
+Read the green part of each line. Keep review at 0.50 and expert success at 96 percent: a pair earns its price below about 0.06357. Keep pair price at 0.055 and expert success at 96 percent: review must cost more than about 0.49143. Hold both prices: the expert must succeed less than about 96.209 percent. The fourth line uses a different menu. Two policies with different review workloads can win at opposite ends.
 
 **中文**  
-子定理一，固定其他条件，粒价下降时，用了多少对，就相应省多少钱；完全不用对时不会因此改善。子定理二，两队都支付复核费，所以复核涨价时，送得少的一队相对受益。若两队送审量的高低随价格反转，净差可以先降后升。定理说的是斜率，统计显著性还需要用数据检验。
+看绿色的部分。固定复核费 0.50、专家正确率 96%，粒价低于约 0.06357 才有优势。固定粒价 0.055、专家正确率 96%，复核费高于约 0.49143 才有优势。固定这两种价格，专家正确率须低于约 96.209%。第四行换成有两种送审策略的例子：同样的粒价下，低费与高费可以各有一套策略胜出，中间交回经典路线。
 
-*Compare actual uses per case. / 比较每案实际用对数、送审数。*
+*Read the two fixed conditions before each interval. / 每条数轴先读固定条件，再读严格优势区。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
-Sources / 出处 · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Milgrom & Segal (2002), value envelopes](https://doi.org/10.1111/1468-0262.00296)
+Sources / 出处 · [Three conditional theorems](../../tutorials/adoption-theory.md#slices) · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Milgrom & Segal (2002), value envelopes](https://doi.org/10.1111/1468-0262.00296)
 
 <a id="slide-13"></a>
 
-## 13 · Whose success rate changes the adoption decision?
+## 13 · When does a better expert change the decision?
 
-**5:44–6:12** · Team theory / 团队决策理论
+**5:46–6:12** · Team theory / 团队决策理论
 
 **English**  
-The third corollary asks whose chance of success rises. A more reliable local pair raises what the institution can pay. A better expert makes review more attractive when review is the best alternative. Here 96 percent refers to cases actually sent to the expert. With that expert, raising the review fee from 0.30 to 0.50 switches the best route from review to the local pair.
+Suppose both prices are posted. The pair earns 1.3446 points per claim and already beats the local classical rule at 0.975. Against a 96-percent expert, it also beats review. Against a perfect expert it loses. The crossing is 96.209 percent to three decimals. The denominator here is the set of referred high-risk cases. It tells an institution precisely which accuracy to measure.
 
 **中文**  
-子定理三要先问，是谁更容易成功？本地量子路线更可靠，机构就愿意多付一点。专家更准，则在复核是最佳备选时降低粒子的价值。96% 指专家实际接手案件后的正确率。同一位专家，同一对粒子，若复核费从 0.30 提到 0.50，最佳选择就从送审转为本地用对。
+现在两种价格都已确定。用对每案得 1.3446 分，已经超过本地经典方案的 0.975 分。专家接案后有 96% 办对时，用对也超过送审；同一价格下若专家每次都能办对，送审便胜出。边界约是 96.209%。分母是实际交给专家的高风险案件，这才是机构判断自己落在哪个区域需要测的正确率。
 
-*Ask who is in the denominator. / 先区分本地办理和已送审案件的分母。*
+*Read across a row and compare the net points. / 沿同一行比较两条路线的净得分。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
-Sources / 出处 · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Q-CoTrust model and matched controls](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/METHOD_CARD.md)
+Sources / 出处 · [Three conditional theorems](../../tutorials/adoption-theory.md#slices) · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Q-CoTrust model and matched controls](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/METHOD_CARD.md)
 
 <a id="slide-14"></a>
 
 ## 14 · Who gains, and how much expert work is saved?
 
-**6:12–6:39** · Team theory / 团队决策理论
+**6:12–6:40** · Team theory / 团队决策理论
 
 **English**  
 Who benefits? In the four-type example we can protect the hardest type. Fairly mixing classical rules serves each type correctly 75 percent of the time; the ideal pair serves each at 85.36 percent. Both type gaps are zero. If the institution wants 90 percent correct and assigns review by lottery, the required expert workload drops from 71.43 to 43.63 percent. Demographic fairness needs applicant-level outcomes.
@@ -263,7 +263,7 @@ Sources / 出处 · [Welfare comparisons and exact frontiers](https://github.com
 
 ## 15 · What happened across all 90 trained settings?
 
-**6:39–7:10** · Study results / 模拟结果
+**6:40–7:10** · Study results / 模拟结果
 
 **English**  
 How much survives in the trained system? We tested all six pair prices, three review fees and five expert accuracies on three tasks and thirty paired seeds. Each number is the full system’s extra net points per thousand cases. Using intervals that cover all ninety comparisons together, nine settings favor the full system, twenty-four favor the classical team, and fifty-seven remain uncertain. All nine leads occur at the two lowest pair prices.
@@ -281,25 +281,25 @@ Sources / 出处 · [90 trained comparisons](https://github.com/sunshineluyao/Q-
 
 ## 16 · Why is the middle review price uncertain?
 
-**7:10–7:41** · Study results / 模拟结果
+**7:10–7:40** · Study results / 模拟结果
 
 **English**  
-Now zoom into one slice. The pair is free and the expert succeeds 96 percent of the time it takes a case. The low and high review fees show positive gains; the middle estimate is smaller. At the high fee the full team refers less and spends less. But none of the thirty price-and-quality slices puts both endpoints above the middle under a simultaneous test. A possible dip is not a general law.
+Hold the pair price at zero and the expert at 96 percent. Across the three review fees the trained gains first fall and then rise. A separate theory example has two strict bands because two policies refer different numbers of cases. Here the direct endpoint-versus-middle comparison includes zero, and no price-and-quality slice has both endpoints above the middle at simultaneous 95 percent coverage. The pattern remains uncertain in these data.
 
 **中文**  
-再放大一个切面。粒价为零，专家接案后有 96% 的机会办对。低复核费和高复核费的净差为正，中间较小。高费时完整队送得更少，总支出也更低。但在三十个粒价与质量切面中，联合检验没有一个能确认两端都高于中间。我们解释了低谷可能怎样产生，也检验了数据能否支持它。
+固定粒价为零，专家接案后正确率为 96%。三个复核费下，训练净差先降后升。理论构造中，两套送审量不同的策略能形成两个严格优势区。在这批训练数据里，两端平均与中间的直接比较跨零；按同时 95% 区间，未发现任何一个切面两端都明确高于中间。这是这组数据给出的不确定性。
 
-*Read the across-price contrast after the three individual intervals. / 读完三格再读跨价格检验。*
+*Compare a test of the dip with a test of one cell. / 区分低谷检验和单一格子的检验。*
 
 [AI 101](../../tutorials/ai-101.md#evidence) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
-Sources / 出处 · [90 trained comparisons](https://github.com/sunshineluyao/Q-CoTrust/blob/main/results/adoption_validation/trained_grid.csv) · [Direct tests of the review-fee dip](https://github.com/sunshineluyao/Q-CoTrust/blob/main/results/adoption_validation/review_shape.csv)
+Sources / 出处 · [Three conditional theorems](../../tutorials/adoption-theory.md#slices) · [90 trained comparisons](https://github.com/sunshineluyao/Q-CoTrust/blob/main/results/adoption_validation/trained_grid.csv) · [Direct tests of the review-fee dip](https://github.com/sunshineluyao/Q-CoTrust/blob/main/results/adoption_validation/review_shape.csv)
 
 <a id="slide-17"></a>
 
 ## 17 · A better joint plan can change whom it pays to hire
 
-**7:41–8:06** · Study results / 模拟结果
+**7:40–8:06** · Study results / 模拟结果
 
 **English**  
 Why employ an AI at one desk? Either a person or software can operate the same reader. Their wages and execution errors can differ. In this staffing example a more reliable worker becomes worth hiring once the joint plan improves. The maximum worthwhile pair price is 0.049 points per case. Change reliability or wages and the team can choose differently.

@@ -25,7 +25,7 @@ At the study’s default prices, the complete system gains **+0.076** units of n
 
 [How to solve the team game](docs/tutorials/adoption-theory.md#team101) · [Compare fairness, expert workload and net value with and without a pair](docs/tutorials/adoption-theory.md#welfare) · [Follow the same claim through three game trees](docs/tutorials/one-claim.md)
 
-[Paper and editable Overleaf source](docs/working-paper/README.md) · [Adoption region and three corollaries](docs/tutorials/adoption-theory.md#region) · [90 matched price–quality experiments](results/adoption_validation/README.md)
+[Paper and editable Overleaf source](docs/working-paper/README.md) · [Adoption region and three conditional theorems](docs/tutorials/adoption-theory.md#region) · [90 matched price–quality experiments](results/adoption_validation/README.md)
 
 **Contents** · [101 tutorials](docs/tutorials/README.md) · [First result](#first-result) · [Glossary at a glance](#glossary-at-a-glance) · [Suggested order](#route) · [Folder-to-asset map](#folders) · [Results](#results) · [Figures and poster](figures_camera_ready/README.md) · [Citation and reuse](#cite)
 

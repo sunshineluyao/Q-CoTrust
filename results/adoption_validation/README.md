@@ -1,4 +1,4 @@
-# Adoption region, three comparative statics and validation
+# Adoption region, three conditional parameter regions and validation
 
 The general question is whether a consuming, information-feasible policy can beat every conventional policy with the same deadline and review rights. The theorem gives a set of inequalities. One posted price locates one institution in that set. [Proof and bilingual 101](../../docs/tutorials/adoption-theory.md#region) · [Working paper and source](../../docs/working-paper/README.md)
 
@@ -22,6 +22,11 @@ Aggregate within seed by giving ClaimVerify, GlobalTeam and PublicResponse equal
 | [theory_grid.csv](theory_grid.csv) and [checks](theory_checks.json) | Signed consumption margins, optional adoption gains, optimal routes, simulated gains and Monte Carlo errors in the one-case model. |
 | [manifest.json](manifest.json) | Parameter values, run counts and training budget. |
 
+## Conditional slices
+For each of 525 cases we held two coordinates fixed and classified the third by Theorems 1a–1c. All three indicators agree with the independently enumerated route values. The checks include exact break-even equalities, an empty region, the upper probability endpoint, and a disconnected interval for a different policy menu. [Membership data](conditional_slices.csv) · [Three conditional theorems and diagrams](../../docs/tutorials/adoption-theory.md#slices)
+
+The conditional-slice CSV gives the pair-price ceiling, review-fee floor and expert-accuracy ceiling before intersection with each parameter's domain. For the review and accuracy slices, first require the local-gate column to be true. Every boundary comparison is strict.
+
 ## Reproduce
 
 Run from the repository root in Python 3.12 after installing the project requirements. The price sweeps use the CPU. The training script keeps a row-level checkpoint in the chosen output directory; a rerun resumes there. The plots use the output of the simultaneous-band calculation.
@@ -31,6 +36,7 @@ python -m pip install -r requirements.txt
 PYTHONPATH=src python scripts/validate_adoption_grid.py --workers 4 --out results/adoption_validation
 python scripts/summarize_adoption_grid.py --out results/adoption_validation
 python scripts/verify_adoption_theorem.py --out results/adoption_validation
+python scripts/conditional_adoption_regions.py --data results/adoption_validation --figures docs/tutorials/figures
 python scripts/plot_adoption_regions.py --data results/adoption_validation --figures docs/tutorials/figures
 ```
 

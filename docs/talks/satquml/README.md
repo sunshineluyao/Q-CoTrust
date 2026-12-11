@@ -19,6 +19,8 @@ The slide clips and the three compilations carry selectable English and Chinese 
 
 [Theory, prices, fairness and Pareto frontiers / 理论、价格、公平与帕累托前沿](../../tutorials/adoption-theory.md)
 
+[Which values of one parameter work when the other two are fixed?](../../tutorials/adoption-theory.md#slices)
+
 ### Slide guide / 按页查找
 
 | Page / 页 | Talk / 演讲 | Reproduce / 复算 | Watch / 观看 |
@@ -34,8 +36,8 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | 9 | [What can the offices coordinate without a call?](speaker-script.md#slide-9) | [Econ 101](../../tutorials/econ-101.md#advice) | — |
 | 10 | [Who acts locally, and who can review the whole claim?](speaker-script.md#slide-10) | [AI 101](../../tutorials/ai-101.md#system) | [An execution error / 一次执行差错](../../../media/tutorials/ai.mp4) |
 | 11 | [Where does a pair strictly improve team value?](speaker-script.md#slide-11) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
-| 12 | [How do the two resource prices move the boundary?](speaker-script.md#slide-12) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
-| 13 | [Whose success rate changes the adoption decision?](speaker-script.md#slide-13) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
+| 12 | [Which values of one parameter favor the pair?](speaker-script.md#slide-12) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
+| 13 | [When does a better expert change the decision?](speaker-script.md#slide-13) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
 | 14 | [Who gains, and how much expert work is saved?](speaker-script.md#slide-14) | [Theory and derivation](../../tutorials/adoption-theory.md#welfare) | — |
 | 15 | [What happened across all 90 trained settings?](speaker-script.md#slide-15) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | — |
 | 16 | [Why is the middle review price uncertain?](speaker-script.md#slide-16) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | — |
