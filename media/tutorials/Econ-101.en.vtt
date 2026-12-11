@@ -1,34 +1,46 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.600
+00:00:00.000 --> 00:00:06.000
+Nash asked about stability. Schelling asked which meeting point both people would expect.
+
+00:00:06.000 --> 00:00:12.000
+Harsanyi modeled private information. Aumann asked when a recipient would follow a recommendation.
+
+00:00:12.000 --> 00:00:17.000
+At either matching entrance both players earn one. Switching alone earns zero.
+
+00:00:17.000 --> 00:00:22.000
+A landmark or an agreed coin can help select a common entrance. Now apply the idea at two offices.
+
+00:00:22.000 --> 00:00:25.600
 One claim reaches a human analyst at A and an AI service at B. Each commits one local action.
 
-00:00:03.600 --> 00:00:07.200
+00:00:25.600 --> 00:00:29.200
 A sees a warning, B sees none. A sends its flag.
 
-00:00:07.200 --> 00:00:10.000
+00:00:29.200 --> 00:00:32.000
 Both have committed by the time the flag reaches B. The shared score depends on both clues.
 
-00:00:10.000 --> 00:00:13.600
+00:00:32.000 --> 00:00:35.600
 Each player is a desk with one private flag and one output.
 
-00:00:13.600 --> 00:00:17.300
+00:00:35.600 --> 00:00:39.300
 An advance plan could assign A always 0 and B always 1.
 
-00:00:17.300 --> 00:00:22.500
+00:00:39.300 --> 00:00:44.500
 For this high-risk, two-point claim, those outputs earn +2 for the team.
 
-00:00:22.500 --> 00:00:28.000
+00:00:44.500 --> 00:00:50.000
 Advance advice can correlate actions. The best plan wins three of four equally likely claim types.
 
-00:00:28.000 --> 00:00:31.040
+00:00:50.000 --> 00:00:53.040
 A sees flag 1. B sees flag 0. Both act on the same claim.
 
-00:00:31.040 --> 00:00:34.080
+00:00:53.040 --> 00:00:56.080
 A sets its axis at 90 degrees. B sets its axis at minus 45 degrees.
 
-00:00:34.080 --> 00:00:37.120
+00:00:56.080 --> 00:00:59.120
 One possible pair of outputs is A = 0 and B = 1.
 
-00:00:37.120 --> 00:00:40.133
+00:00:59.120 --> 00:01:02.133
 Different outputs satisfy the rule. Deduct labor and any pair fee from the shared payoff.

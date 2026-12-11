@@ -1,5 +1,24 @@
 # Econ 101 · How can two people coordinate? 两个人怎样配合？
 
+<a id="history"></a>
+
+## Four economists and the decisions they studied / 四位经济学奖得主分别问了什么？
+
+Game theory studies choices whose consequences depend on what other people choose. John von Neumann and Oskar Morgenstern’s 1944 book helped establish that framework. A **player** chooses, a **strategy** tells the player what to do with the information available, and a **payoff** measures how the player values the result. A coordination game rewards actions that fit together. [Harsanyi’s historical account](https://www.nobelprize.org/uploads/2018/06/harsanyi-lecture.pdf)
+
+| Scholar and work / 学者与著作 | Representative decision / 决策问题 | What the idea adds / 学到了什么 |
+| --- | --- | --- |
+| John Nash · 1950 · economics prize 1994 / 纳什 | If both travelers choose East, would either switch alone? 两人都选东门时，一人改选是否划算？ | An equilibrium tests whether a unilateral change pays. A game may have several equilibria. [Nash, *PNAS*](https://doi.org/10.1073/pnas.36.1.48) |
+| Thomas Schelling · 1960 · economics prize 2005 / 谢林 | Two people want to meet in New York. Where will both look if they never agreed on a place? 没约地点的两个人，在纽约会去哪找对方？ | A focal point is a choice each expects the other to recognize. [*The Strategy of Conflict*](https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=bHAkAQAAIAAJ) |
+| John Harsanyi · 1967–68 · economics prize 1994 / 哈萨尼 | How would you bid if only your rival knew their valuation? 你不知道对手给物品的估值，怎样出价？ | A Bayesian game specifies private types and beliefs. A strategy may depend on the player’s own type. The auction illustrates the idea. [Harsanyi, *Management Science*](https://doi.org/10.1287/mnsc.14.3.159) |
+| Robert Aumann · 1974 · economics prize 2005 / 奥曼 | A mediator tells one participant to wait. After hearing this advice, would that person follow it? 协调者建议你等：遵从建议合算吗？ | Correlated equilibrium requires that following each recommendation be optimal given what the recipient knows. [Aumann, *Journal of Mathematical Economics*](https://doi.org/10.1016/0304-4068(74)90037-8) |
+
+The dates of the work differ from the dates of the prizes. Harsanyi, Nash and Reinhard Selten shared the 1994 prize for equilibrium analysis. Aumann and Schelling shared the 2005 prize for game-theoretic work on conflict and cooperation. 年份先后梳理的是著作，不意味着后来的概念取代了早先的概念。 [1994 prize](https://www.nobelprize.org/prizes/economic-sciences/1994/summary/) · [2005 prize and background](https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2005.pdf)
+
+**The bridge to human–AI decisions.** In parallel, Jacob Marschak (1955) and Roy Radner (1962) studied a team with a common objective and different local information. The team chooses local decision rules in advance to maximize expected shared payoff. Herbert Simon studied how organizations decide with limited time and attention. He shared the 1975 Turing Award with Allen Newell and received the 1978 economics prize. Together these questions motivate examining which executor is assigned to each site and which information it can use. / 目标一致不保证信息共享。先问各处根据什么信息选行动，再问应由哪位人或哪个软件来执行。 [Marschak](https://doi.org/10.1287/mnsc.1.2.127) · [Radner](https://doi.org/10.1214/aoms/1177704455) · [Newell & Simon’s Turing lecture](https://doi.org/10.1145/360018.360022) · [Simon’s economics lecture](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf) · [Distributed human–AI system](ai-101.md#distributed-first)
+
+
+
 **Economics asks what the two offices can agree to before either record arrives.** Write their complete local rules, score the 16 combinations, and identify the team optimum. Use NumPy for the maximum, SciPy/HiGHS for the best worst-type service, and Nashpy to check unilateral best replies in the two-player game. Aumann's obedience condition asks a further question about following advice. / 经济学先求团队共同净值，再区分单边稳定和收到建议后的服从。 [Definitions and pseudocode](adoption-theory.md#team101) · [Fairness and frontier](adoption-theory.md#welfare) · [Harsanyi](https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/lecture/) · [Anufriev et al., *Economic Journal*, 2026](https://doi.org/10.1093/ej/ueag123)
 
 
@@ -9,7 +28,7 @@
 
 [Open the Nashpy Colab / 打开互动实验](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Notebook / 笔记本](notebooks/econ-101.ipynb)
 
-[Talk and bilingual speaker cues · slides 1–5, 9, 20–21 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Econ-101.mp4)
+[Talk and bilingual speaker cues · slides 1–4, 6–8, 12, 23 and 25–26 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Econ-101.mp4)
 
 Two robots carry out decisions for two verification desks. One desk flags a contradiction and the other does not. A timely message can transmit a fresh flag. A plan agreed in advance must work across the possible flags. To see the difference, start with the simplest version: the two robots only need to choose the same output gate. Then restore the private clues and the claim’s actual scoring rule.
 
@@ -128,8 +147,8 @@ Let $q$ be the probability that A’s one-way message reaches B before they must
 
 | Game / 游戏 | Late bit / 迟到 | On-time bit / 准时 | Attempted message / 尝试传话 | Tie with the pair / 与理想对打平的及时率 |
 | --- | ---: | ---: | --- | --- |
-| ClaimVerify, four equally likely flag pairs / 四类等概率核查案 | $3/4$ | $1$ | $3/4+q/4$ | $q=\sqrt{2}-1\approx41.42\%$ (slide 20) |
-| Triangle, nine equally likely starts / 九种等概率起点 | $5/9$ | $2/3$ | $5/9+q/9$ | $q=1/4=25\%$ (slide 22) |
+| ClaimVerify, four equally likely flag pairs / 四类等概率核查案 | $3/4$ | $1$ | $3/4+q/4$ | $q=\sqrt{2}-1\approx41.42\%$ (slide 25) |
+| Triangle, nine equally likely starts / 九种等概率起点 | $5/9$ | $2/3$ | $5/9+q/9$ | $q=1/4=25\%$ (slide 27) |
 
 For ClaimVerify, A sends its flag and always outputs 0. If the bit arrives, B outputs the OR of the two flags. If late, B outputs 1. Set $3/4+q/4=(1+1/\sqrt{2})/2$ and solve for $q$. For the triangle, set $5/9+q/9=7/12$. The two thresholds answer questions with different winning actions. / 核查案里，甲发自己的线索并一直报 0。及时，乙按两条线索的“或”作答；迟到，乙报 1。三间房统计的是会合。把两行各自的传话成功率和对应的纠缠成功率画在一起，就能读出两个交点。[Compare both in Colab / 在 Colab 中比较](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb)
 
@@ -214,7 +233,7 @@ The triangle gives $5/9$ and $2/3$. At the gates, a single pair of matching acti
 - Aumann, R. J. (1974). Subjectivity and correlation in randomized strategies. *Journal of Mathematical Economics*, 1, 67–96. [DOI](https://doi.org/10.1016/0304-4068%2874%2990037-8)
 - Aumann, R. J. (1987). Correlated equilibrium as an expression of Bayesian rationality. *Econometrica*, 55, 1–18. [DOI](https://doi.org/10.2307/1911154)
 - Cooper, R., DeJong, D. V., Forsythe, R., & Ross, T. W. (1992). Communication in coordination games. *Quarterly Journal of Economics*, 107, 739–771. [Publisher](https://academic.oup.com/qje/article-abstract/107/2/739/1838346)
-- Royal Swedish Academy of Sciences (1994, 2005). Harsanyi, Nash and Selten shared the 1994 prize for equilibrium analysis in noncooperative games. Aumann and Schelling shared the 2005 prize for game-theoretic work on conflict and cooperation. 1994 年与 2005 年的奖项覆盖这些学者更广泛的贡献。[1994 prize announcement](https://assets.press.princeton.edu/chapters/s1_7238.pdf) · [2005 scientific background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf)
+- Royal Swedish Academy of Sciences (1994, 2005). Harsanyi, Nash and Selten shared the 1994 prize for equilibrium analysis in noncooperative games. Aumann and Schelling shared the 2005 prize for game-theoretic work on conflict and cooperation. 1994 年与 2005 年的奖项覆盖这些学者更广泛的贡献。[1994 prize announcement](https://www.nobelprize.org/prizes/economic-sciences/1994/summary/) · [2005 scientific background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf)
 - Brunner, N., & Linden, N. (2013). Connection between Bell nonlocality and Bayesian game theory. *Nature Communications*, 4, 2057. [DOI](https://doi.org/10.1038/ncomms3057)
 - Tucker, J., Strange, P., Mironowicz, P., & Quintanilla, J. (2024). Quantum-assisted rendezvous on graphs. *New Journal of Physics*, 26, 093038. [Full text, `3.1](https://arxiv.org/html/2405.14951v3#S3.SS1)
 - Zhang, L. (2026). *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS SaTQuML workshop. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Exact protocol controls](../../results/robot_pilot_v1/protocol_bounds.csv)
