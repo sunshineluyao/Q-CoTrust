@@ -134,6 +134,8 @@ All four cases win with probability about **85.36%**. The best classical advance
 
 ### Why do the slides say 3/8 for two different rooms? 为什么不同房间会得出 3/8？
 
+Try the same claim with a human analyst at A and an AI service at B. Compare a queued handoff with a fast interface, and rerun either timing with two human workers. / 保持核查案不变，将乙站交给 AI，比较排队接口与快接口；再把同样的时限给两名人工执行者。[Worked human–AI comparison / 人机对照算例](ai-101.md#when-quantum-helps)
+
 <a id="triangle-rooms"></a>
 
 Keep the same Bell preparation. Now the [triangle scoring rule](econ-101.md#private-clues) rewards meeting after one move. Room 1 selects $0^\circ$, room 2 selects $60^\circ$, room 3 selects $120^\circ$ at either site. The bit 0 means “take the lower exit” and 1 means “take the higher exit.” Imagine A starts in 1, B in 2. Their only common destination is room 3. **Both need the higher exit**, so only readout **11** wins.

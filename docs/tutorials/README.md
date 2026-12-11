@@ -14,6 +14,8 @@ Two desks must check **one claim** before a deadline. Each sees one private flag
 | [Quantum 101 · From one qubit to a Bell pair / 量子](quantum-101.md) | How can fair local bits earn a higher joint score? 每人读数都随机，怎样多得分？ | A Bloch sphere, a Bell-state preparation and the derivation of 3/8 / 布洛赫球、贝尔态制备、推导 3/8 |
 | [AI 101 · Distributed teams, staffing and review / 人机协作](ai-101.md) | If both teams can ask for review, what is the pair worth? 双方都能复核，纠缠对还值多少？ | Trace one case, price a worker choice and recompute matched results / 跟踪一案、计算用工门槛、复算配对结果 |
 
+[Follow one human and one AI on a claim / 跟随一人一机办一案](ai-101.md#human-ai) · [Compare 20% and 80% on-time handoffs / 对比两种消息及时率](ai-101.md#when-quantum-helps)
+
 [Talk slides, bilingual script and slide-by-slide films / 幻灯片、双语讲稿与分镜动画](../talks/satquml/README.md)
 
 ### Launch a notebook / 打开独立的 Colab 实验
@@ -81,9 +83,10 @@ The install reads the project’s pinned packages. The labs then run offline on 
 | Slides / 页 | Questions / 问题 | Tutorial / 去哪里看 |
 | --- | --- | --- |
 | 1–2 | Why coordinate? When do a landmark, a lottery or talking help? / 协调为何难？地标、抽签、沟通分别有何用？ | [Players and payoffs](econ-101.md#players) · [Advice and obedience](econ-101.md#advice) |
-| 3–5 | What exactly is the claim? Who sees each flag, who acts and who may review? / 一案如何办？谁看见、谁执行、谁复核？ | [Game and payoff matrix](econ-101.md#private-clues) · [Information and timing](ai-101.md#system) |
+| 3 | What makes the system distributed? Could two humans use the same pair? / 这套人机系统哪里是分布式？两个人也能用吗？ | [Human at A, AI at B](ai-101.md#human-ai) · [Watch the two local readers](../../media/tutorials/human-ai-claim.mp4) |
+| 4–5 | What exactly is the claim? Who sees each flag, who acts and who may review? / 一案如何办？谁看见、谁执行、谁复核？ | [Game and payoff matrix](econ-101.md#private-clues) · [Information and timing](ai-101.md#system) |
 | 6–8 | What are a qubit, a Bell pair and a measurement? Can either side send its clue? / 什么是量子比特、贝尔对与测量？能传线索吗？ | [One qubit](quantum-101.md#qubit) · [Derivation and no-signalling](quantum-101.md#pair) |
-| 9 | With four equally likely claim types, why 75.00% and 85.36%? / 四类核查案为什么分别答对 75.00% 与 85.36%？ | [Classical bound](econ-101.md#private-clues) · [Four local settings](quantum-101.md#games) |
+| 9 | When does the pair beat a message for two humans or a human and an AI? / 两人或人机团队什么时候用纠缠比发消息合算？ | [Message timing and the 41.42% cutoff](ai-101.md#when-quantum-helps) · [Classical bound](econ-101.md#private-clues) · [Four local settings](quantum-101.md#games) |
 | 10–12 | What do A, I and T buy? Which baseline is fair? How are prices read? / 三个开关买到什么？价格与公平对照怎么看？ | [Matched results and price grid](ai-101.md#evidence) |
 | 13 | How can switching routes change staffing? Who pays for mistakes? / 换协调方式为何影响人机分工？ | [Staffing and reservation price](ai-101.md#staffing) |
 | 14–15 | What would a real institution measure? Who has access to review? / 实际应测什么、谁得到复核？ | [Field-test exercise](ai-101.md#evidence) |

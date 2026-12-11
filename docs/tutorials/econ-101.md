@@ -113,6 +113,8 @@ Take the high-risk case $x=1,y=0$ worth 2 points. Success pays $+2$. Failure pay
 
 **中介什么时候看到线索，决定了它能做什么。** 若中介看到两条线索再及时分别给建议，就能让四类全赢。若它只能事前分发相关的私人指令，这套指令必须适用于以后可能出现的所有线索组合。量子篇比较的正是后一种资源与纠缠对。玩家是否愿意照办还要另算。
 
+Try the same claim with a human analyst at A and an AI service at B. Compare a queued handoff with a fast interface, and rerun either timing with two human workers. / 保持核查案不变，将乙站交给 AI，比较排队接口与快接口；再把同样的时限给两名人工执行者。[Worked human–AI comparison / 人机对照算例](ai-101.md#when-quantum-helps)
+
 <a id="message-deadlines"></a>
 
 ### When does a timely bit earn more? / 一位消息何时更有用？

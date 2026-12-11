@@ -14,12 +14,12 @@ The 15-slide main talk is paced for about nine minutes in one language. Slides 1
 **0:00–0:40**
 
 **English**  
-Imagine that you and I work at different desks and must verify the same claim. You see a warning. I see none. We have to act before we can call each other. Each of us can ask a person or an AI to carry out our decision. I’m Luyao Zhang from Duke Kunshan University. My question is simple. If we could share a quantum pair beforehand, what would it be worth to this team?
+Imagine one claim reaches two desks. At A, you are a human analyst who spots a warning. At B, an AI service sees no warning. Both must commit before your message arrives. The team wins if the two actions fit the combined evidence. I’m Luyao Zhang from Duke Kunshan University. Would giving the two desks an entangled pair in advance help? And would it help just as much if another person sat at B?
 
 **中文**  
-假设你和我在两个站点，要在截止前核查同一条声明。你看到一个警报，我没看到。我们各自可以请人或 AI 执行，但已经来不及打电话。我是昆山杜克大学的 Luyao Zhang。今天想问的是，如果事先给我们一对纠缠粒子，各拿一半，这对粒子到底值多少钱？
+想象同一件核查案分给两站。你是甲站的审核员，发现了一个警报。乙站的 AI 没看到警报。你的消息还没送到，两站就要各自提交。两步合起来符合双方的证据，全队才算答对。我是昆山杜克大学的 Luyao Zhang。假如事前给两站一对纠缠粒子，各拿一半，能帮上忙吗？把乙站换成另一个人，它还能帮上同样的忙吗？
 
-*Let the opening clip run as you introduce the two desks. / 开场动画播放时，介绍两个站点。*
+*Point to the private warning and the other desk. / 指给听众看，警报只出现在甲站。*
 
 [Econ 101](../../tutorials/econ-101.md#private-clues) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Slide clip](../../../media/tutorials/opening.mp4)
 
@@ -30,30 +30,30 @@ Imagine that you and I work at different desks and must verify the same claim. Y
 **0:40–1:15**
 
 **English**  
-Schelling asked where two people who cannot talk would think to meet. Aumann asked when someone who receives advice would choose to follow it. Here the players are the desks. A strategy tells each desk what to output for either private flag. Suppose I always output zero and you always output one. We succeed whenever at least one of us sees a warning. We fail when neither of us does.
+Schelling asked where two people who lose each other would both think to meet. A familiar landmark can settle that. Aumann asked when each player would voluntarily follow advice from a shared device. Now add two fresh clues. If neither desk sees a warning, the outputs must match. If either desk sees one, they must differ. An advance lottery can coordinate the desks, but it cannot depend on clues that have yet to arrive.
 
 **中文**  
-谢林问过，两个走散又不能传话的人，会想到去哪里碰头？奥曼追问，收到建议的人为什么愿意照办？这里的玩家是站点。所谓策略，就是本地看到 0 怎么答、看到 1 怎么答。比如约定我总报 0、你总报 1。只要有一个站点看到警报，我们就答对了；两边都没警报，这个约定就会出错。
+谢林问过，两个走散的人会不约而同地去哪里碰头？一个熟悉的地标就可能管用。奥曼问，双方各自收到建议后，什么时候都愿意照办？我们的核查案多了一步。两边都没警报，就要报相同的数；只要一边有警报，就要报不同的数。事先抽签能让两人配合，但抽签那一刻，两条新线索都还没出现。
 
-*Point to the two outputs in the film. / 指出动画中双方各报的一位数。*
+*Point to the two outputs when the scoring rule changes. / 指着两站的输出，讲清什么时候要相同、什么时候要不同。*
 
 [Econ 101](../../tutorials/econ-101.md#advice) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Slide clip](../../../media/tutorials/econ.mp4)
 
 <a id="slide-3"></a>
 
-## 03 · When should the team pay for quantum coordination?
+## 03 · What is a distributed human–AI system?
 
 **1:15–1:40**
 
 **English**  
-Yao’s question about communication asks how much information two parties must exchange to compute a result. Coase’s question about institutions asks what each way of organizing the work costs. We put them together. First, what can the desks achieve with private clues? Second, what happens when workers make mistakes? Third, after paying for the pair and offering equal review rights, which arrangement earns more per case?
+Here is a distributed human–AI system. You commit at A. Software commits at B. Each sees only the local flag, and both actions count. Before the case, two physical readers received one qubit each from the same pair. Each flag sets its local reader. You and the AI act on the readings. Neither reading reveals the distant flag. A second human at B could do exactly this.
 
 **中文**  
-姚期智从计算角度问，双方各有一部分输入，需要交换多少信息才能得到共同结果？科斯从经济学角度问，组织这件事要花多少钱？我们先算线索分开时能配合到多好，再让执行者可能出错，最后让双方都能请专家，比较扣除费用后每案还能赚多少分。
+这就是分布式人机系统。甲站由你提交，乙站由软件提交。各看一条线索，两边做完才一起计分。案子来之前，两台测量仪已经各拿到同一对粒子中的一个。本地警报决定这台仪器怎么测。你和 AI 各按本地读数行动，谁也读不出对方的警报。乙站换成另一个人，照样能做。
 
-*Follow the three questions from top to bottom. / 从上到下带听众读三个问题。*
+*Play the clip. Follow one flag into its own reader. / 播放动画，沿一条线索指到它在本站使用的测量仪。*
 
-[Econ 101](../../tutorials/econ-101.md#private-clues) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb)
+[AI 101](../../tutorials/ai-101.md#human-ai) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Slide clip](../../../media/tutorials/human-ai-claim.mp4)
 
 <a id="slide-4"></a>
 
@@ -137,19 +137,19 @@ Return to our claim. A sees a warning and sets its instrument at ninety degrees.
 
 <a id="slide-9"></a>
 
-## 09 · How large is the gain before costs and errors?
+## 09 · When does a human–AI team gain from entanglement?
 
 **4:15–4:48**
 
 **English**  
-How often does this help across claims? Take four equally likely pairs of flags and assume the workers execute perfectly. The best plan agreed in advance wins three of the four. The scheme we just saw wins about 85.36 percent on each flag pair. The difference is 10.36 percentage points in gross success. That gives us a reason to consider the pair. We still have to ask how much of that gain survives errors and costs.
+Does AI make entanglement more useful? Hold the case fixed. A ready pair wins 85.36 percent for either team. Suppose a message reaches two people on time in eighty percent of cases. Trying the message wins ninety-five percent. Now suppose an AI commits before a queued handoff usually arrives. At twenty percent on time, messaging wins only eighty percent. The pair leads by 5.36 points. Speed up that same AI’s handoff and messaging wins again. These timings are examples.
 
 **中文**  
-把四种线索组合都算进去。假设它们一样常见，两站执行也完全正确。最好的经典事前计划能答对四类里的三类。刚才的量子方案在每一类上的成功率都是 85.36%。相差 10.36 个百分点，这是还没扣费、也没考虑执行差错的成功率。接下来才问，真正能留下多少收益？
+有 AI，纠缠就更有用吗？用同一批案子来比。理想纠缠对给两种团队的成功率都是 85.36%。假设两人交接，八成消息能赶上，尝试发消息的成功率就是 95%。换成有排队接口的 AI，它到点就提交，只有两成消息赶上；发消息的成功率降到 80%，纠缠领先 5.36 个百分点。给同一个 AI 换上快接口，发消息又赢了。这里的及时率都是假设值。
 
-*Compare the two large percentages. / 比较两栏的大数字。*
+*Compare the two human–AI rows, then match the rows with 80% on-time delivery. / 先比两行人机团队，再对照消息及时率同为 80% 的两行。*
 
-[Quantum 101](../../tutorials/quantum-101.md#games) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb)
+[AI 101](../../tutorials/ai-101.md#when-quantum-helps) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
 <a id="slide-10"></a>
 
@@ -254,10 +254,10 @@ My invitation is to bring one decision with a real deadline. Tell us when the ev
 **Q&A**
 
 **English**  
-How often must the bit arrive on time in ClaimVerify? A always outputs zero and sends its flag. On time, B knows both flags and can always give the correct output. If late, B outputs one and the original plan succeeds three quarters of the time. With equally likely clues and delivery independent of them, total success is three quarters plus one quarter times the on-time probability. It matches the ready ideal pair at 41.42 percent. The triangle has different rules. Its corresponding threshold is 25 percent.
+Here is the arithmetic behind slide nine. Call the fraction of messages arriving by the deadline q. On those cases B receives A’s flag and can always choose correctly. When the message arrives late, A reports zero and B reports one. That fallback wins three quarters. The average is 0.75 plus 0.25 times q. It ties a ready ideal pair when q is 41.42 percent. Two humans get the same cutoff. The triangle has its own scoring rule and a different cutoff, twenty-five percent.
 
 **中文**  
-核查案中，一位消息要多常准时才划算？甲总报 0，并把自己的警报位发给乙。赶得上，乙就知道两条线索，每次都能答对。赶不上，乙照旧报 1，正确率为四分之三。线索等概率且到达时间独立时，总成功率等于四分之三加上及时率的四分之一。及时率 41.42% 时，消息与已备好的理想纠缠对打平。三间房的判分规则不同，它的打平点是 25%。
+第九页怎么算的？用 q 表示能赶上截止时间的消息占比。赶上了，乙收到甲的标记，两条线索齐了，每次都能答对。没赶上，甲照旧报 0，乙报 1，四类中答对三类。平均成功率就是 0.75 加 0.25 乘 q。q 等于 41.42% 时，与已备好的理想纠缠对打平。两个人也是这个门槛。三间房另有一套判分规则，它的门槛是 25%。
 
 *Use the two-task comparison in the Econ notebook. / 在 Econ 笔记本里对照两个打平点。*
 

@@ -1,13 +1,25 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.000
+00:00:00.000 --> 00:00:03.000
+Before the claim arrives, give one qubit of a Bell pair to each local reader.
+
+00:00:03.000 --> 00:00:06.000
+Desk A sees a warning. Desk B sees none. Each desk sees only its own flag.
+
+00:00:06.000 --> 00:00:09.000
+The local flags set measurement angles of 90 and minus 45 degrees. Each local reading is fair.
+
+00:00:09.000 --> 00:00:15.000
+One possible reading is 0 at A and 1 at B. The human and AI commit those actions. The team succeeds.
+
+00:00:15.000 --> 00:00:19.000
 Each desk selects a person or AI to carry out its local action.
 
-00:00:04.000 --> 00:00:08.000
+00:00:19.000 --> 00:00:23.000
 The plan calls for 0 and 1. If A flips by mistake, the outputs match and the claim fails.
 
-00:00:08.000 --> 00:00:12.500
+00:00:23.000 --> 00:00:27.500
 Both institutions allow eligible high-risk cases to go to a reviewer. Review succeeds with probability 0.96 here.
 
-00:00:12.500 --> 00:00:16.530
+00:00:27.500 --> 00:00:31.530
 Count the team reward once. Deduct the labor, pair or review costs actually incurred.

@@ -1,13 +1,13 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:03.600
-Two desks verify one claim. Each may assign a person or AI.
+One claim reaches a human analyst at A and an AI service at B. Each commits one local action.
 
 00:00:03.600 --> 00:00:07.200
-A sees a warning, B sees none. Their flags cannot cross in time.
+A sees a warning, B sees none. A sends its flag.
 
 00:00:07.200 --> 00:00:10.000
-A warning means the outputs should differ. This round returns 0 and 1.
+Both have committed by the time the flag reaches B. The shared score depends on both clues.
 
 00:00:10.000 --> 00:00:13.600
 Each player is a desk with one private flag and one output.
