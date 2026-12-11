@@ -24,13 +24,17 @@ Human oversight in the team simulation includes access to an eligible reviewer. 
 
 ### Rebuild the film
 
-Use **Blender 4.3.2**, **Node.js 24**, **FFmpeg 7.1** with the H.264 and AAC encoders, and **npm**. The project pins Wanim and the other JavaScript dependencies in the [lockfile](package-lock.json). The studio renders on a CPU. For matching titles, install Barlow Condensed Bold and Inter Regular and Bold. The renderer uses Fontconfig to find them or accepts font paths through `QCOTRUST_TITLE_FONT`, `QCOTRUST_BODY_FONT` and `QCOTRUST_BOLD_FONT`. Otherwise it uses the available sans serif. [Blender](https://www.blender.org/) · [Bullet](https://github.com/bulletphysics/bullet3) · [Wanim](https://github.com/Acfboy/Wanim) · [FFmpeg](https://ffmpeg.org/)
+Use **Blender 4.3.2**, **Node.js 24** with **npm**, and **FFmpeg 7.1** with its H.264 and AAC encoders. The studio renders on a CPU. From the top-level Q-CoTrust folder, build the full film and its GitHub preview with one command.
 
-From the top-level Q-CoTrust folder, run these three commands.
+```bash
+make highlight
+```
+
+The target runs these three commands. You can also run them individually.
 
 ```bash
 npm ci --prefix media/highlight
-blender -b -t 8 -P media/highlight/studio.py -- --out build/highlight/studio
+blender -b --factory-startup -t 8 --python-exit-code 1 -P media/highlight/studio.py -- --out build/highlight/studio
 node media/highlight/render.mjs
 ```
 
@@ -38,8 +42,20 @@ node media/highlight/render.mjs
 2. The [chart renderer](render.mjs) reads the two CSV tables. Wanim animates the probabilities, means and intervals. The renderer adds labels, a QR code and original sound cues, and generates the English subtitles from the same values.
 3. FFmpeg produces `media/highlight/Q-CoTrust-30s.mp4` at 1920 × 1080 and 24 frames per second, plus the 800 × 450 looping GIF shown in the READMEs. The renderer also writes `cover.jpg` and `narration.srt` beside it. To change text or update a result, keep the studio frames and rerun only the Node command. Check the narration suggestions above against any new estimates.
 
+The [lockfile](package-lock.json) pins Wanim and the other JavaScript dependencies. The [fonts folder](fonts/) contains the three original font files used on screen, Barlow Condensed Bold 1.408 and Inter Regular and Bold 4.001. The renderer loads them directly. To deliberately change the type, set `QCOTRUST_TITLE_FONT`, `QCOTRUST_BODY_FONT` or `QCOTRUST_BOLD_FONT` to a font file. [Barlow font license](fonts/Barlow-OFL.txt) · [Inter font license](fonts/Inter-OFL.txt)
+
 To rebuild just the README animation from the finished MP4, run `node media/highlight/preview.mjs` from the repository root with FFmpeg installed. The [preview script](preview.mjs) needs only Node and FFmpeg.
 
 When publishing a revised film, commit the finished MP4 first. Point the animated previews in the project, Figure 5 gallery and media READMEs to that version so their motion and sound correspond to the same edit.
 
 For a quick layout review, run `node media/highlight/render.mjs --stills` after rendering the studio. Open `question.jpg`, `meeting.jpg`, `odds.jpg`, `safeguards.jpg` and `paper.jpg` under `build/highlight/`. To verify the evidence separately, follow the [robot pilot](../../docs/WALKTHROUGH.md#robots) and the [first-result check](../../README.md#first-result).
+
+### Check the rebuilt film
+
+Run this from the project root. Look for an H.264 video stream with **720 frames** at **1920 × 1080**, an AAC audio stream and an English subtitle stream. All three run for **30 seconds**. The silent GIF has **300 frames** at **800 × 450** and the same running time.
+
+```bash
+ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration:stream_tags=language -of json media/highlight/Q-CoTrust-30s.mp4
+```
+
+The published MP4 has SHA-256 `dfb8b8b0b3584415e026c42f6fa15ac04b06bdbb39458eb613c7d17ea85a1a84`. Reassembling the film from the original 97 studio frames with Node.js 24.24.0, FFmpeg 7.1.6 and the bundled fonts reproduced the MP4, GIF, cover and captions byte for byte. A fresh Blender render can produce small pixel differences that change the file hash.

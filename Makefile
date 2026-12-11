@@ -2,7 +2,7 @@ PYTHON ?= python3
 export PYTHONPATH := src
 export MPLCONFIGDIR ?= /tmp/qcotrust-mpl
 
-.PHONY: test smoke reproduce robot-pilot clip-art figures paper-assets verify release-contract
+.PHONY: test smoke reproduce robot-pilot clip-art figures paper-assets highlight verify release-contract
 
 test:
 	$(PYTHON) -m unittest discover -s tests -v
@@ -26,6 +26,11 @@ figures: clip-art
 
 paper-assets:
 	$(PYTHON) scripts/make_paper_assets_v7.py --results results/reference_v2/seed_metrics.csv --paper paper_v7
+
+highlight:
+	npm ci --prefix media/highlight
+	blender -b --factory-startup -t 8 --python-exit-code 1 -P media/highlight/studio.py -- --out build/highlight/studio
+	node media/highlight/render.mjs
 
 verify:
 	$(PYTHON) -m qcotrust.cli verify --root .

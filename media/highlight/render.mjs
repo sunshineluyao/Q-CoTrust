@@ -1,6 +1,6 @@
 // Compose the field studio, two data-driven Wanim charts, and the paper card.
 // Run from any directory after following README.md in this folder.
-import { spawn, spawnSync } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -33,15 +33,14 @@ const p = {
   amber: '#FFD18D',
 };
 
-// Explicit paths let a collaborator substitute the same fonts on any system.
-function fontFile(variable, family, style, alias) {
-  const match = spawnSync('fc-match', ['-f', '%{file}', family + ':style=' + style], { encoding: 'utf8' });
-  const file = process.env[variable] || match.stdout?.trim();
-  return file && GlobalFonts.registerFromPath(file, alias) ? '"' + alias + '"' : 'sans-serif';
+function fontFile(variable, filename, alias) {
+  const file = process.env[variable] || path.join(here, 'fonts', filename);
+  if (!GlobalFonts.registerFromPath(file, alias)) throw new Error('Could not load film font: ' + file);
+  return '"' + alias + '"';
 }
-const head = fontFile('QCOTRUST_TITLE_FONT', 'Barlow Condensed', 'Bold', 'FilmHead');
-const body = fontFile('QCOTRUST_BODY_FONT', 'Inter', 'Regular', 'FilmBody');
-const bold = fontFile('QCOTRUST_BOLD_FONT', 'Inter', 'Bold', 'FilmBold');
+const head = fontFile('QCOTRUST_TITLE_FONT', 'BarlowCondensed_700Bold.ttf', 'FilmHead');
+const body = fontFile('QCOTRUST_BODY_FONT', 'Inter_400Regular.ttf', 'FilmBody');
+const bold = fontFile('QCOTRUST_BOLD_FONT', 'Inter_700Bold.ttf', 'FilmBold');
 
 async function table(rel) {
   const [header, ...lines] = (await fs.readFile(path.join(root, rel), 'utf8')).trim().split(/\r?\n/);
