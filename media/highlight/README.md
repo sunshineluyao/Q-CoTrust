@@ -59,3 +59,5 @@ ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration
 ```
 
 The published MP4 has SHA-256 `dfb8b8b0b3584415e026c42f6fa15ac04b06bdbb39458eb613c7d17ea85a1a84`. Reassembling the film from the original 97 studio frames with Node.js 24.24.0, FFmpeg 7.1.6 and the bundled fonts reproduced the MP4, GIF, cover and captions byte for byte. A fresh Blender render can produce small pixel differences that change the file hash.
+
+A clean build on eight CPU threads took about 11 minutes 32 seconds. It regenerated all 97 studio frames and all 720 video frames. The decoded audio, captions and cover matched exactly. Across the full film, the mean structural similarity index (SSIM) was 0.99897, where 1 means identical images.
