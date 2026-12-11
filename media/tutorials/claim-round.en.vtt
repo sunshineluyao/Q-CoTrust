@@ -1,10 +1,10 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:03.200
-For records 1 and 0, the correct answer is warning. Different output bits, 0 and 1, report a warning.
+Now assume fixed XOR. Both records warn. Identical buttons say “no warning.” The team misses the warning.
 
 00:00:03.200 --> 00:00:06.200
-With the same records, outputs 1 and 1 report no warning. This misses the warning and loses 2.10 points.
+For the same records, different buttons say “warning.” Both desks earn the team reward.
 
 00:00:06.200 --> 00:00:10.000
-Now both records are clear. The very same outputs, 1 and 1, correctly report no warning and earn 2 points.
+When neither record warns, identical buttons correctly report “no warning.”

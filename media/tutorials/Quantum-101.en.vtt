@@ -9,23 +9,23 @@ The arrow shows a pure state. The bars show its standard-basis probabilities.
 00:00:06.600 --> 00:00:09.000
 At the plus state on the positive x-axis the two outcomes are equally likely.
 
-00:00:09.000 --> 00:00:12.000
-Start with 00. The first qubit belongs to A, the second to B.
+00:00:09.000 --> 00:00:12.800
+Prepare a new Bell pair each time. The left desk reads the first bit and the right desk the second.
 
-00:00:12.000 --> 00:00:16.000
-The H gate gives 00 and 10 equal amplitudes. The two-qubit state still factors.
+00:00:12.800 --> 00:00:16.100
+Use the same standard setting. Their readings always match, although the next reading is unpredictable.
 
-00:00:16.000 --> 00:00:20.000
-A controlled flip maps 10 to 11. The resulting Bell state no longer factors into two pure states.
+00:00:16.100 --> 00:00:20.000
+Both read zero half the time and both read one half the time. This one setting can also be imitated by shared coins.
 
-00:00:20.000 --> 00:00:23.000
-A has a warning. B has none. Different outputs win this claim.
+00:00:20.000 --> 00:00:23.800
+Repeat the same receipt-warning case with a fresh pair. Use the two local settings chosen for this case.
 
-00:00:23.000 --> 00:00:27.000
-Each local flag sets an instrument axis. The arrows show the settings.
+00:00:23.800 --> 00:00:27.100
+Different readings report a warning. About 85 out of 100 trials are scored correct.
 
-00:00:27.000 --> 00:00:31.000
-At 135 degrees apart, the bits differ about 85.4% of the time. Each single bit remains fair.
+00:00:27.100 --> 00:00:31.000
+Matching readings miss the warning about 15 times in 100. These are rounded expected counts.
 
 00:00:31.000 --> 00:00:35.000
 A starts in room 1 and B in room 2. Both must move one edge.

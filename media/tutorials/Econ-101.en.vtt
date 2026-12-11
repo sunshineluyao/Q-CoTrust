@@ -13,13 +13,16 @@ At either matching entrance the travelers each earn a point. A lone switch earns
 A familiar clock can select an entrance. Now apply the idea at two offices.
 
 00:00:22.000 --> 00:00:22.670
-The same two desks.
+The same two desks. First allow direct reporting.
 
 00:00:22.670 --> 00:00:25.300
-A customer disputes a duplicate charge. The human checks the receipt and the AI checks the ledger.
+The receipt has a warning. The ledger has no warning.
 
-00:00:25.300 --> 00:00:30.000
-The receipt raises a warning; the ledger is clear. In this example the desks send 0 and 1.
+00:00:25.300 --> 00:00:27.400
+Only the merchant’s one-bit flag needs to reach the platform in time.
+
+00:00:27.400 --> 00:00:30.000
+Direct OR gives the right answer on all four flag pairs, with accurate and timely reports.
 
 00:00:30.000 --> 00:00:33.600
 Each player is a desk with one private flag and one output.
@@ -34,10 +37,10 @@ For this high-risk, two-point claim, those outputs earn +2 for the team.
 Advance advice can correlate actions. The best plan wins three of four equally likely claim types.
 
 00:00:48.000 --> 00:00:51.200
-For records 1 and 0, the correct answer is warning. Different output bits, 0 and 1, report a warning.
+Now assume fixed XOR. Both records warn. Identical buttons say “no warning.” The team misses the warning.
 
 00:00:51.200 --> 00:00:54.200
-With the same records, outputs 1 and 1 report no warning. This misses the warning and loses 2.10 points.
+For the same records, different buttons say “warning.” Both desks earn the team reward.
 
 00:00:54.200 --> 00:00:58.000
-Now both records are clear. The very same outputs, 1 and 1, correctly report no warning and earn 2 points.
+When neither record warns, identical buttons correctly report “no warning.”

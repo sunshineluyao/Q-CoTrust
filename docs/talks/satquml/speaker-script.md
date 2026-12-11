@@ -11,7 +11,7 @@ Slides 1–22 form a nine-minute talk in one language. Slides 23–33 are for di
 
 ## 01 · Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark
 
-**0:00–0:24** · Economics of coordination / 经济学的协调问题
+**0:00–0:22** · Economics of coordination / 经济学的协调问题
 
 **English**  
 Imagine you and a friend want to meet in New York. You cannot send a message and never chose a place. Where would you stand? Economist Thomas Schelling asked this in 1960. At Grand Central, a clock is useful because each traveler expects the other to notice it.
@@ -37,7 +37,7 @@ The Grand Central scene is an original illustration of Schelling’s focal-point
 
 ## 02 · Four laureates on how we coordinate
 
-**0:24–0:51** · Economics of coordination / 经济学的协调问题
+**0:22–0:46** · Economics of coordination / 经济学的协调问题
 
 **English**  
 Four economists asked four different questions. Nash: would switching alone pay? Schelling: how might both choose the same meeting place? Harsanyi: what should I bid if your valuation is private? Aumann: if a mediator advises me to wait, would I follow? The first date is the work, the second the economics prize.
@@ -63,7 +63,7 @@ Von Neumann and Morgenstern published their foundational book in 1944. Nash stud
 
 ## 03 · If both people want to meet, why can they still miss?
 
-**0:51–1:15** · Economics of coordination / 经济学的协调问题
+**0:46–1:08** · Economics of coordination / 经济学的协调问题
 
 **English**  
 Two travelers can choose East or West. When they meet, each earns one. If both go East, switching alone loses my point. Both-West is stable too. The clock gives East a reason to stand out. A shared coin could also pick a gate. A timely message can convey news.
@@ -71,7 +71,7 @@ Two travelers can choose East or West. When they meet, each earns one. If both g
 **中文**  
 两人各选东门或西门。走到一起，各得一分。我们都去东门时，我独自改选就丢一分；都去西门也稳定。东门的大钟给了双方共同想到它的理由。约好看同一枚硬币也能选门；及时消息还能传新情况。
 
-*Trace the two paths to East, then compare the two diagonal cells. / 先沿两条路线到东门，再看矩阵的两格对角线。*
+*Trace the two paths to East, then compare the two diagonal cells. / 先沿两条路线到东门，再看矩阵的两格对角线。 East = 0  ·  West = 1  ·  A chooses a, B chooses b / 东门记 0，西门记 1。甲选 a，乙选 b。*
 
 [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history)
 
@@ -89,7 +89,7 @@ A is the row player and B the column player. A’s payoff is listed first. Both 
 
 ## 04 · Why can a team with one goal still fail?
 
-**1:15–1:43** · Economics of teams / 团队决策
+**1:08–1:34** · Economics of teams / 团队决策
 
 **English**  
 Stay in the station. A dispatcher sees train times and sets departure. An attendant sees the crowd and controls the gate. Both want orderly boarding. Marschak and Radner asked which local rules maximize a team's expected payoff. Simon asked how organizations assign decisions when time and attention are scarce. Who acts at the second site?
@@ -97,7 +97,7 @@ Stay in the station. A dispatcher sees train times and sets departure. An attend
 **中文**  
 仍在车站。调度员看到列车时刻，决定发车；站台员看到人群，控制闸门。两人都想让乘客有序上车。马尔沙克和拉德纳问，哪两条本地规则使团队预期收益最高？西蒙问，时间和注意力有限，组织该怎样分配决策？如果第二个岗位交给 AI 呢？
 
-*Point to the timetable and the queue, then introduce the executor. / 指向时刻表与候车人群，再引出执行者。*
+*Point to the timetable and the queue, then introduce the executor. / 指向时刻表与候车人群，再引出执行者。 From meeting to two jobs at the station / 从约在同门，到车站两种分工。*
 
 [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history)
 
@@ -115,7 +115,7 @@ The station is a teaching illustration of decentralized team decisions. Marschak
 
 ## 05 · What is a distributed human–AI decision system?
 
-**1:43–2:11** · Distributed human–AI decisions / 分布式人机决策
+**1:34–1:59** · Distributed human–AI decisions / 分布式人机决策
 
 **English**  
 Watch the two desks. At A, a person reads x and submits a. At B, a humanoid stands in for an AI that reads y and submits b. Both act before their records can be pooled. Now keep the people, positions and deadline in mind. A customer says, “I was charged twice.” Who can check what?
@@ -123,7 +123,7 @@ Watch the two desks. At A, a person reads x and submits a. At B, a humanoid stan
 **中文**  
 看这两个位置。甲站的人读取 x，提交 a；乙站的人形机器人演示 AI 如何读取 y，提交 b。两边必须先行动，之后才来得及核对记录。请记住这两个位置和同一个截止时间。现在一位顾客说：“我被扣了两次款。”哪一边能查到什么？
 
-*Let the G1 extend its arm. Advance when both desks return to the shared still. / 让机器人完成伸手动作，在两站回到衔接画面时翻页。*
+*Let the G1 extend its arm. Advance when both desks return to the shared still. / 让机器人完成伸手动作，在两站回到衔接画面时翻页。 Two local choices still determine one outcome / 像两人各选一道门，两站各作一个本地选择。*
 
 [Distributed information and authority / 分布式信息与行动权](../../tutorials/ai-101.md#distributed-first) · [Humanoid animation](../../../media/tutorials/humanoid-handoff.mp4)
 
@@ -139,53 +139,53 @@ Unitree G1 使用 MuJoCo 做预设关节运动，只把执行动作呈现给观�
 
 <a id="slide-6"></a>
 
-## 06 · Can these two desks settle one disputed charge?
+## 06 · Can the platform just combine the two warnings?
 
-**2:11–2:38** · Application / 应用场景
+**1:59–2:26** · Application / 应用场景
 
 **English**  
-The left desk is the merchant. Its analyst finds a warning on the receipt. The right desk is the payment platform. Its ledger looks clear. Neither sees the other record before committing. Here they send zero and one. An eligible case can go to paid expert review. First, what does zero-one report?
+At the station a message can name a gate. Here it can carry a warning. A customer disputes a charge. The platform asks: does either record warn? It already has its ledger. The merchant need only send the receipt’s warning bit. With truthful, timely delivery, OR gets all four cases right. A pair cannot improve on that.
 
 **中文**  
-左边是商户。分析员查收据，发现一条警示。右边是支付平台，账本查过，没有异常。两边提交时还看不到对方的记录。这一次分别交出 0 和 1。符合条件的案子还可以付费送专家复核。先看这组 0、1 合在一起报告了什么。
+在车站，一条消息可以约定东门。在这里，一条消息可以报告收据上有没有警示。顾客质疑一笔扣款：收据和账本中，有没有任何一份发出警示？平台已经有账本，只需商户及时、如实发来收据的那一位。按“或”汇总，四种都答对，量子对无法再提高这个正确率。
 
-*Use the matching camera setup. Point to the receipt and ledger, then the two outgoing bits. / 沿用上页机位，指向收据、账本，再指两项输出。*
+*Trace the single merchant bit to the platform. Pause at four out of four. / 沿箭头追踪商户的一位信息，在“四种全对”处停一下。 A timely message can carry a new fact / 车站可以传消息约门，平台则可以传一位警示。*
 
-[Econ 101](../../tutorials/econ-101.md#private-clues) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Slide clip](../../../media/tutorials/opening.mp4)
+[Direct OR and fixed XOR / 两种读码规则](../../tutorials/one-claim.md#decode) · [Test the receivers in the Colab notebook](../../tutorials/notebooks/econ-101.ipynb) · [Play the scene](../../../media/tutorials/opening.mp4)
 
-Sources / 出处 · [Worked case and open-source solver](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/one-claim.md) · [Q-CoTrust workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Unitree G1 model, MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/98a70c569c4c1b6da467a20012f766ee1f8dc521/unitree_g1)
+Sources / 出处 · [Timely raw-OR control and executable comparison](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/one-claim.md#decode) · [Q-CoTrust ClaimVerify target and input model](https://github.com/sunshineluyao/Q-CoTrust/blob/main/src/qcotrust/adapters.py) · [Q-CoTrust working paper and benchmark](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/working-paper/README.md) · [Unitree G1 model, MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/98a70c569c4c1b6da467a20012f766ee1f8dc521/unitree_g1)
 
 <details><summary>Further explanation / 教学展开</summary>
 
-These are the two sites on slide 5. x=1 means the receipt raises a warning; y=0 means the platform checked the ledger and found none. The record and the submitted action are different objects. Reading x=1 does not compel A to send a=1. The illustrated outputs a=0 and b=1 form only one possible joint action.
+Let x and y denote the local warning flags. The operational question in this illustration is t = x OR y. Set the transmitted actions to a = x and b = y and let an authorized common receiver compute a OR b by the deadline. The four flags 00, 01, 10, 11 give 0, 1, 1, 1. This also works when B is the common receiver because B already has y. The success rate for reproducing the OR of the observed flags is 1 under any input distribution with faithful delivery. This is not a claim about the accuracy of fraud detection or the customer’s ultimate legal entitlement. No-upload rules for whole documents alone do not rule out sending one authorized bit. The study would need to establish deadlines, permissions and interface constraints in a particular institution before drawing an adoption conclusion.
 
-这就是上一页的两个站点。x=1 是收据发现警示，y=0 是平台已查账本而未发现异常。记录和提交的动作是两回事。甲看到 x=1，仍可以提交 a=0。本例的 a=0、b=1 只是许多可能组合中的一组。
+x、y 是两站从各自记录中提取的一位警示。令 a=x、b=y，让有授权的接收端在截止前对报告取 OR。四种原始标记 00、01、10、11 的正确答案分别是 0、1、1、1。若平台就是乙站，只需甲把 x 这一位送过去。只要如实、无误、及时上报，无论四种案情各有多常出现，复现“至少一处有警示”的正确率都是 100%。这里评价的是标记汇总，不能据此推断欺诈识别率或真实退款准确率。即使原始单据不能共享，仍应先核实能不能发送一位警示、谁有权汇总，以及能否赶上截止时间。
 
 </details>
 
 <a id="slide-7"></a>
 
-## 07 · Why do opposite outputs earn points here?
+## 07 · Why do different buttons sometimes win?
 
-**2:38–3:05** · Application / 应用场景
+**2:26–3:03** · Application / 应用场景
 
 **English**  
-Ask one question: did either record raise a warning? Our benchmark gives the team an answer code. Equal bits mean no warning. Different bits mean warning. Here there is a warning: zero-one earns two points, while one-one misses it and loses 2.10. Now clear both records. The same one-one is correct and earns two.
+At the station, matching gates means we meet. Here the team earns points for a correct warning. Our benchmark assigns a code: different buttons say “warning”; matching buttons say “no warning.” If both records warn and both desks press one, the code misses the warning. If neither record warns, matching earns the reward. A real reason to compare for difference is arbitration. One breast-screening study reviewed disagreements between a person and AI at one center; another center reviewed any recall recommendation.
 
 **中文**  
-只问一件事：有没有哪份记录发出警示？基准约定，两位相同报告“无警示”，不同报告“有警示”。这次有警示，0、1 答对得 2 分；1、1 漏报扣 2.10 分。现在把两份记录都换成无异常。同样的 1、1 反而答对，得 2 分。
+车站里，选同一道门就能会合。核查案里，共同得分看警示报得对不对。实验约定：两站按不同的键表示“有警示”，按相同的键表示“无警示”。两份记录都有警示却都按 1，就会漏报。如果两份都没警示，这时按相同的键才得分。真实机构何时要比较差异？一项乳腺筛查研究里，一家中心在人和 AI 对同侧乳房的召回意见不同时复核，另一家只要有人建议召回就复核。
 
-*Hold the outputs 11 fixed as the records switch from 10 to 00. / 让输出保持 1、1，把原始记录从 1、0 换成 0、0。*
+*Change the receiver first, then compare the centers’ reasons for arbitration. / 先改变接收端的规则，再比较两家中心为什么复核。 Same gate at the station  ·  correct report here / 车站要选同门，核查要报对警示。*
 
-[Read the two-bit codebook / 两位编码](../../tutorials/one-claim.md#decode) · [Econ Colab](../../tutorials/notebooks/econ-101.ipynb) · [Watch the two cases](../../../media/tutorials/claim-round.mp4)
+[Direct OR and fixed XOR / 两种读码规则](../../tutorials/one-claim.md#decode) · [Test the receivers in the Colab notebook](../../tutorials/notebooks/econ-101.ipynb) · [Play the scene](../../../media/tutorials/claim-round.mp4)
 
-Sources / 出处 · [Worked case and open-source solver](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/one-claim.md) · [Q-CoTrust ClaimVerify target and input model](https://github.com/sunshineluyao/Q-CoTrust/blob/main/src/qcotrust/adapters.py) · [Worked decoder, both input cases and open-source lab](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/one-claim.md#decode)
+Sources / 出处 · [Timely raw-OR control and executable comparison](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/one-claim.md#decode) · [Warren et al. (2026), two arbitration rules, Nature Cancer](https://doi.org/10.1038/s43018-026-01128-z) · [John Watrous, CHSH game, IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/chsh-game) · [Q-CoTrust ClaimVerify target and input model](https://github.com/sunshineluyao/Q-CoTrust/blob/main/src/qcotrust/adapters.py)
 
 <details><summary>Further explanation / 教学展开</summary>
 
-The scoring convention lets us compare what separated teams can achieve under the same decoder. The target x OR y is one when at least one record has a warning. The decoder a XOR b is one when the two action bits differ. The scorer compares them after commitment. An individual action has no independent meaning as a vote. On this high-risk two-point example an error costs 0.70 × 2 × (1+0.5)=2.10, before resource fees. If an institution can send both raw flags to an authorized decision maker in time and compute OR directly, it can recover the target exactly. A payment deployment would have to justify the fixed decoder and the communication constraint.
+A and B are desks. The lower-case x and y are what they see. The lower-case a and b are the two actions they choose. Write East as 0 and West as 1 on slide 3. A team meets when a XOR b = 0. ClaimVerify instead sets the required relation from the two observed records: a XOR b = x OR y. The platform can miss a warning, or raise a false warning when neither record warns. “No warning” says only that the records show no flag. The +2 and −2.10 examples are shared scoring points, before resource fees, not business profit. The experiment asks whether separated sites can output a and b such that their parity a XOR b equals the target x OR y. This is an imposed decision interface. It does not follow from the one-bit budget, from the presence of AI, or from the privacy of full records. Each site can use any local rule of its own flag and any shared classical randomness. Across the four types, every deterministic local rule pair has even parity over its four predicted answers, while the target sequence 0,1,1,1 has odd parity. At least one type is missed; truthful reporting already wins three. Shared lotteries cannot improve that 75% uniform ceiling. With no timely communication, perfect execution, no review and an ideal Bell pair, the optimum is (1 + 1/√2)/2. This is a conditional gain of 10.36 percentage points over the fixed-interface classical strategies. If the platform can pool the raw bits and apply OR at decision time, classical accuracy already reaches 100%. The numerical comparison is gross accuracy before fees. In Warren et al. (Nature Cancer, 2026), the retrospective human–AI arm paired the historical first reader with an AI reader. Center 1 arbitrated if the recall recommendations differed for either breast. Center 2 arbitrated if either reader recommended recall. The first is XOR on binary recommendations for each breast, followed by OR across breasts; the second is an any-recall rule. Both use a classical comparison, and patient care was unaffected by this reader study. Detecting a difference between two judgments is a different target from detecting any warning across merchant and ledger. Field adoption requires evidence for the actual decision rule, the deadline and the cheapest timely classical comparator.
 
-为了比较隔离信息下两站能怎样配合，模拟事先固定了读码方法。证据的正确答案 x OR y 表示有没有任何警示；两个动作的解码 a XOR b 表示两位是否不同。事后评分者只看解出的答案对不对。单个动作不代表一张赞成或反对票。此例价值 2 分，错误系数 0.70，高风险倍率 1.5，所以错案扣 2.10 分，再另算资源费用。若机构允许及时把两条原始警示交给有权决策的人，直接取 OR 即可准确回答。在支付业务中采用这个基准之前，必须说明为何存在这样的输出接口和通信限制。
+甲、乙是站点。小写 x、y 是各自看到什么；小写 a、b 是各自提交的动作。第 3 页把东门记 0、西门记 1，会合条件就是 a XOR b=0。支付实验只把右侧换成 x OR y。输出与标准答案不一致，可能是漏报，也可能是两站都没看到警示却误报。“无警示”只说明这两份记录都没有警示标志。例中的 +2 和 −2.10 是双方共享的毛分。研究要求两个隔离站点提交动作 a、b，让 a XOR b 等于证据的正确答案 x OR y。固定异或是研究者给实验加上的决策接口；每站只能提交一位、有 AI 在场或原始单据不能共享，都推不出必须用异或。经典站点可任意编码自己的标记，也可预先共享随机数。把四种输入上的预测答案再取一次异或，每条本地指令都出现两次，所以总为 0；而四个标准答案 0、1、1、1 再取异或为 1。两者不可能处处相等，至少错一类。如实上报已答对三类，事前随机混合也超过不了等概率下的 75%。在两站无法及时传话、理想执行、没有复核、共用理想贝尔对的条件下，最优正确率为 (1+1/√2)/2，领先同接口经典方案 10.36 个百分点。若允许按时汇总原始标记并取 OR，经典方法已达 100%。这些都是扣费前的正确率。Warren 等人在 2026 年的回顾性研究中，把历史上第一位读片者的意见与 AI 的召回意见配对。一号中心若任一侧乳房的两份意见不同就送仲裁，相当于每侧先做 XOR，再跨左右两侧取 OR；二号中心只要有任一读片者建议召回便仲裁。这是普通计算机可以做的意见比较。研究没有改变患者照护，也没有检验量子效果。仲裁意见分歧和判断收据或账本是否有警示是两个不同的决策目标。
 
 </details>
 
@@ -193,7 +193,7 @@ The scoring convention lets us compare what separated teams can achieve under th
 
 ## 08 · What can each office know when it chooses?
 
-**3:05–3:28** · Application / 应用场景
+**3:03–3:24** · Application / 应用场景
 
 **English**  
 Follow one case. A sees a warning and B a clear record. The dotted line joins two points B cannot distinguish. It cannot see which action A chose, so its local rule must work at both points. Even with the same goal, information limits the team.
@@ -201,7 +201,7 @@ Follow one case. A sees a warning and B a clear record. The dotted line joins tw
 **中文**  
 沿一案看：甲看到警报，乙的记录没有异常。虚线连着乙分不清的两个节点。它看不到甲刚选哪个动作，只能在两处使用同一条本地规则。目标一致，信息限制仍然存在。
 
-*Trace the information set before choosing a leaf. / 先指信息集，再指叶子。*
+*Trace the information set before choosing a leaf. / 先指信息集，再指叶子。 Read the four leaves like four gate choices / 像读东门、西门的四个格子一样读树的四个终点。*
 
 [AI 101](../../tutorials/ai-101.md#system) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Three game trees / 三棵博弈树](../../tutorials/one-claim.md)
 
@@ -219,7 +219,7 @@ Follow one case down this tree. A sees a warning, B sees a clear record. The dot
 
 ## 09 · What does measuring one qubit tell us?
 
-**3:28–3:52** · Quantum physics / 量子物理
+**3:24–3:45** · Quantum physics / 量子物理
 
 **English**  
 A qubit gives one of two readings when measured in a chosen direction. The arrow shows how a prepared qubit responds to different directions. In the state shown, a vertical measurement gives zero or one with equal probability. What changes if two such systems are prepared together?
@@ -227,7 +227,7 @@ A qubit gives one of two readings when measured in a chosen direction. The arrow
 **中文**  
 量子比特是一个双能级系统，选定方向测量会得到两种读数之一。球上的箭头表示这个态在不同方向上会怎样响应。图中沿竖直方向测量，零和一各占一半。把两个系统一起制备，会有什么不同？
 
-*Show the arrow and the vertical measurement direction. / 区分状态箭头与测量方向。*
+*Show the arrow and the vertical measurement direction. / 区分状态箭头与测量方向。 A measurement can supply one local choice / 在车站，硬币能帮人选门。在这里，一次测量给本站一位读数。*
 
 [Quantum 101](../../tutorials/quantum-101.md#qubit) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Slide clip](../../../media/tutorials/qubit.mp4)
 
@@ -243,53 +243,53 @@ Physicists offer a different kind of shared resource. Before putting two pieces 
 
 <a id="slide-10"></a>
 
-## 10 · How do two qubits become an entangled Bell pair?
+## 10 · What do two desks read from one Bell pair?
 
-**3:52–4:18** · Quantum physics / 量子物理
+**3:45–4:16** · Quantum physics / 量子物理
 
 **English**  
-John Bell showed how to test the limits of shared instructions. Alain Aspect, John Clauser and Anton Zeilinger shared the 2022 physics prize for experiments with entangled photons. Here two qubits are prepared together. Their readings agree in the same standard basis. The revealing test lets each site choose its measurement.
+Imagine reading two slips side by side. Zero–one would mean the left desk read zero and the right desk read one. With this Bell pair and the same standard setting, that outcome never appears. About half the pairs give zero–zero and half give one–one. A shared coin could also send both travelers to the same gate. Bell’s test asks what joint results are possible across several settings.
 
 **中文**  
-物理学家约翰·贝尔给出了检验经典共享指令极限的方法。阿兰·阿斯佩、约翰·克劳泽和安东·蔡林格因纠缠光子实验同获 2022 年物理学奖。这里两个量子比特一起制备，用同一标准基测量时读数相同。接下来让两站分别选测量方向，才能检验它的作用。
+把两张记录并排读。左零右一，就记作 01。把这一对按同一种标准设置测量，就不会看到 01：约一半两边都是零，另一半两边都是一。单看一边，下次是零还是一猜不到。第 3 页的一枚共享硬币也能让两人选同一道门。贝尔检验进一步问：让两边各选测量设置，还能产生怎样的联合结果？
 
-*Explain the preparation as a shared state and invite the coin comparison. / 先欢迎“共享硬币也行”的直觉。*
+*Point to the left-hand digit and then the right. / 先指左站，再指右站。 A shared coin can already select the same gate / 事前共享一枚硬币已经能让两人选同一道门。*
 
-[Quantum 101](../../tutorials/quantum-101.md#pair) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Slide clip](../../../media/tutorials/bell.mp4)
+[Read the two digits and count 100 trials / 两位读数与一百次试验](../../tutorials/quantum-101.md#hundred) · [PennyLane Colab](../../tutorials/notebooks/quantum-101.ipynb)
 
-Sources / 出处 · [CERN on Bell and the 2022 physics prize](https://home.cern/news/news/knowledge-sharing/cern-congratulates-winners-2022-nobel-prize-physics) · [Aspect, Clauser and Zeilinger, 2022 physics prize](https://www.nobelprize.org/prizes/physics/2022/press-release/)
+Sources / 出处 · [Quantum 101, paired readings and repeat-trial lab](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/quantum-101.md#hundred) · [CERN on Bell and the 2022 physics prize](https://home.cern/news/news/knowledge-sharing/cern-congratulates-winners-2022-nobel-prize-physics) · [Aspect, Clauser and Zeilinger, 2022 physics prize](https://www.nobelprize.org/prizes/physics/2022/press-release/)
 
 <details><summary>Further explanation / 教学展开</summary>
 
-John Bell was a physicist who showed how to test whether shared instructions written in advance could explain distant measurements. The 2022 physics Nobel went to three experimental physicists, Alain Aspect, John Clauser and Anton Zeilinger, for work with entangled photons. Here we prepare two qubits together and give one to each office. Each local reading is unpredictable. Measure both in the same standard basis and they always agree. A shared coin could do that too. The revealing test is to let each office choose how to measure.
+John Bell was the physicist who showed how correlations across several settings test local shared-instruction models. Alain Aspect, John Clauser and Anton Zeilinger shared the 2022 Nobel Prize in Physics for experiments with entangled photons. The prepared state is Φ⁺ = (|00⟩ + |11⟩)/√2. In |01⟩ the first digit describes the left qubit and the second the right. The square of each nonzero amplitude 1/√2 is 1/2. Preparing a fresh pair for each measurement gives these probabilities across trials. One can prepare the state by applying H to the first qubit and a controlled flip to the second. The joint state cannot be factored into two single-qubit pure states. A shared coin reproduces the one-setting observation; the four-setting Bell comparison is the test.
 
-物理学家约翰·贝尔提出一个能实验检验的问题：两地的结果，能否只用出发前带好的指令解释？2022 年诺贝尔物理学奖授予做纠缠光子实验的阿兰·阿斯佩、约翰·克劳泽和安东·蔡林格。在我们的实验里，两个量子比特一起制备，甲乙各拿一半。沿同一标准方向测，每边自己没法预知结果，两边却总一致。事先共享一枚硬币也能做到这一步。要看区别，得让各站按自己的线索选测量方向。
+物理学家约翰·贝尔给出了用多组设置检验本地共享指令的方法。阿兰·阿斯佩、约翰·克劳泽和安东·蔡林格因纠缠光子实验获 2022 年诺贝尔物理学奖。制备态写作 Φ⁺=(|00⟩+|11⟩)/√2。第一位是左量子比特，第二位是右量子比特；两个非零概率幅都是 1/√2，平方各为 1/2。每次拿全新的一对测量。对第一位用 H 门，再由第一位控制第二位翻转，就能制备它。整个纯态不能拆成左右各自一个纯态的乘积。只测同一方向还不能区分它和事前共享随机数。
 
 </details>
 
 <a id="slide-11"></a>
 
-## 11 · Which endings does entanglement make more likely?
+## 11 · What happens in 100 repeats of one warning case?
 
-**4:18–4:45** · Quantum physics / 量子物理
+**4:16–4:48** · Quantum physics / 量子物理
 
 **English**  
-Each local flag sets a measurement direction. Look at the winning endings on the tree: zero–one and one–zero each occur about 42.68 percent of the time in this case. Each local reading is still fair. Entanglement changes the probabilities on the leaves. The same people choose from the same actions for the same rewards.
+Keep the receipt warning and the ledger quiet. In the fixed code, different readings correctly say “warning.” If we repeat this one case with fresh pairs, about 85 in 100 give different readings and report correctly. About 15 give matching readings and miss the warning. These are expected counts. An actual batch can vary. The two desks still have the same choices and earn the same rewards as before.
 
 **中文**  
-每站只用自己的警报选择测量方向。在这个案件里，零一和一零两个获胜结局各约占 42.68%。单看每站，读数仍然各有一半机会。纠缠改变了树上各终点的概率。参与方、可选动作和终点收益都与原来相同。
+沿用第 8 页那一案：收据有警示，平台账本没有。按这套固定编码，两站读数不同才会正确报出“有警示”。保持案情不变，每次用一对新的量子比特，重复一百次，平均约八十五次读数不同、报对，约十五次读数相同、漏报。这是一百次的期望次数，实际跑一批会波动。两站能选的动作及其得分仍和第 8 页相同。
 
-*Add the two winning leaves; cover one desk and ask what the other can learn. / 加两片获胜叶，再遮住一站读数。*
+*Count the filled circles; then point to the outlined misses. / 指向实心圆和空心方块，两类合起来一百次。 Match or differ  ·  which pair wins here? / 车站中同门获胜。这案按固定异或读码，动作不同才报对警示。*
 
-[Quantum 101](../../tutorials/quantum-101.md#games) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Slide clip](../../../media/tutorials/measurement.mp4) · [Three game trees / 三棵博弈树](../../tutorials/one-claim.md)
+[Read the two digits and count 100 trials / 两位读数与一百次试验](../../tutorials/quantum-101.md#hundred) · [PennyLane Colab](../../tutorials/notebooks/quantum-101.ipynb)
 
-Sources / 出处 · [Brunner and Linden (2013), Bell correlations and Bayesian games](https://doi.org/10.1038/ncomms3057) · [PennyLane qubit simulator](https://docs.pennylane.ai/en/stable/code/api/pennylane.devices.DefaultQubit.html) · [Worked case and open-source solver](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/one-claim.md)
+Sources / 出处 · [Quantum 101, paired readings and repeat-trial lab](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/quantum-101.md#hundred) · [PennyLane qubit simulator](https://docs.pennylane.ai/en/stable/code/api/pennylane.devices.DefaultQubit.html) · [John Watrous, CHSH game, IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/chsh-game)
 
 <details><summary>Further explanation / 教学展开</summary>
 
-Back to the same claim. A’s warning picks one instrument setting. B’s clear file picks another. They make separate measurements. Read the four endings of our tree again. Zero-one and one-zero each occur about 42.68 percent of the time. Together the winning leaves now get 85.36 percent. A still sees a fair bit, whether B had a warning or not. Entanglement changes which pairs of answers can occur with which probabilities. The desks, their two buttons and the points printed on each leaf are the same.
+A local flag chooses a measurement setting; a button action is its local measurement result. For this receipt-only warning the left axis is 90° and the right axis −45°, measured as Bloch-axis directions in the same real plane. Their separation θ is 135°. For Φ⁺, P(match)=(1+cos θ)/2 and P(differ)=(1−cos θ)/2. Here P(differ)=(1+1/√2)/2≈0.853553. Two equally likely ways to differ, 01 and 10, each occur with probability 0.426777. The matching pairs 00 and 11 each occur with probability 0.073223. About 85 and 15 per 100 are rounded expectations. The demonstration is conditional on one input type. One classical plan could always win this known type; the 75% classical ceiling is across all four equally likely types under a single fixed pair of local rules. A timely authorized OR receiver is 100% accurate on this target. Each separate reading remains fair at every setting.
 
-回到那一案。甲根据警报选一个测量方向，乙根据没有警报选另一个方向，各自在本地读数。再看刚才那四片树叶：01 和 10 各占约 42.68%，加起来 85.36%。任看甲的一串读数，0 和 1 仍各半，读不出乙的警报。纠缠使两地可以采用一类新的联合策略，改变四种结果出现的概率。两个站点、各自可报的数、每片叶子上的得失，仍和刚才一样。
+这个输入下，左站的测量轴为 90°，右站为 −45°，指同一实平面里的布洛赫轴。夹角 θ=135°。对 Φ⁺，相同概率为 (1+cos θ)/2，不同概率为 (1−cos θ)/2。这案需要不同，得到 (1+1/√2)/2≈85.3553%。01、10 两种不同的读数各占约 42.68%；00、11 两种相同的读数各占约 7.32%。图中约 85 次和 15 次是取整后的期望。只要事先知道要考的就是这一种案情，经典规则也能对这类案全赢。75% 是在四种输入等概率、始终使用同一套本地规则且不能及时传话时的经典上限。若平台可直接按时汇总原标记并取或，则为 100%。
 
 </details>
 
@@ -297,7 +297,7 @@ Back to the same claim. A’s warning picks one instrument setting. B’s clear 
 
 ## 12 · What can the offices coordinate without a call?
 
-**4:45–5:09** · Economics and AI / 经济学与人机组织
+**4:48–5:10** · Economics and AI / 经济学与人机组织
 
 **English**  
 Consider all four equally likely pairs of private records. Every classical local plan misses at least one pair. Even a lottery over plans reaches at most 75 percent. With the Bell pair and these measurement settings, success reaches 85.36 percent on each type. Both offices still act separately.
@@ -305,7 +305,7 @@ Consider all four equally likely pairs of private records. Every classical local
 **中文**  
 四种本地记录组合等概率出现。任何一套经典本地规则都会错至少一种；事前把规则抽签混合，也最多成功 75%。使用贝尔对与图中这些测量方向，每种组合的成功率都达到 85.36%。两站依然分别行动。
 
-*Point to the four record types. / 指出四种本地记录组合。*
+*Point to the four record types. / 指出四种本地记录组合。 From one gate rule to four warning cases / 车站始终奖励同门。这里有四种输入，须用同一套本地策略。*
 
 [Econ 101](../../tutorials/econ-101.md#advice) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb)
 
@@ -321,27 +321,27 @@ What can the offices coordinate without a call? John Harsanyi, a 1994 economics 
 
 <a id="slide-13"></a>
 
-## 13 · Who acts locally, and who can review the whole claim?
+## 13 · How do the two desks choose, act and request review?
 
-**5:09–5:31** · Economics and AI / 经济学与人机组织
+**5:10–5:41** · Economics and AI / 经济学与人机组织
 
 **English**  
-The benchmark separates the decision rule, the infrastructure that supplies a usable pair, and safeguards such as fallback and expert review. Both teams may choose local workers and refer under the same rules. This lets us price what the quantum option adds.
+Return to the two travelers choosing a gate. Who gives them a rule, who supplies the resource, and who can ask for help? Follow the original poster from left to right. The desks hold private records. The analytical role chooses the coordination policy, infrastructure supplies a pair, and trust controls can decline it or refer an eligible case. A human or an AI can execute the local choice.
 
 **中文**  
-基准把决策规则、供应可用纠缠对的设施，以及备用路线和人工复核等保障分开。两队都能选择本地执行者，也有相同的送审资格。这样才能计算量子选项多创造了多少价值。
+回到各选一门的两人。谁定配合规则，谁提供所需资源，遇到难题谁能求助？从左到右读原海报的图 1：两站各持私人记录；分析角色制定策略，基础设施提供纠缠对，监督角色判断是否采用、回退或把符合条件的案件送专家。具体执行本地选择的可以是人，也可以是 AI。
 
-*Trace first a local branch, then a completed referral. / 先追本地办理，再追整案送审。*
+*Trace private evidence → institutional roles → final route. / 指原图的三栏，从私人记录读到最终路径。 Who supplies the rule that coordinates the desks? / 车站的钟给双方共同参照。这里把制定策略、供应资源和监督送审分工。*
 
-[AI 101](../../tutorials/ai-101.md#system) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Slide clip](../../../media/tutorials/ai.mp4) · [Three game trees / 三棵博弈树](../../tutorials/one-claim.md)
+[Original poster, Figure 1 / 原海报图 1](https://github.com/sunshineluyao/Q-CoTrust/blob/main/figures_camera_ready/poster/Q-CoTrust-NeurIPS-2026-Poster.pdf) · [AI 101](../../tutorials/ai-101.md)
 
-Sources / 出处 · [Q-CoTrust model and matched controls](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/METHOD_CARD.md) · [Mesa 3 agent-based modeling](https://doi.org/10.21105/joss.07668)
+Sources / 出处 · [Zhang, original NeurIPS 2026 poster, Figure 1](https://github.com/sunshineluyao/Q-CoTrust/blob/main/figures_camera_ready/poster/Q-CoTrust-NeurIPS-2026-Poster.pdf) · [Q-CoTrust model and matched controls](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/METHOD_CARD.md) · [Mesa 3 agent-based modeling](https://doi.org/10.21105/joss.07668)
 
 <details><summary>Further explanation / 教学展开</summary>
 
-Now place that device inside an institution. A stands for the analytical rule, I for infrastructure that supplies a usable pair, and T for safeguards that certify it, switch to a fallback or send an eligible case to an expert. The local worker and the reviewing expert have different jobs. Both comparison teams can choose workers and refer under the same rules.
+Figure 1 is reproduced directly from the Q-CoTrust NeurIPS 2026 poster. Capital A in this figure means the analytical institutional role, I means infrastructure and T means trust controls. The site names A and B label the two desks elsewhere. The lower-case a and b always denote local choices. When comparing resources, both teams retain the same feasible classical choices, fallback and review rights.
 
-把装置放回机构。A 是决定联合行动概率的分析规则，I 是提供可用纠缠对的设备，T 负责认证、切换备用方案或把合资格的整案交给专家。局部行动的执行者与接手整案的专家承担不同工作。两种团队都可以选人或 AI，也有同等的送审资格。
+图 1 直接截自本项目 NeurIPS 2026 原海报。图中的大写 A 表示分析机制，I 是基础设施，T 是监督机制。其余页把两站称为甲（A）和乙（B）；小写 a、b 始终指各自的动作。比较资源时，两组面对相同的经典备选、回退与复核权。
 
 </details>
 
@@ -349,25 +349,25 @@ Now place that device inside an institution. A stands for the analytical rule, I
 
 ## 14 · Where does a pair strictly improve team value?
 
-**5:31–5:53** · Team theory / 团队决策理论
+**5:41–6:10** · Team theory / 团队决策理论
 
 **English**  
-A pair has strict net value when at least one feasible plan using it beats every conventional alternative after costs. If review is available to one team, include it for the other. We can now hold two conditions fixed and solve for the third.
+The station pays for meeting at the same gate. To price a resource here, first find how often the required relation holds. A pair is worth buying only when one plan using it has a higher expected net score than every conventional plan. The table puts each step next to its formula. If a timely message is feasible, it belongs among the alternatives.
 
 **中文**  
-至少有一种可行的用对策略，在扣除成本后胜过每一个常规备选，才有严格量子净优势。一队能送审，另一队也要有同样的权利。现在每次固定两个条件，求第三个参数的优势范围。
+车站为同门会合给分。现在要问一种资源值多少钱，先看它多常实现本案所需的配合，再看扣费后的团队得分。至少有一个真的用对的方案，净分严格超过所有可行经典方案，才值得采用。表格逐行对应公式。若及时消息可行，就要把它也放进比较。
 
-*Point from the two local records to the three parameters. / 从两条本地记录带到三个可测参数。*
+*Read down from the required relation to its cost. / 顺着三行，从读数关系读到能否回本。 From common payoff to expected net payoff / 车站会合有共同收益。这里也算全队收益，并扣去实现它的代价。*
 
-[Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
+[Theorem, notation and proof / 定理、符号与证明](../../tutorials/adoption-theory.md#region)
 
-Sources / 出处 · [Radner (1962), Team Decision Problems](https://doi.org/10.1214/aoms/1177704455) · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Milgrom & Segal (2002), value envelopes](https://doi.org/10.1111/1468-0262.00296) · [Three conditional theorems and exact endpoints](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md#slices)
+Sources / 出处 · [Adoption theory and proofs](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/adoption-theory.md) · [Quantum 101, paired readings and repeat-trial lab](https://github.com/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/quantum-101.md#hundred) · [Radner (1962), Team Decision Problems](https://doi.org/10.1214/aoms/1177704455)
 
 <details><summary>Further explanation / 教学展开</summary>
 
-Picture the merchant checking a receipt and the platform checking a ledger. They can act locally before a message arrives or send an eligible claim to an expert. One pair-using plan must beat every conventional alternative. We will now keep two conditions fixed and solve for the third. The same claim will appear on three number lines.
+Row 1 applies to the prepared Φ⁺ state with coplanar real measurement directions separated by θ. The winning probability is P(match) when matching earns the reward and 1−P(match) when differing earns the reward. Row 2 prices each feasible policy π. Its base value bπ averages the gross score and deducts other costs. nπP and nπR are expected pairs and reviews per case; cP and cR are the per-use prices. Under a finite menu, fixed input mix and expert quality, equal classical options and additive per-use prices, one pair-consuming π strictly beats every conventional ρ exactly when nπP cP + (nπR − nρR)cR < bπ − bρ for every ρ (nρP=0). Intersect comparisons for one π and take the union across consuming π. Equality with the best classical option is a tie. A conventional menu with perfect direct OR can already be optimal.
 
-商户拿着收据，平台拿着账本。来不及交换记录时，两边可以本地决定，也可以把合资格案件送给专家。至少有一套用对策略要胜过每一个常规备选。接下来每次固定两个条件，把同一个案件放在三条数轴上，看第三个参数在哪些范围内能产生净优势。
+第一行针对同一实平面内测量 Φ⁺。夹角为 θ。要求相同取 P(相同)，要求不同取 1−P(相同)。第二行按每个可行方案 π 算团队净值：b 是扣除其他成本后的基础收益，nπP、nπR 是每案平均耗对数、复核数，cP、cR 是两种单价。在有限策略集、给定案情分布和复核质量、经典方案权利相同且按用量计费时，至少有一个用对方案 π 对每个经典方案 ρ 都满足 nπP cP+(nπR−nρR)cR<bπ−bρ，才有严格净优势。先对同一 π 的所有比较取交集，再跨 π 取并集。等于最佳经典值是打平。
 
 </details>
 
@@ -375,7 +375,7 @@ Picture the merchant checking a receipt and the platform checking a ledger. They
 
 ## 15 · Which values of one parameter favor the pair?
 
-**5:53–6:17** · Team theory / 团队决策理论
+**6:10–6:32** · Team theory / 团队决策理论
 
 **English**  
 Read one green range at a time. At review fee 0.50 and expert accuracy 96 percent, the pair price must be under about 0.06357. At pair price 0.055 and the same accuracy, review must cost over about 0.49143. Hold both prices: the expert threshold is about 96.209 percent.
@@ -383,7 +383,7 @@ Read one green range at a time. At review fee 0.50 and expert accuracy 96 percen
 **中文**  
 每次读一条绿线。固定复核费 0.50、专家正确率 96%，粒价须低于约 0.06357。固定粒价 0.055 和同一正确率，复核费须高于约 0.49143。固定这两种价格，专家正确率的上界约为 96.209%。
 
-*Read the two fixed conditions before each interval. / 每条数轴先读固定条件，再读严格优势区。*
+*Read the two fixed conditions before each interval. / 每条数轴先读固定条件，再读严格优势区。 How much is a better coordination rule worth? / 若有两种约门办法，比较达到同一目标分别要花多少资源。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
@@ -401,7 +401,7 @@ Read the green part of each line. Keep review at 0.50 and expert success at 96 p
 
 ## 16 · When does a better expert change the decision?
 
-**6:17–6:39** · Team theory / 团队决策理论
+**6:32–6:52** · Team theory / 团队决策理论
 
 **English**  
 Which success rate is this? Among referred high-risk cases the expert resolves 96 percent correctly. At these prices the local pair narrowly wins. Replace that expert with one who always succeeds and review wins. This is the quality an institution would need to measure.
@@ -409,7 +409,7 @@ Which success rate is this? Among referred high-risk cases the expert resolves 9
 **中文**  
 这里说的是谁的成功率？分母是实际交给专家的高风险案件，专家能办对其中的 96%。按图上两种价格，本地用对略占优。如果专家每次都能办对，送审便胜出。这才是机构判断自己落在哪个区域需要测的正确率。
 
-*Read across a row and compare the net points. / 沿同一行比较两条路线的净得分。*
+*Read across a row and compare the net points. / 沿同一行比较两条路线的净得分。 Compare a local rule with asking for help / 车站可以现场问路。两站在有资格时可以请专家判断，要付复核费。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
@@ -427,7 +427,7 @@ Suppose both prices are posted. The pair earns 1.3446 points per claim and alrea
 
 ## 17 · Who gains, and how much expert work is saved?
 
-**6:39–7:05** · Team theory / 团队决策理论
+**6:52–7:16** · Team theory / 团队决策理论
 
 **English**  
 In the ideal four-type case, the pair raises the success of the hardest type from 75 to 85.36 percent against a balanced classical lottery. To reach 90 percent accuracy with random referral, expert workload falls from about 71 to 44 percent. These are case types. Demographic fairness requires data about applicants.
@@ -435,7 +435,7 @@ In the ideal four-type case, the pair raises the success of the hardest type fro
 **中文**  
 在四类案件的理想模型里，对比均衡抽签的经典策略，用对把最难一类的正确率从 75% 提升到 85.36%。要达到九成正确率，若随机送审，所需复核量会从约 71% 降到 44%。这里按案件类型衡量；人口群体的公平还需要申请人层面的数据。
 
-*Compare the worst-case level and the equality gap separately. / 分别比较最差组水平和组间差距。*
+*Compare the worst-case level and the equality gap separately. / 分别比较最差组水平和组间差距。 Who misses out, and how much help is needed? / 除了平均会合率，也可以问哪种情况最容易错过，需多少帮助。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb)
 
@@ -453,7 +453,7 @@ Who benefits? In the four-type example we can protect the hardest type. Fairly m
 
 ## 18 · What happened across all 90 trained settings?
 
-**7:05–7:29** · Study results / 模拟结果
+**7:16–7:38** · Study results / 模拟结果
 
 **English**  
 We trained teams across six pair prices, three review fees and five expert accuracies. Using intervals that cover all ninety comparisons together, nine favor the full system, twenty-four favor the matched classical system, and fifty-seven remain uncertain. All nine positive results occur at the two lowest pair prices.
@@ -461,7 +461,7 @@ We trained teams across six pair prices, three review fees and five expert accur
 **中文**  
 我们交叉比较六档粒价、三档复核费与五档专家正确率。按覆盖九十组比较的同时区间，九组支持完整系统，二十四组支持同等保障的经典系统，五十七组仍不确定。九个正结果都在最低的两档粒价。
 
-*Read a single color panel, then compare prices across panels. / 先读一个正确率面板，再比较不同面板。*
+*Read a single color panel, then compare prices across panels. / 先读一个正确率面板，再比较不同面板。 Same cases for both coordination rules / 像用同一批旅客比较两种约门办法，两套制度面对同一批模拟案。*
 
 [AI 101](../../tutorials/ai-101.md#evidence) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
@@ -479,7 +479,7 @@ How much survives in the trained system? We tested all six pair prices, three re
 
 ## 19 · Why is the middle review price uncertain?
 
-**7:29–7:52** · Study results / 模拟结果
+**7:38–7:58** · Study results / 模拟结果
 
 **English**  
 With free pairs and a 96-percent expert, the trained gain falls then rises as review gets dearer. Different referral policies can produce that shape in theory. In these data the direct comparison between the endpoints and the middle includes zero, so this dip remains uncertain.
@@ -487,7 +487,7 @@ With free pairs and a 96-percent expert, the trained gain falls then rises as re
 **中文**  
 固定粒价为零、专家正确率 96%，随着复核费上升，训练净差先降后升。理论上，不同送审策略能产生这个形状。这批数据中，两端平均与中间的直接比较跨零，这个低谷仍有不确定性。
 
-*Compare a test of the dip with a test of one cell. / 区分低谷检验和单一格子的检验。*
+*Compare a test of the dip with a test of one cell. / 区分低谷检验和单一格子的检验。 Does paying for help change the best plan? / 两种约门办法有成本时，改变求助费可能改变最佳分工。*
 
 [AI 101](../../tutorials/ai-101.md#evidence) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 
@@ -505,7 +505,7 @@ Hold the pair price at zero and the expert at 96 percent. Across the three revie
 
 ## 20 · A better joint plan can change whom it pays to hire
 
-**7:52–8:13** · Study results / 模拟结果
+**7:58–8:17** · Study results / 模拟结果
 
 **English**  
 Why might staffing matter? A better joint plan can make a more reliable worker worth hiring. In this example the break-even price is 0.049 points per pair. Change the wages or error rates and the best staffing decision can change too.
@@ -513,7 +513,7 @@ Why might staffing matter? A better joint plan can make a more reliable worker w
 **中文**  
 为什么执行者重要？更好的联合方案可能使聘请更可靠的人变得合算。在这个算例里，粒价到每对 0.049 积分时打平。工资或执行误差改变，最合算的用人方案也可能改变。
 
-*Compare the best staffing choice within each menu. / 每种资源下分别选最佳用工。*
+*Compare the best staffing choice within each menu. / 每种资源下分别选最佳用工。 Who carries out each local choice? / 约定地点和实际到达是两件事。本地执行者可能出错。*
 
 [AI 101](../../tutorials/ai-101.md#staffing) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
@@ -531,7 +531,7 @@ Why employ an AI at one desk? Either a person or software can operate the same r
 
 ## 21 · Does a human–AI team gain more from a pair?
 
-**8:13–8:35** · Field test and discussion / 现场检验与讨论
+**8:17–8:38** · Field test and discussion / 现场检验与讨论
 
 **English**  
 A field test would compare two humans and a human–AI team, each with and without a ready pair. Give them the same cases and review rights. Record timing, errors, waiting and cost. A difference in gains then has an organizational explanation we can investigate.
@@ -539,7 +539,7 @@ A field test would compare two humans and a human–AI team, each with and witho
 **中文**  
 现场检验可以比较两个人和一人一机，两种团队各自再比较有无纠缠对。给它们相同案件与复核权，记录耗时、错误、等待和开支。增益若有不同，才有依据追问是哪项组织条件造成的。
 
-*Describe this as a proposed field comparison. / 明确说明这是待开展的现场比较。*
+*Describe this as a proposed field comparison. / 明确说明这是待开展的现场比较。 Keep the game fixed and change one worker / 保持约门规则和可见信息相同，只换一位执行者。*
 
 [AI 101](../../tutorials/ai-101.md#evidence) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Three game trees / 三棵博弈树](../../tutorials/one-claim.md)
 
@@ -557,7 +557,7 @@ How could a real institution tell? Keep case mix and review rights fixed. Compar
 
 ## 22 · What would a quantum pair be worth to your team?
 
-**8:35–9:00** · Field test and discussion / 现场检验与讨论
+**8:38–9:00** · Field test and discussion / 现场检验与讨论
 
 **English**  
 Return to Schelling’s travelers. They needed a way to coordinate. Our offices also need to decide who acts and what coordination is worth buying. AI changes execution. Entanglement changes which joint outcomes are attainable. Ronald Coase, the 1991 economics laureate, leaves the institutional question: which arrangement earns its cost?
@@ -565,7 +565,7 @@ Return to Schelling’s travelers. They needed a way to coordinate. Our offices 
 **中文**  
 回到谢林的两位旅人。他们要解决怎样才能相遇；今天的机构还要决定派谁执行、为哪种协调方式付费。AI 改变执行，纠缠改变能达到的联合结果。借用 1991 年经济学奖得主罗纳德·科斯关心的制度问题：把成本算上，哪种安排真正合算？
 
-*Finish on the person waiting for a correct decision. / 以等待正确决定的顾客收束。*
+*Finish on the person waiting for a correct decision. / 以等待正确决定的顾客收束。 Would the travelers pay for this resource? / 回到东门和西门。已经能约定同门时，还有什么理由购买协调资源？*
 
 [AI 101](../../tutorials/ai-101.md#evidence) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
@@ -591,7 +591,7 @@ Return to Aumann’s question about advice. A signal drawn in advance can recomm
 **中文**  
 回到奥曼提出的问题。事先抽出的信号可以分别建议两站采取不同动作，每站仍只掌握自己的记录。在四类等概率的教学博弈里，把经典本地计划随机混合，成功率最高仍是四分之三。要再称为相关均衡，还必须检查每个收到建议的人是否愿意照做。
 
-*Play the advance-plan clip and identify the information it uses. / 播放事前计划，指出它能用哪些信息。*
+*Play the advance-plan clip and identify the information it uses. / 播放事前计划，指出它能用哪些信息。 Would each traveler follow the recommendation? / 回到车站：若有人建议某扇门，每人有理由照做吗？*
 
 [Econ 101](../../tutorials/econ-101.md#advice) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Slide clip](../../../media/tutorials/econ.mp4)
 
@@ -609,7 +609,7 @@ Here is a replay of the distributed system. One record stays with the merchant a
 **中文**  
 这是分布式系统在案件里的回放。商户和平台分别持有一份记录，也各自有权提交本地动作。基准允许每站选择人或软件执行。动画里一人一机执行规则；改为两个人时，信息分隔和复核权仍然相同。
 
-*Replay once, naming the observation, executor and action at each site. / 回放时逐站指出信息、执行者与动作。*
+*Replay once, naming the observation, executor and action at each site. / 回放时逐站指出信息、执行者与动作。 A good gate plan still needs reliable execution / 约定同门，还要各自真的走到那里。*
 
 [AI 101](../../tutorials/ai-101.md#human-ai) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Slide clip](../../../media/tutorials/human-ai-claim.mp4)
 
@@ -627,7 +627,7 @@ What if we buy a phone line? A sends its own warning bit. When it arrives before
 **中文**  
 如果把钱花在电话上呢？甲只传自己看到的那一位。赶得上，乙就能选出一定得分的答案；迟到，双方按事先的备用计划做。四类案一样常见时，约 41.42% 的电话及时，就能与备好的理想纠缠对打平。换用项目存档中的模拟案件分布，打平点降到 38.02%。两种计算都假设费用相等，及时与否独立于线索。机构可以直接去量这个及时率。
 
-*If asked about 25%, it belongs to the three-room task on slide 27. / 25% 属于第 27 页的三房会合题。*
+*If asked about 25%, it belongs to the three-room task on slide 27. / 25% 属于第 27 页的三房会合题。 Could one timely message coordinate the desks? / 车站及时收到一个门名就能配合。支付案例的及时消息携带新警示。*
 
 [Econ 101](../../tutorials/econ-101.md#message-deadlines) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Three game trees / 三棵博弈树](../../tutorials/one-claim.md)
 
@@ -645,7 +645,7 @@ Could we just agree to give different answers? Yes, that wins today, but loses w
 **中文**  
 事先约好永远报不同的数，今天确实能赢，却会输掉双方都没警报的案子。四种线索一样常见，最好的事前计划赢 75%。再试试电话。假设两人交接时五次有四次赶上，发消息就能赢 95%。如果软件提早提交，五次交接只有一次赶上，发消息只能赢 80%。备好的理想纠缠对给两队的成功率都是 85.36%。把软件接口加快，发消息又会赢回来。及时率是用来讲机制的假设。
 
-*Keep the case fixed and compare the two handoff deadlines. / 请听众固定案件，只改交接是否赶得上。*
+*Keep the case fixed and compare the two handoff deadlines. / 请听众固定案件，只改交接是否赶得上。 One timely bit changes what a desk can know / 车站的消息能确定要去的门；这里的一位消息能给收件方补上事实。*
 
 [AI 101](../../tutorials/ai-101.md#when-quantum-helps) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
@@ -663,7 +663,7 @@ For a second illustration, picture two people in rooms one and two of a triangle
 **中文**  
 换个画面。两个人在三角形的 1 号房和 2 号房，都必须走一步。唯一能会合的去处是 3 号房。两根测量轴差六十度，读数相同的机会是四分之三。可“相同”包括 00 和 11，机会各半；00 是擦肩而过，只有 11 都走向 3 号房。所以这一对起点会合的概率是八分之三。把全部九种起点平均，才是十二分之七。讲概率，一定说清分母是谁。
 
-*Point first to both matching readouts and then to the single meeting leaf. / 先看两个相同读数，再看唯一的会合叶子。*
+*Point first to both matching readouts and then to the single meeting leaf. / 先看两个相同读数，再看唯一的会合叶子。 Meet at the same place, with different exits / 会合目标回到同一个地点。各自能走的出口取决于起点。*
 
 [Quantum 101](../../tutorials/quantum-101.md#triangle-rooms) · [Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Slide clip](../../../media/tutorials/triangle.mp4)
 
@@ -681,7 +681,7 @@ Here is the direct comparison that could disprove the idea that an AI always mak
 **中文**  
 这张表给出一个能推翻“有 AI，纠缠一定更有用”的检验。甲站的人有 95% 的机会把该做的动作做对，乙站若是同样可靠的人，使用纠缠对让团队正确率增加 8.39 个百分点。只换乙站：AI 若为 80%，增益就缩小；若也为 95%，就一样；若为 99%，就增大。这里的数都是我们设来讲机制的。哪一种像你的机构，要去测才知道。
 
-*Compare each row with the human–human baseline; these are gross percentage points. / 对照人人基线，单位是正确率的百分点。*
+*Compare each row with the human–human baseline; these are gross percentage points. / 对照人人基线，单位是正确率的百分点。 Compare two teams using the same gate rule / 用相同信息、动作和收益比较两组执行者。*
 
 [Worked case / 完整案例](../../tutorials/one-claim.md) · [AI 101 Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
@@ -699,7 +699,7 @@ What is the frontier we inherit? Economists studying recommendations ask which i
 **中文**  
 前人的成果把我们送到了哪一步？经济学研究中介能知道什么、别人为何听建议；量子与控制研究已经知道某些分布式博弈可以从纠缠获益；组织科学家做现场实验，随机安排谁与谁合作、谁能用 AI。我们借用这些成熟方法，再追问：当机构得付账、两队都能申请复核，在哪些条件下它还愿意采用量子资源？答案可以由现实里的到达时间、成本和执行差错来检验。
 
-*Use the bibliography and the three notebooks for questions after the talk. / 提问时可从文献和三份实验复算。*
+*Use the bibliography and the three notebooks for questions after the talk. / 提问时可从文献和三份实验复算。 What did each field add to the meeting puzzle? / 分别指出经济学、物理学和人工智能给会合问题增加了哪项分析。*
 
 [Worked case / 完整案例](../../tutorials/one-claim.md) · [AI 101 Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
@@ -717,7 +717,7 @@ Where can you try it yourself? Start with a payoff table in Nashpy, or give one 
 **中文**  
 想自己试，可以从熟悉的学科入手。用 Nashpy 改收益表，在 Gambit 给乙站一条新消息；在浏览器工具 Game Theory Explorer 打开博弈树，把乙本来分不清的节点拆开。用 PennyLane 转动测量方向，用 Mesa 在相同复核规则下换执行者。最后 MuJoCo 让两个模拟机器人把已经记录的动作演一遍。每种工具都在回答这件事的一个具体问题。
 
-*Open the lab links and ask the audience to predict the result before changing a control. / 打开本页实验，先请听众猜，再调参数。*
+*Open the lab links and ask the audience to predict the result before changing a control. / 打开本页实验，先请听众猜，再调参数。 Start the labs at the East and West gates / 从东门、西门开始，再动手改变物理资源和人员分工。*
 
 [Worked case / 完整案例](../../tutorials/one-claim.md) · [AI 101 Colab](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb)
 
@@ -735,7 +735,7 @@ The solution is a team optimum for a common-payoff Bayesian game. Enumerating th
 **中文**  
 我们的解是共同收益贝叶斯博弈的团队最优。枚举 16 格求最优，再用 Nashpy 单独检查偏离。若达到全局最优，允许的任何单边改动都无法获利，因此在给定策略空间内也是贝叶斯纳什均衡；只稳定却可能低效。完美贝叶斯均衡还要给出各信息集上的信念与序贯最优。奥曼的相关均衡则检验收到指令后愿不愿服从。纠缠读数本身不能证明这点。两站同收益时最优点对两站帕累托有效；申请人是否公平要看其结果。
 
-*Use the same optimization question for each resource menu. / 有无粒子分别求同一个优化问题。*
+*Use the same optimization question for each resource menu. / 有无粒子分别求同一个优化问题。 A stable gate choice and the best team plan / 车站先问谁会偏离，再问共同收益能否更高。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb)
 
@@ -753,7 +753,7 @@ Read a point on one curve as a promise to the applicant and a demand on the revi
 **中文**  
 曲线上的一个点既代表给申请人的服务水平，也代表专家办公室要接多少案。同一复核比例，曲线越高，办对越多；把目标定在 90%，横着读，两种方案所需复核率相差 27.79 个百分点。若全部送审，两条线在同一位专家的 96% 处相遇。这是随机分配复核的教学前沿，采购价另计入净收益。
 
-*Fix workload to compare vertically, then fix accuracy to compare horizontally. / 定工作量竖着比，定准确率横着比。*
+*Fix workload to compare vertically, then fix accuracy to compare horizontally. / 定工作量竖着比，定准确率横着比。 How often can every type of team succeed? / 像分别追踪从不同方向来的旅客，逐类检查谁能达成目标。*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb)
 
@@ -771,7 +771,7 @@ Each panel holds local pair success fixed. Each curve chooses one expert accurac
 **中文**  
 每个面板固定本地用对成功率，每条曲线固定一种专家正确率。横轴是复核费，纵轴是粒价。曲线下面才同时胜过经典本地办理和专家复核。曲线变平，意味着最强备选已经换成本地经典方案。到了真实机构，需要先测两种成功率、是否赶得上时限和相关费用，再定位这家机构处在哪个区域。
 
-*Trace the boundary and name the binding alternative. / 指着边界说明是哪条备选路线决定它。*
+*Trace the boundary and name the binding alternative. / 指着边界说明是哪条备选路线决定它。 Which coordination resource earns its cost? / 用车站的选择逻辑收束：共同获益是否足以支付新增成本？*
 
 [Team optimum and proofs / 团队最优与证明](../../tutorials/adoption-theory.md) · [Econ lab](../../tutorials/notebooks/econ-101.ipynb) · [Welfare lab](../../tutorials/notebooks/ai-101.ipynb) · [Full adoption region and 90 validations](../../tutorials/adoption-theory.md#region)
 

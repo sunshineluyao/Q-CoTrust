@@ -21,6 +21,16 @@ Before either desk sees its private flag, give each desk one half of a specially
 | [2 · How can a pair be entangled? 两者怎样才算纠缠？](#pair) | Prepare a Bell pair and derive all four joint probabilities. 从制备到推导四种联合概率。 |
 | [3 · Which probabilities earn a payoff? 哪些概率会变成收益？](#games) | Distinguish 3/4, 3/8 and 7/12, and solve the two-desk case. 分清这三个分数，再解两站核查案。 |
 
+<a id="hundred"></a>
+
+### Read two digits, then count a hundred trials / 先读两位，再数一百次
+
+The first digit is the left desk’s reading, the second is the right desk’s reading. On slide 3, 01 would mean East then West. For the Bell pair, 01 means left reads 0 and right reads 1. With the same standard setting, only 00 and 11 occur, each with probability one half. A shared coin can reproduce these two outcomes at one setting. / 左右两位写的是两站读数。用同一标准设置，两边总相同，00、11 各一半。
+
+On slide 11 keep the receipt warning and the ledger free of a warning. A correct XOR answer now requires different readings. For the prepared Bell state and the local settings used for this case, 01 and 10 together account for about **85 of every 100** in expectation. Matching readings miss the warning about **15 times**. Counts in a sampled batch vary. The benchmark’s best classical **75%** uses all four equally likely record types; always pressing different buttons would solve this one known type. / 第 11 页只重复一种案情。第 12 页才要求同一套本地策略面对全部四种等概率输入。
+
+[Run the expected-versus-sampled comparison](notebooks/quantum-101.ipynb) · [Bell game, IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/chsh-game)
+
 <a id="qubit"></a>
 
 ## 1 · What does one measurement of one qubit tell us? 测一次量子比特能知道什么？
