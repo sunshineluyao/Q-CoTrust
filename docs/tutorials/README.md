@@ -18,11 +18,21 @@ Two desks must check **one claim** before a deadline. Each sees one private flag
 
 [Talk slides, bilingual script and slide-by-slide films / 幻灯片、双语讲稿与分镜动画](../talks/satquml/README.md)
 
+[Follow one claim through three game trees / 沿三棵博弈树核查同一案](one-claim.md) · [Matched staffing experiment / 人人与人机的配对实验](notebooks/ai-101.ipynb)
+
+### What each discipline contributes / 三门学科各答一问
+
+| Discipline | Object we change | What the institution learns |
+| --- | --- | --- |
+| Economics · 经济学 | Compare feasible local strategies respecting private information; check unilateral deviations separately. | Which rule maximizes net team value, and who gains across case types? [Definition, pseudocode and an exact solution](adoption-theory.md#team101) |
+| Quantum information · 量子信息 | Switch the attainable distribution of two actions by changing local measurements on a Bell pair. | When does a pair improve coordination with no timely message? [Three trees and mathematical bounds](one-claim.md) |
+| Distributed AI and organization · 分布式 AI 与组织 | Change local human/AI execution, physical supply or review rights one at a time. | Does local handling justify the price and save expert work under fair access? [Prices and workload frontier](adoption-theory.md#welfare) |
+
 ### Launch a notebook / 打开独立的 Colab 实验
 
 Choose a CPU runtime and run the cells in order. Each notebook installs its own packages and includes its teaching inputs. For a private repository, use the authorized GitHub account or download the notebook and use **File → Upload notebook** in Colab. / 每本自含输入，按顺序运行即可。私有仓库需用有权访问的账号，也可下载后在 Colab 选择「文件 → 上传笔记本」。
 
-- [Econ · Nashpy equilibrium solver](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Download / 下载](notebooks/econ-101.ipynb)
+- [Econ · team optimum with NumPy/HiGHS and best-response checks with Nashpy](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Download / 下载](notebooks/econ-101.ipynb)
 - [Quantum · PennyLane circuit and moving axes](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Download / 下载](notebooks/quantum-101.ipynb)
 - [AI · Mesa organizations and MuJoCo replay](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/ai-101.ipynb) · [Download / 下载](notebooks/ai-101.ipynb)
 
@@ -82,16 +92,12 @@ The install reads the project’s pinned packages. The labs then run offline on 
 
 | Slides / 页 | Questions / 问题 | Tutorial / 去哪里看 |
 | --- | --- | --- |
-| 1–2 | Why coordinate? When do a landmark, a lottery or talking help? / 协调为何难？地标、抽签、沟通分别有何用？ | [Players and payoffs](econ-101.md#players) · [Advice and obedience](econ-101.md#advice) |
-| 3 | What makes the system distributed? Could two humans use the same pair? / 这套人机系统哪里是分布式？两个人也能用吗？ | [Human at A, AI at B](ai-101.md#human-ai) · [Watch the two local readers](../../media/tutorials/human-ai-claim.mp4) |
-| 4–5 | What exactly is the claim? Who sees each flag, who acts and who may review? / 一案如何办？谁看见、谁执行、谁复核？ | [Game and payoff matrix](econ-101.md#private-clues) · [Information and timing](ai-101.md#system) |
-| 6–8 | What are a qubit, a Bell pair and a measurement? Can either side send its clue? / 什么是量子比特、贝尔对与测量？能传线索吗？ | [One qubit](quantum-101.md#qubit) · [Derivation and no-signalling](quantum-101.md#pair) |
-| 9 | When does the pair beat a message for two humans or a human and an AI? / 两人或人机团队什么时候用纠缠比发消息合算？ | [Message timing and the 41.42% cutoff](ai-101.md#when-quantum-helps) · [Classical bound](econ-101.md#private-clues) · [Four local settings](quantum-101.md#games) |
-| 10–12 | What do A, I and T buy? Which baseline is fair? How are prices read? / 三个开关买到什么？价格与公平对照怎么看？ | [Matched results and price grid](ai-101.md#evidence) |
-| 13 | How can switching routes change staffing? Who pays for mistakes? / 换协调方式为何影响人机分工？ | [Staffing and reservation price](ai-101.md#staffing) |
-| 14–15 | What would a real institution measure? Who has access to review? / 实际应测什么、谁得到复核？ | [Field-test exercise](ai-101.md#evidence) |
-| 16 · Q&A | How often must a bit arrive on time to beat the ideal pair? / 一位消息多常准时才值得？ | [ClaimVerify 41.42% and triangle 25%](econ-101.md#message-deadlines) |
-| 17 · Q&A | Can entanglement act as Aumann’s random device? What if a mediator knows both inputs? / 纠缠算相关装置吗？中介若知道两条线索呢？ | [Classical advice](econ-101.md#advice) · [Classical bound](econ-101.md#private-clues) · [Quantum law](quantum-101.md#games) |
-| 18 · Q&A | Why are equal readouts 3/4 but meeting only 3/8 for starts (1,2)? / 起点为 (1,2)，读数相同为何只有一半能会合？ | [One start and nine starts](quantum-101.md#triangle-rooms) · [Triangle film](../../media/tutorials/triangle.mp4) |
+| 1–5 | Why do both offices need a plan if each can read its own record? / 为什么两地各自能查仍需要协调？ | [Players, matrix and information sets](econ-101.md#players) · [Same claim in a distributed system](ai-101.md#human-ai) |
+| 6–9 | What does an entangled pair change in a game tree? / 纠缠改变哪几个结局的概率？ | [Qubits, measurement and Bell states](quantum-101.md#qubit) · [Three trees](one-claim.md) |
+| 10–13 | Who chooses, who executes, when can local handling replace expert review? / 谁选择、谁执行、何时省下人工复核？ | [Team optimum, price thresholds and 96%](adoption-theory.md) |
+| 14–16 | Which outcomes improve at equal workload or equal prices? / 同等资源下谁获益？ | [Fairness and Pareto curves](adoption-theory.md#welfare) · [Archived results and intervals](ai-101.md#evidence) |
+| 17–19 | Does an AI change the pair’s value once all costs are counted? / 计入全部成本，人机分工改变什么？ | [Staffing and break-even price](ai-101.md#staffing) · [Field design](one-claim.md) |
+| 20–22 · Q&A | What happens when a bit arrives in time? Why is the triangle probability 3/8? / 通信是否赶得上？三角形为何是 3/8？ | [Message timing](econ-101.md#message-deadlines) · [Triangle derivation](quantum-101.md#triangle-rooms) |
+| 23–27 · Q&A | Which worker matters, which open tool should we use, and which equilibrium is justified, and how do we read the frontier? / 换人、换工具、选解概念各意味着什么？ | [Matched staffing and software](one-claim.md#labs) · [Team-optimal rule](adoption-theory.md#team101) · [Slides and script](../talks/satquml/speaker-script.md#slide-26) |
 
 [Paper and workshop record](https://openreview.net/forum?id=meGaGboi1G) · [30-second robot film and captions](../../media/highlight/README.md) · [Project glossary](../GLOSSARY.md)

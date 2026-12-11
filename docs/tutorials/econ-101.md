@@ -1,10 +1,15 @@
 # Econ 101 · How can two people coordinate? 两个人怎样配合？
 
+**Economics asks what the two offices can agree to before either record arrives.** Write their complete local rules, score the 16 combinations, and identify the team optimum. Use NumPy for the maximum, SciPy/HiGHS for the best worst-type service, and Nashpy to check unilateral best replies in the two-player game. Aumann's obedience condition asks a further question about following advice. / 经济学先求团队共同净值，再区分单边稳定和收到建议后的服从。 [Definitions and pseudocode](adoption-theory.md#team101) · [Fairness and frontier](adoption-theory.md#welfare) · [Harsanyi](https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/lecture/) · [Anufriev et al., *Economic Journal*, 2026](https://doi.org/10.1093/ej/ueag123)
+
+
 [Course map / 导读](README.md) · [Quantum 101 / 量子篇](quantum-101.md) · [AI 101 / 人机篇](ai-101.md)
+
+[Follow one claim through three game trees / 沿三棵博弈树核查同一案](one-claim.md) · [Matched staffing experiment / 人人与人机的配对实验](notebooks/ai-101.ipynb)
 
 [Open the Nashpy Colab / 打开互动实验](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb) · [Notebook / 笔记本](notebooks/econ-101.ipynb)
 
-[Talk and bilingual speaker cues · slides 1–5, 16–17 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Econ-101.mp4)
+[Talk and bilingual speaker cues · slides 1–5, 9, 20–21 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Econ-101.mp4)
 
 Two robots carry out decisions for two verification desks. One desk flags a contradiction and the other does not. A timely message can transmit a fresh flag. A plan agreed in advance must work across the possible flags. To see the difference, start with the simplest version: the two robots only need to choose the same output gate. Then restore the private clues and the claim’s actual scoring rule.
 
@@ -123,8 +128,8 @@ Let $q$ be the probability that A’s one-way message reaches B before they must
 
 | Game / 游戏 | Late bit / 迟到 | On-time bit / 准时 | Attempted message / 尝试传话 | Tie with the pair / 与理想对打平的及时率 |
 | --- | ---: | ---: | --- | --- |
-| ClaimVerify, four equally likely flag pairs / 四类等概率核查案 | $3/4$ | $1$ | $3/4+q/4$ | $q=\sqrt{2}-1\approx41.42\%$ (slide 16) |
-| Triangle, nine equally likely starts / 九种等概率起点 | $5/9$ | $2/3$ | $5/9+q/9$ | $q=1/4=25\%$ (slide 18) |
+| ClaimVerify, four equally likely flag pairs / 四类等概率核查案 | $3/4$ | $1$ | $3/4+q/4$ | $q=\sqrt{2}-1\approx41.42\%$ (slide 20) |
+| Triangle, nine equally likely starts / 九种等概率起点 | $5/9$ | $2/3$ | $5/9+q/9$ | $q=1/4=25\%$ (slide 22) |
 
 For ClaimVerify, A sends its flag and always outputs 0. If the bit arrives, B outputs the OR of the two flags. If late, B outputs 1. Set $3/4+q/4=(1+1/\sqrt{2})/2$ and solve for $q$. For the triangle, set $5/9+q/9=7/12$. The two thresholds answer questions with different winning actions. / 核查案里，甲发自己的线索并一直报 0。及时，乙按两条线索的“或”作答；迟到，乙报 1。三间房统计的是会合。把两行各自的传话成功率和对应的纠缠成功率画在一起，就能读出两个交点。[Compare both in Colab / 在 Colab 中比较](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/econ-101.ipynb)
 
