@@ -5,11 +5,15 @@
 **Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark**  
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
-Slides 1–22 form a nine-minute talk in one language. Slides 23–33 are for discussion. / 主讲为第 1–22 页，单语约九分钟。第 23–33 页供问答。
+The 10-minute slot uses 13 slides and a nine-minute speaking route, leaving one minute for pauses. Choose one language. / 十分钟场次主讲 13 页，单语口播九分钟，预留一分钟。
 
-[PowerPoint with ten embedded films](Q-CoTrust-SaTQuML-Slides.pptx) · [Slides as PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Bilingual speaker script (PDF)](Q-CoTrust-SaTQuML-Speaker-Script.pdf) · [English and Chinese script by slide](speaker-script.md)
+1 → 2 → 3 → 5 → 6 → 7 → 10 → 11 → 13 → 14 → 18 → 20 → 22
 
-The opening moves from Schelling’s station to a human and an AI at two desks. Slide 6 gives truthful raw reporting to an authorized OR receiver. Slide 7 introduces the fixed XOR benchmark and a documented use of XOR for disagreement review. / 第 6 页让平台直接汇总原始标记，四种全对。第 7 页才加上固定异或的假设，并解释实际筛查机构为何用异或识别意见分歧。
+[13-slide presentation PDF](Q-CoTrust-SaTQuML-10min.pdf) · [Two-page speaking cards in English and Chinese](Q-CoTrust-SaTQuML-10min-Notes.pdf)
+
+[PowerPoint with twelve embedded films](Q-CoTrust-SaTQuML-Slides.pptx) · [Slides as PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Bilingual speaker script (PDF)](Q-CoTrust-SaTQuML-Speaker-Script.pdf) · [English and Chinese script by slide](speaker-script.md)
+
+The opening moves from Schelling’s station to a human and an AI at two desks. Slide 6 gives truthful raw reporting to an authorized OR receiver. Slide 7 compares the green diagonals and introduces the classical XOR rule and a documented use of XOR for disagreement review. / 第 6 页让平台直接汇总原始标记，四种全对。第 7 页才加上固定异或的假设，并解释实际筛查机构为何用异或识别意见分歧。
 
 ### Watch, then run the same example / 先观看，再复算
 
@@ -30,25 +34,25 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | Page / 页 | Talk / 演讲 | Reproduce / 复算 | Watch / 观看 |
 | ---: | --- | --- | --- |
 | 1 | [Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark](speaker-script.md#slide-1) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
-| 2 | [Four laureates on how we coordinate](speaker-script.md#slide-2) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
+| 2 | [Four Nobel laureates in economics on coordination](speaker-script.md#slide-2) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 3 | [If both people want to meet, why can they still miss?](speaker-script.md#slide-3) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 4 | [Why can a team with one goal still fail?](speaker-script.md#slide-4) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 5 | [What is a distributed human–AI decision system?](speaker-script.md#slide-5) | [Distributed information and authority / 分布式信息与行动权](../../tutorials/ai-101.md#distributed-first) | [Human and Unitree G1 / 人与人形机器人](../../../media/tutorials/humanoid-handoff.mp4) |
 | 6 | [Can the platform just combine the two warnings?](speaker-script.md#slide-6) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Timely raw flags and OR / 原始标记及时汇总](../../../media/tutorials/opening.mp4) |
-| 7 | [Why do different buttons sometimes win?](speaker-script.md#slide-7) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [When raw 11 fails under XOR / 固定异或为何可能漏报](../../../media/tutorials/claim-round.mp4) |
+| 7 | [Can we win by matching, just as at the station?](speaker-script.md#slide-7) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Same-answer diagonal / 同答案对角线](../../../media/tutorials/claim-round.mp4) |
 | 8 | [What can each office know when it chooses?](speaker-script.md#slide-8) | [AI 101](../../tutorials/ai-101.md#system) | — |
 | 9 | [What does measuring one qubit tell us?](speaker-script.md#slide-9) | [Quantum 101](../../tutorials/quantum-101.md#qubit) | [One qubit / 一个量子比特](../../../media/tutorials/qubit.mp4) |
 | 10 | [What do two desks read from one Bell pair?](speaker-script.md#slide-10) | [Quantum 101](../../tutorials/quantum-101.md#pair) | [Prepare a Bell pair / 制备贝尔对](../../../media/tutorials/bell.mp4) |
 | 11 | [What happens in 100 repeats of one warning case?](speaker-script.md#slide-11) | [Quantum 101](../../tutorials/quantum-101.md#games) | [Choose the local axes / 本地选择测量轴](../../../media/tutorials/measurement.mp4) |
 | 12 | [What can the offices coordinate without a call?](speaker-script.md#slide-12) | [Econ 101](../../tutorials/econ-101.md#advice) | — |
-| 13 | [How do the two desks choose, act and request review?](speaker-script.md#slide-13) | [AI 101](../../tutorials/ai-101.md#system) | [An execution error / 一次执行差错](../../../media/tutorials/ai.mp4) |
-| 14 | [Where does a pair strictly improve team value?](speaker-script.md#slide-14) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
+| 13 | [What does it mean to separate the three roles?](speaker-script.md#slide-13) | [AI 101](../../tutorials/ai-101.md#system) | [Three roles in one claim / 同一案件的三个职责](../../../media/tutorials/ai.mp4) |
+| 14 | [Where does a pair strictly improve team value?](speaker-script.md#slide-14) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | [Play price comparison](../../../media/tutorials/adoption-price.mp4) |
 | 15 | [Which values of one parameter favor the pair?](speaker-script.md#slide-15) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
 | 16 | [When does a better expert change the decision?](speaker-script.md#slide-16) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
 | 17 | [Who gains, and how much expert work is saved?](speaker-script.md#slide-17) | [Theory and derivation](../../tutorials/adoption-theory.md#welfare) | — |
-| 18 | [What happened across all 90 trained settings?](speaker-script.md#slide-18) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | — |
+| 18 | [When did the full system earn more?](speaker-script.md#slide-18) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | [Play 90 conditions](../../../media/tutorials/adoption-results.mp4) |
 | 19 | [Why is the middle review price uncertain?](speaker-script.md#slide-19) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | — |
-| 20 | [A better joint plan can change whom it pays to hire](speaker-script.md#slide-20) | [AI 101](../../tutorials/ai-101.md#staffing) | — |
+| 20 | [What does this benchmark add to coordination research?](speaker-script.md#slide-20) | [Working paper, Figure 1](../../working-paper/Q-CoTrust-Singapore-Working-Paper.pdf#page=6) | — |
 | 21 | [Does a human–AI team gain more from a pair?](speaker-script.md#slide-21) | [AI 101](../../tutorials/ai-101.md#evidence) | — |
 | 22 | [What would a quantum pair be worth to your team?](speaker-script.md#slide-22) | [AI 101](../../tutorials/ai-101.md#evidence) | — |
 | 23 | [What advice could the two offices agree on in advance?](speaker-script.md#slide-23) | [Econ 101](../../tutorials/econ-101.md#advice) | [One advance plan / 一套事前计划](../../../media/tutorials/econ.mp4) |
@@ -74,7 +78,7 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | Triangle, fixed ordered starts (1,2), 60° apart (slide 27) | Equal readouts versus a meeting in room 3 | Equal readouts = 3/4. Only 11 meets = 3/8. |
 | Triangle, nine equally likely starts (slide 27) | Average meeting probability; equal-cost message tie | 5/9 no message, 7/12 ideal pair, 2/3 always-timely bit. The attempted bit ties at 25% on time. |
 | Historical reference setting for three simulated tasks (the full grid is on slide 18) | Full minus classical net value per case with equal safeguards | −0.003 with paired 95% interval [−0.009,+0.003]. |
-| Worked staffing exercise (slide 20) | Pair fee at which the best staffing plans tie | 0.049 point, using 0.75 and 0.85 as the intended success rates. |
+| Worked staffing exercise (slide 20 backup notes) | Pair fee at which the best staffing plans tie | 0.049 point, using 0.75 and 0.85 as the intended success rates. |
 
 [Archived organizational results](../../../results/camera_ready_sensitivity/matched_role_contrasts.csv) · [Triangle protocol controls](../../../results/robot_pilot_v1/protocol_bounds.csv) · [Workshop paper](https://openreview.net/forum?id=meGaGboi1G)
 

@@ -2,20 +2,22 @@
 
 <a id="history"></a>
 
-## Four economists and the decisions they studied / 四位经济学奖得主分别问了什么？
+## Four economists and the decisions they studied / 四位诺贝尔经济学奖得主分别问了什么？
+
+The Nobel Prize in Economics is the common name for The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel. / “诺贝尔经济学奖”的正式名称是“瑞典中央银行纪念阿尔弗雷德·诺贝尔经济学奖”。 [Nobel Prize educational materials](https://www.nobelprize.org/uploads/2021/10/Speakersmanuscript_Economicsciences_2021_Nobelprizelessons.pdf)
 
 Game theory studies choices whose consequences depend on what other people choose. John von Neumann and Oskar Morgenstern’s 1944 book helped establish that framework. A **player** chooses, a **strategy** tells the player what to do with the information available, and a **payoff** measures how the player values the result. A coordination game rewards actions that fit together. [Harsanyi’s historical account](https://www.nobelprize.org/uploads/2018/06/harsanyi-lecture.pdf)
 
 | Scholar and work / 学者与著作 | Representative decision / 决策问题 | What the idea adds / 学到了什么 |
 | --- | --- | --- |
-| John Nash · 1950 · economics prize 1994 / 纳什 | If both travelers choose East, would either switch alone? 两人都选东门时，一人改选是否划算？ | An equilibrium tests whether a unilateral change pays. A game may have several equilibria. [Nash, *PNAS*](https://doi.org/10.1073/pnas.36.1.48) |
-| Thomas Schelling · 1960 · economics prize 2005 / 谢林 | Two people want to meet in New York. Where will both look if they never agreed on a place? 没约地点的两个人，在纽约会去哪找对方？ | A focal point is a choice each expects the other to recognize. [*The Strategy of Conflict*](https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=bHAkAQAAIAAJ) |
-| John Harsanyi · 1967–68 · economics prize 1994 / 哈萨尼 | How would you bid if only your rival knew their valuation? 你不知道对手给物品的估值，怎样出价？ | A Bayesian game specifies private types and beliefs. A strategy may depend on the player’s own type. The auction illustrates the idea. [Harsanyi, *Management Science*](https://doi.org/10.1287/mnsc.14.3.159) |
-| Robert Aumann · 1974 · economics prize 2005 / 奥曼 | A mediator tells one participant to wait. After hearing this advice, would that person follow it? 协调者建议你等：遵从建议合算吗？ | Correlated equilibrium requires that following each recommendation be optimal given what the recipient knows. [Aumann, *Journal of Mathematical Economics*](https://doi.org/10.1016/0304-4068(74)90037-8) |
+| John Nash · 1950 · 1994 Nobel Prize in Economics / 纳什 | If both travelers choose East, would either switch alone? 两人都选东门时，一人改选是否划算？ | An equilibrium tests whether a unilateral change pays. A game may have several equilibria. [Nash, *PNAS*](https://doi.org/10.1073/pnas.36.1.48) |
+| Thomas Schelling · 1960 · 2005 Nobel Prize in Economics / 谢林 | Two people want to meet in New York. Where will both look if they never agreed on a place? 没约地点的两个人，在纽约会去哪找对方？ | A focal point is a choice each expects the other to recognize. [*The Strategy of Conflict*](https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=bHAkAQAAIAAJ) |
+| John Harsanyi · 1967–68 · 1994 Nobel Prize in Economics / 哈萨尼 | How would you bid if only your rival knew their valuation? 你不知道对手给物品的估值，怎样出价？ | A Bayesian game specifies private types and beliefs. A strategy may depend on the player’s own type. The auction illustrates the idea. [Harsanyi, *Management Science*](https://doi.org/10.1287/mnsc.14.3.159) |
+| Robert Aumann · 1974 · 2005 Nobel Prize in Economics / 奥曼 | A mediator tells one participant to wait. After hearing this advice, would that person follow it? 协调者建议你等：遵从建议合算吗？ | Correlated equilibrium requires that following each recommendation be optimal given what the recipient knows. [Aumann, *Journal of Mathematical Economics*](https://doi.org/10.1016/0304-4068(74)90037-8) |
 
-The dates of the work differ from the dates of the prizes. Harsanyi, Nash and Reinhard Selten shared the 1994 prize for equilibrium analysis. Aumann and Schelling shared the 2005 prize for game-theoretic work on conflict and cooperation. 年份先后梳理的是著作，不意味着后来的概念取代了早先的概念。 [1994 prize](https://www.nobelprize.org/prizes/economic-sciences/1994/summary/) · [2005 prize and background](https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2005.pdf)
+The dates of the work differ from the dates of the prizes. Harsanyi, Nash and Reinhard Selten shared the 1994 Nobel Prize in Economics for equilibrium analysis. Aumann and Schelling shared the 2005 Nobel Prize in Economics for game-theoretic work on conflict and cooperation. 年份先后梳理的是著作，不意味着后来的概念取代了早先的概念。 [1994 Nobel Prize in Economics](https://www.nobelprize.org/prizes/economic-sciences/1994/summary/) · [2005 Nobel Prize in Economics and background](https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2005.pdf)
 
-**The bridge to human–AI decisions.** In parallel, Jacob Marschak (1955) and Roy Radner (1962) studied a team with a common objective and different local information. The team chooses local decision rules in advance to maximize expected shared payoff. Herbert Simon studied how organizations decide with limited time and attention. He shared the 1975 Turing Award with Allen Newell and received the 1978 economics prize. Together these questions motivate examining which executor is assigned to each site and which information it can use. / 目标一致不保证信息共享。先问各处根据什么信息选行动，再问应由哪位人或哪个软件来执行。 [Marschak](https://doi.org/10.1287/mnsc.1.2.127) · [Radner](https://doi.org/10.1214/aoms/1177704455) · [Newell & Simon’s Turing lecture](https://doi.org/10.1145/360018.360022) · [Simon’s economics lecture](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf) · [Distributed human–AI system](ai-101.md#distributed-first)
+**The bridge to human–AI decisions.** In parallel, Jacob Marschak (1955) and Roy Radner (1962) studied a team with a common objective and different local information. The team chooses local decision rules in advance to maximize expected shared payoff. Herbert Simon studied how organizations decide with limited time and attention. He shared the 1975 ACM A.M. Turing Award in computing with Allen Newell and received the 1978 Nobel Prize in Economics. Together these questions motivate examining which executor is assigned to each site and which information it can use. / 目标一致不保证信息共享。先问各处根据什么信息选行动，再问应由哪位人或哪个软件来执行。 [Marschak](https://doi.org/10.1287/mnsc.1.2.127) · [Radner](https://doi.org/10.1214/aoms/1177704455) · [Newell & Simon’s Turing lecture](https://doi.org/10.1145/360018.360022) · [Simon’s economics lecture](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf) · [Distributed human–AI system](ai-101.md#distributed-first)
 
 
 
@@ -59,12 +61,12 @@ Read one cell aloud. A goes East, B goes West, so the pair of payoffs is (0, 0).
 
 读一个格子：A 去东门，B 去西门，收益为 (0, 0)，前一个数属于 A，后一个属于 B。**纳什均衡**指给定对方的选择，任何一人单独改选都不能让自己得分更高。同去东门、同去西门都是均衡。可两个答案都讲得通，朋友依然可能走散。谢林说的**焦点**，是双方都预期对方也会想到的选项，例如东门有一座人人认得的大钟。
 
-| Economics laureates / 经济学奖得主 | The question their work helps us ask / 怎样用到这堂课 |
+| Nobel laureates in economics / 诺贝尔经济学奖得主 | The question their work helps us ask / 怎样用到这堂课 |
 | --- | --- |
 | John Nash, John Harsanyi and Reinhard Selten (1994) | Nash asks whether a unilateral change pays. Harsanyi models privately known types. Selten studies the credibility of plans once play reaches a later decision. / 纳什问单方改选是否合算；哈萨尼把私人信息写进博弈；泽尔滕追问轮到后续决策时计划是否可信。 |
 | Thomas Schelling and Robert Aumann (2005) | Schelling explains how shared expectations can pick a meeting place. Aumann asks when players have an incentive to follow correlated advice. / 谢林解释共同预期怎样帮人选地点；奥曼问怎样的相关建议能让人愿意遵从。 |
 
-[1994 prize and contributions](https://www.aeaweb.org/articles?id=10.1257/jep.11.3.159) · [2005 prize background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf)
+[1994 Nobel Prize in Economics and contributions](https://www.aeaweb.org/articles?id=10.1257/jep.11.3.159) · [2005 Nobel Prize in Economics background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf)
 
 ![A chooses East or West. B chooses without observing A. Both-East and both-West pay one to each. A dashed line joins B’s two decision nodes.](figures/gate-tree.svg)
 
@@ -112,6 +114,8 @@ A **message** can carry information its sender has just learned. Cheap talk is a
 Each desk returns a bit, $a$ or $b$. The symbol $\oplus$ (XOR) is 1 when the two bits differ, 0 when they match. The symbol $\lor$ (OR) is 1 when at least one flag is 1. The simulated team wins when $a\oplus b=x\lor y$. The **pair of bits** encodes the team answer. A single bit from one desk cannot be read as a verdict in isolation.
 
 两站分别交回 $a,b$ 两个比特。$\oplus$ 叫“异或”，两位不同得 1，相同得 0。$\lor$ 叫“或”，至少有一个标记是 1 就得 1。判分规则是 $a\oplus b=x\lor y$。两个结果**合起来**编码答案。例如一站报 1，并不能单独解释成整条消息是假的。
+
+**Match the green diagonal / 相同就赢。** At the station, compare the two destinations. In ClaimVerify, compare the required answer with the reported answer. Warning/warning and no warning/no warning win. The evidence fixes the row before the team report is scored. OR asks whether either record warns. XOR (exclusive OR) asks whether two buttons differ. Both are classical logic. / 车站比较两人的目的地，核查比较证据要求的答案与实际报告。两者各自相同就赢。只有两份记录合起来才能确定核查表的行。[Classical XOR truth table, NIST](https://csrc.nist.gov/glossary/term/exclusive_OR) · [Same-destination robot game](quantum-101.md#games)
 
 **Station and claim, one notation.** At the station the actions $a,b$ must match. In the two-desk benchmark they must jointly encode the warning in the two records $x,y$. Direct reporting to a timely OR receiver gets all four flag pairs right. Under the assumed XOR receiver, buttons must differ when either record warns and match when neither warns. A missed warning and a false warning are both errors. / 同门会合与报对警示使用同一对动作符号，得分的具体条件由任务决定。[Truth table, clinical comparison and simulation](one-claim.md#decode)
 
@@ -235,7 +239,7 @@ The triangle gives $5/9$ and $2/3$. At the gates, a single pair of matching acti
 - Aumann, R. J. (1974). Subjectivity and correlation in randomized strategies. *Journal of Mathematical Economics*, 1, 67–96. [DOI](https://doi.org/10.1016/0304-4068%2874%2990037-8)
 - Aumann, R. J. (1987). Correlated equilibrium as an expression of Bayesian rationality. *Econometrica*, 55, 1–18. [DOI](https://doi.org/10.2307/1911154)
 - Cooper, R., DeJong, D. V., Forsythe, R., & Ross, T. W. (1992). Communication in coordination games. *Quarterly Journal of Economics*, 107, 739–771. [Publisher](https://academic.oup.com/qje/article-abstract/107/2/739/1838346)
-- Royal Swedish Academy of Sciences (1994, 2005). Harsanyi, Nash and Selten shared the 1994 prize for equilibrium analysis in noncooperative games. Aumann and Schelling shared the 2005 prize for game-theoretic work on conflict and cooperation. 1994 年与 2005 年的奖项覆盖这些学者更广泛的贡献。[1994 prize announcement](https://www.nobelprize.org/prizes/economic-sciences/1994/summary/) · [2005 scientific background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf)
+- Royal Swedish Academy of Sciences (1994, 2005). Harsanyi, Nash and Selten shared the 1994 Nobel Prize in Economics for equilibrium analysis in noncooperative games. Aumann and Schelling shared the 2005 Nobel Prize in Economics for game-theoretic work on conflict and cooperation. 1994 年与 2005 年的奖项覆盖这些学者更广泛的贡献。[1994 Nobel Prize in Economics announcement](https://www.nobelprize.org/prizes/economic-sciences/1994/summary/) · [2005 scientific background](https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf)
 - Brunner, N., & Linden, N. (2013). Connection between Bell nonlocality and Bayesian game theory. *Nature Communications*, 4, 2057. [DOI](https://doi.org/10.1038/ncomms3057)
 - Tucker, J., Strange, P., Mironowicz, P., & Quintanilla, J. (2024). Quantum-assisted rendezvous on graphs. *New Journal of Physics*, 26, 093038. [Full text, `3.1](https://arxiv.org/html/2405.14951v3#S3.SS1)
 - Zhang, L. (2026). *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS SaTQuML workshop. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Exact protocol controls](../../results/robot_pilot_v1/protocol_bounds.csv)

@@ -10,7 +10,7 @@ Each commits a local action before the records can be pooled.
 Two desks and one shared outcome. What could they decide together?
 
 00:00:08.000 --> 00:00:08.670
-The same two desks. First allow direct reporting.
+Same desks. Direct reporting.
 
 00:00:08.670 --> 00:00:11.300
 The receipt has a warning. The ledger has no warning.
@@ -19,7 +19,7 @@ The receipt has a warning. The ledger has no warning.
 Only the merchant’s one-bit flag needs to reach the platform in time.
 
 00:00:13.400 --> 00:00:16.000
-Direct OR gives the right answer on all four flag pairs, with accurate and timely reports.
+OR is classical logic. Either warning is enough. Timely, truthful reports answer all four cases.
 
 00:00:16.000 --> 00:00:19.000
 Before the claim arrives, give one qubit of a Bell pair to each local reader.
@@ -33,14 +33,11 @@ The local flags set measurement angles of 90 and minus 45 degrees. Each local re
 00:00:25.000 --> 00:00:31.000
 One possible reading is 0 at A and 1 at B. The human and AI commit those actions. The team succeeds.
 
-00:00:31.000 --> 00:00:35.000
-Each desk selects a person or AI to carry out its local action.
+00:00:31.000 --> 00:00:34.000
+A chooses local rules for the two desks. On its own this is an analytical model.
 
-00:00:35.000 --> 00:00:39.000
-The plan calls for 0 and 1. If A flips by mistake, the outputs match and the claim fails.
+00:00:34.000 --> 00:00:37.000
+I supplies simulated pairs. They can run out, lose quality or cost too much.
 
-00:00:39.000 --> 00:00:43.500
-Both institutions allow eligible high-risk cases to go to a reviewer. Review succeeds with probability 0.96 here.
-
-00:00:43.500 --> 00:00:47.530
-Count the team reward once. Deduct the labor, pair or review costs actually incurred.
+00:00:37.000 --> 00:00:40.533
+T checks eligibility and can choose the pair route, the conventional route or expert review.
