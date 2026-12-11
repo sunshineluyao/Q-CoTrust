@@ -21,7 +21,9 @@
 
 At the study’s default prices, the complete system gains **+0.076** units of net value per task (value after costs) over a conventional team without the extra safeguards. Give that team the same checks, backup decision rule and access to review, and the difference is **−0.003**. Its 95% interval runs from **−0.009 to +0.003**, so the simulation leaves open which system leads. The teams, workers and pair supply were simulated on an ordinary computer. [Read the comparison](docs/GLOSSARY.md#how-to-read-the-results) · [Paired estimates](results/camera_ready_sensitivity/matched_role_contrasts.csv)
 
-**Contents** · [First result](#first-result) · [Glossary at a glance](#glossary-at-a-glance) · [Suggested order](#route) · [Folder-to-asset map](#folders) · [Results](#results) · [Figures and poster](figures_camera_ready/README.md) · [Citation and reuse](#cite)
+**New to the subject?** Work through the [bilingual 101 tutorials](docs/tutorials/README.md) in order: [economic coordination](docs/tutorials/econ-101.md), [qubits and entanglement](docs/tutorials/quantum-101.md), and [distributed human–AI decisions](docs/tutorials/ai-101.md). Each lesson includes a worked example and a runnable Python lab. 中英双语，含公式推导、图解与可运行实验。
+
+**Contents** · [101 tutorials](docs/tutorials/README.md) · [First result](#first-result) · [Glossary at a glance](#glossary-at-a-glance) · [Suggested order](#route) · [Folder-to-asset map](#folders) · [Results](#results) · [Figures and poster](figures_camera_ready/README.md) · [Citation and reuse](#cite)
 
 <a id="first-result"></a>
 ## Reproduce your first result

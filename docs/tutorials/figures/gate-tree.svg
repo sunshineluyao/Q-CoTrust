@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="380" viewBox="0 0 940 380" role="img" aria-labelledby="title desc">
+  <title id="title">East or West? A simultaneous game in tree form</title>
+  <desc id="desc">A chooses East or West. B cannot observe which branch A took. The dashed line joins B’s two possible decision nodes. Terminal payoffs, in order, are (1,1), (0,0), (0,0), (1,1).</desc>
+  <defs>
+    <style>
+      text {font-family: "DejaVu Sans", "Noto Sans CJK SC", sans-serif; fill:#142c42}
+      .title {font-size:29px;font-weight:700}
+      .body {font-size:18px}
+      .small {font-size:15px}
+      .strong {font-size:19px;font-weight:700}
+      .muted {fill:#42576b}
+      .purple {fill:#583997}
+      .sea {fill:#006b68}
+      .line {stroke:#5d7180;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#5d7180"/></marker>
+  </defs>
+  <rect x="1" y="1" width="938" height="378" rx="16" fill="#f8fafc" stroke="#cfdae1"/>
+
+  <text x="34" y="45" class="title">Choose a gate <tspan fill="#546c80" font-size="21">/ 选择一个门</tspan></text>
+  <text x="34" y="76" class="body muted">Read from the top. Follow one branch for each player.</text>
+  <g class="line"><path d="M470 117L253 194 M470 117L687 194"/><path d="M253 198L115 298 M253 198L370 298 M687 198L570 298 M687 198L825 298"/></g>
+  <path d="M267 197H673" fill="none" stroke="#795b9e" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <rect x="365" y="183" width="211" height="27" rx="9" fill="#f8fafc"/>
+  <text x="470" y="202" text-anchor="middle" class="small purple">B’s information set / 信息集</text>
+  <circle cx="470" cy="112" r="20" fill="#583997"/>
+  <g text-anchor="middle" font-weight="700" font-size="19"><text x="470" y="119" style="fill:white">A</text></g>
+  <g fill="#e1f3f0" stroke="#006b68" stroke-width="2"><rect x="234" y="178" width="38" height="38" rx="6"/><rect x="668" y="178" width="38" height="38" rx="6"/></g>
+  <g text-anchor="middle" class="strong sea"><text x="253" y="204">B</text><text x="687" y="204">B</text></g>
+  <g text-anchor="middle" class="body"><text x="330" y="144">East 东</text><text x="612" y="144">West 西</text><text x="143" y="247">East 东</text><text x="346" y="247">West 西</text><text x="588" y="247">East 东</text><text x="797" y="247">West 西</text></g>
+  <g fill="#d9eeea"><rect x="65" y="295" width="100" height="43" rx="11"/><rect x="775" y="295" width="100" height="43" rx="11"/></g>
+  <g fill="#e7edf1"><rect x="320" y="295" width="100" height="43" rx="11"/><rect x="520" y="295" width="100" height="43" rx="11"/></g>
+  <g text-anchor="middle" class="strong"><text x="115" y="323">(1, 1)</text><text x="370" y="323">(0, 0)</text><text x="570" y="323">(0, 0)</text><text x="825" y="323">(1, 1)</text></g>
+  <text x="470" y="362" text-anchor="middle" class="small muted">Final payoffs (A, B) / 括号中依次是 A、B 的收益</text>
+</svg>
