@@ -3,15 +3,21 @@
 [![Check one result](docs/media/button-check.png)](#reproduce-your-first-result)
 [![Beginner glossary](docs/media/button-glossary.png)](docs/GLOSSARY.md)
 [![Figures and poster](docs/media/button-figures.png)](figures_camera_ready/README.md)
-[![Watch the 30-second highlight](docs/media/button-watch.png)](media/highlight/Q-CoTrust-30s.mp4)
+[![Watch the 30-second highlight](docs/media/button-watch.png)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
 [![Read the workshop paper](docs/media/button-paper.png)](https://openreview.net/forum?id=meGaGboi1G)
+
+**Can two robots meet in one move?**
+
+[![A human starts the triangle game. Two humanoid robots move, then charts show how a message and access to a human reviewer change the results. Select the animation for the film with sound.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
+
+[Full MP4 with sound (0:30)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4) · [English captions](media/highlight/narration.srt) · [Speaker script and animation source](media/highlight/README.md)
+
+**When does sharing a quantum pair help two sites make a better decision before a deadline?** Imagine two offices checking a claim. Each sees a different clue. They can act on local evidence, use a conventional message if it arrives in time, or use measurements on a pair of particles shared in advance. The last option can link their choices. Sending a clue from one office to the other still requires a message. The simulation charges each option for the resources it uses. [How the study works](figures_camera_ready/README.md#fig-1) · [Phone-size figure](docs/media/q-cotrust-hero-mobile.svg)
 
 <picture>
   <source media="(max-width: 760px)" srcset="docs/media/q-cotrust-hero-mobile.svg">
   <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="Two simulated sites share a quantum pair. The full system gains 0.076 per task over a classical team without safeguards. With equal safeguards the estimate is −0.003 and the interval includes zero.">
 </picture>
-
-**When does sharing a quantum pair help two sites make a better decision before a deadline?** Imagine two offices checking a claim. Each sees a different clue. They can act on local evidence, use a conventional message if it arrives in time, or use measurements on a pair of particles shared in advance. The last option can link their choices. Sending a clue from one office to the other still requires a message. The simulation charges each option for the resources it uses. [How the study works](figures_camera_ready/README.md#fig-1) · [Phone-size figure](docs/media/q-cotrust-hero-mobile.svg)
 
 At the study’s default prices, the complete system gains **+0.076** units of net value per task (value after costs) over a conventional team without the extra safeguards. Give that team the same checks, backup decision rule and access to review, and the difference is **−0.003**. Its 95% interval runs from **−0.009 to +0.003**, so the simulation leaves open which system leads. The teams, workers and pair supply were simulated on an ordinary computer. [Read the comparison](docs/GLOSSARY.md#how-to-read-the-results) · [Paired estimates](results/camera_ready_sensitivity/matched_role_contrasts.csv)
 

@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { createCanvas, GlobalFonts, loadImage } from '@napi-rs/canvas';
 import { Create, Dot, Line, PreviewCamera, drawVmobject, linear, setCanvasTransform } from '@wanimjs/wanim';
 import QRCode from 'qrcode';
+import { writePreview } from './preview.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
@@ -582,7 +583,10 @@ if (stillsOnly) {
   processVideo.stdin.end();
   const [code] = await finished;
   if (code !== 0) throw Error('FFmpeg returned ' + code);
+  const preview = path.join(build, 'Q-CoTrust-30s.gif');
+  writePreview(temp, preview);
   await fs.copyFile(temp, film);
+  await fs.copyFile(preview, path.join(here, 'Q-CoTrust-30s.gif'));
   await fs.copyFile(path.join(build, 'cover.jpg'), path.join(here, 'cover.jpg'));
   await fs.copyFile(srt, path.join(here, 'narration.srt'));
   console.log('Saved ' + film);
