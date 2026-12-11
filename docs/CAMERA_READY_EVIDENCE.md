@@ -18,21 +18,16 @@ The separate one-step labelled `K3` pilot retains `5/9` classical, `7/12` ideal 
 
 ## Reproduce
 
+From the repository root, follow the [environment setup](WALKTHROUGH.md#setup). The first command uses only standard Python. The gallery command also needs Inkscape.
+
 ```bash
-export PYTHONPATH=src
-python -m unittest discover -s tests -v
+python scripts/check_first_result.py
 python -m qcotrust.cli verify --root .
-python scripts/run_camera_ready_sensitivity.py --workers 4 --output results/fresh_camera_ready
-python scripts/build_camera_ready_evidence.py --paper /absolute/path/to/NeurIPS-Quantum2
-python scripts/write_complete_role_cube.py --paper /absolute/path/to/NeurIPS-Quantum2
-python scripts/repair_concept_layout.py --paper /absolute/path/to/NeurIPS-Quantum2
-python -m qcotrust.cli figures --results results/reference_v2 --output figures_camera_ready
-python scripts/make_robot_pilot_assets_v1.py --output figures_camera_ready
-python scripts/classify_camera_ready_vectors.py figures_camera_ready /absolute/path/to/NeurIPS-Quantum2/figs
-python scripts/export_camera_ready_previews.py --paper /absolute/path/to/NeurIPS-Quantum2
+python scripts/run_camera_ready_sensitivity.py --workers 4 --output build/prices
+python scripts/rebuild_gallery.py
 ```
 
-The sensitivity runner resumes completed checkpoints. Inkscape is required for concept-vector PDF export and the optional consistent PNG-preview export. Quantitative plots remain reproducible from the frozen CSVs. Copy matching SVG/PDF exports from `figures_camera_ready` to the manuscript `figs` directory. The larger pilot plot is in the appendix; all eight role means and aggregate uncertainty are in the main text.
+The sensitivity runner resumes completed checkpoints in `build/prices/`. Compare its `seed_metrics.csv` and `summary.csv` with [the archived sensitivity tables](../results/camera_ready_sensitivity/). The gallery builder regenerates the published figures and matched, complete role, cost-grid, review-quality and weighted-bound tables from the frozen inputs into `build/gallery/`. [Per-figure evidence and exports](../figures_camera_ready/README.md)
 
 Review is eligibility-limited: only high-risk tasks with value at least 1.5 qualify. It has no shared queue or capacity quota. The stipulated expert accuracy, cost and latency assumptions require measurement before any field translation.
 

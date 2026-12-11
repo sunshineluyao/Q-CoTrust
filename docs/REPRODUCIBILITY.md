@@ -1,5 +1,7 @@
 # Reproducibility guide
 
+Start with the [guided walkthrough](WALKTHROUGH.md) or [recalculate the first result](../README.md#first-result) using only standard Python.
+
 ## Reference environment
 
 - Python 3.12
@@ -19,33 +21,24 @@ python -m qcotrust.cli verify --root .
 make smoke
 ```
 
-The test suite contains 23 tests, including exact `K3` probability,
+The original 23 benchmark tests cover exact `K3` probability,
 no-message and classical-message controls, weighted XOR bounds, no-signaling,
-review eligibility and quality, matched classical controls, and mission-cost boundaries.
+review eligibility and quality, matched classical controls, and mission-cost boundaries. Three reader-check tests cover row order, missing observations and duplicate observations.
 See `CAMERA_READY_EVIDENCE.md` for the additional evidence and figure commands.
 
 ## Figure regeneration
 
-```bash
-python -m qcotrust.cli figures \
-  --results results/reference_v2 \
-  --output figures_v7
-python scripts/make_clip_art_v7.py
-python scripts/make_concept_figures_v7.py
-python scripts/make_robot_pilot_assets_v1.py
-```
-
-Data figures are generated only from `seed_metrics.csv` and `learning_curves.csv`. Concept figures contain no numeric experimental result and have an explicit evidence note.
+After installing the pinned dependencies and Inkscape, `python scripts/rebuild_gallery.py` draws the eight final figures into `build/gallery/` and the derived tables into `build/gallery/tables/`. Numerical panels use original and pilot seed rows, learning traces, exact robot controls or the retrained sensitivity summaries. Concept figures use the archived editable drawings. [Figures and input files](../figures_camera_ready/README.md) · [Machine-readable map](replication-map.csv)
 
 ## Complete rerun
 
 ```bash
 python -m qcotrust.cli run \
   --config configs/paper_v2.json \
-  --output results/independent_rerun
+  --output build/full
 python scripts/run_robot_pilot_v1.py \
   --config configs/robot_pilot_v1.json \
-  --output results/independent_robot_pilot
+  --output build/robots
 ```
 
 The complete archived study uses 30 seeds and four suites. `run_manifest.json` records row counts, versions, platform, elapsed time, evidence scope, and exclusions.
@@ -84,6 +77,12 @@ results/robot_pilot_v1/run_manifest.json
 results/robot_pilot_v1/checksums.sha256
 artifacts/robot_pilot_v1/source_data_mapping_robot_pilot_v1.json
 ```
+
+## Verification on 11 December 2026
+
+On Python 3.12 with the pinned numerical libraries, all 26 tests passed, both frozen benchmark checks passed, and the reduced simulation completed. Recomputing the seed-zero role suite reproduced all 24 rows’ numeric fields. A fresh robot pilot reproduced the exact protocol, seed and summary CSVs byte for byte. The price and review rerun reproduced all 6,210 seed-level rows and all 3,312 summary rows byte for byte. The original full four-suite study was checked against its archived checksums. Its fresh rerun here covered the seed-zero role comparison.
+
+All eight rebuilt SVGs produced the same pixels as their committed SVG masters when rendered locally with Inkscape 1.4. Six published PNG previews also matched pixel for pixel. The robot and stress-test previews had small raster differences from the stored PNGs. The gallery embeds the published files. [Per-result index](replication-map.csv)
 
 ## Negative-path checks
 
