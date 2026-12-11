@@ -1,6 +1,6 @@
 # Archived benchmark results
 
-The Singapore working paper derives a price- and quality-dependent adoption region. Its [90-cell validation](../results/adoption_validation/README.md) crosses pair fees, review fees and expert reliability with 30 paired seeds and simultaneous intervals. The results below document the earlier archived study. [Read the theorem and its three corollaries](tutorials/adoption-theory.md#region).
+The Singapore working paper derives a price- and quality-dependent adoption region. Its [90-cell validation](../results/adoption_validation/README.md) crosses pair fees, review fees and expert reliability with 30 paired seeds and simultaneous intervals. The results below document the earlier archived study. [Read the theorem and its three conditional theorems](tutorials/adoption-theory.md#region).
 
 Evidence source: `results/reference_v2/seed_metrics.csv`; 30 paired seeds,
 7,560 seed-level rows, and no exclusions. Intervals are nonparametric 95%

@@ -218,3 +218,5 @@ The triangle gives $5/9$ and $2/3$. At the gates, a single pair of matching acti
 - Brunner, N., & Linden, N. (2013). Connection between Bell nonlocality and Bayesian game theory. *Nature Communications*, 4, 2057. [DOI](https://doi.org/10.1038/ncomms3057)
 - Tucker, J., Strange, P., Mironowicz, P., & Quintanilla, J. (2024). Quantum-assisted rendezvous on graphs. *New Journal of Physics*, 26, 093038. [Full text, `3.1](https://arxiv.org/html/2405.14951v3#S3.SS1)
 - Zhang, L. (2026). *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS SaTQuML workshop. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Exact protocol controls](../../results/robot_pilot_v1/protocol_bounds.csv)
+
+Use the same team optimum to ask which pair prices beat both classical local handling and expert review. 两个常规备选都要胜过；固定复核费与专家正确率，就能解出有效粒价区间。 [Three conditional regions / 三个条件区域](adoption-theory.md#slices)

@@ -67,11 +67,40 @@ If the set is empty take $\tau=-\infty$. A nonnegative price with strict gain ex
 
 两站付得起粒子还不够。必须至少有一套真正耗对、且尊重两端信息限制的策略，能够同时超过所有有相同复核权、用工权和时限的经典方案。严格大于才有净优势，等号表示打平，可行区域也可能为空。若使用粒子是可选项，最优团队总可退回经典策略；实际训练算法可能达不到这个最优值。
 
-| Corollary / 子定理 | Statement and reason / 条件与直觉 |
-| --- | --- |
-| **1 · Pair price / 粒价** | At fixed $c_R,\eta$, $\Delta^*$ is convex and weakly decreasing in $c_P$. In a stable policy region its slope is $-n_{QP}^*$. Each active policy is an affine cost line; taking the best gives the upper envelope. 消耗过的对在降价时节省开支；完全没有用对的策略不会因此多得分。 |
-| **2 · Review price / 复核费** | At stable optima $\partial_{c_R}\Delta^*=n_{CR}^*-n_{QR}^*$. Differentiate both active net scores. If the consuming team sends more cases to review below a policy switch and fewer above, the relative gain falls then rises. 两队都付复核费，方向取决于哪队用得更多。在切换点看左右斜率。理论不直接决定统计显著性。 |
-| **3 · Route-specific success / 哪条路线的成功率** | In one eligible case, with one ready pair, no timely message, matched other costs, let $p_Q,p_C$ be executed local success and $h$ expert success conditional on actual referral. Let $B>0$ be the value of converting one failure to success. The exact strict region is $c_P/B<\min\{p_Q-p_C,\ p_Q-h+c_R/B\}$. Compare the pair with each alternative. Raising $p_Q$ by one percentage point raises the ceiling $B/100$. Raising $h$ by one point lowers it $B/100$ when review binds and leaves it flat when classical local handling strictly leads. 96% 是专家接手后办对的条件概率；全队最终正确率需按各路线实际使用频率综合。 |
+<a id="slices"></a>
+
+### Three conditional theorems / 三个条件区域定理
+
+The merchant and platform can handle an eligible case locally by a classical rule, use one ready pair locally, or pay for expert review. No message can reach the other site by the deadline. The three routes have the same other costs. Let $B>0$ be the value of turning one failure into one success, $p_C$ the best classical local success probability, $p_Q$ the executed pair route's success probability, and $h$ the expert's success probability **conditional on actual referral**. The three parameters of interest are the pair price $c_P\ge0$, review fee $c_R\ge0$ and $0\le h\le1$. Hold $B,p_C,p_Q$ fixed throughout. Define $D=B(p_Q-p_C)$, the pair's extra gross value over classical local handling.
+
+先问两道题。用对能否胜过经典本地办理？需要 $c_P<D$。用对能否胜过送专家？需要 $c_P<c_R+B(p_Q-h)$。同一案件须同时满足两项。以下三个子定理对同一组不等式分别解一个未知量。每行只改变左列的量。
+
+| Theorem / 变化的参数 | Hold fixed / 固定 | Exactly where strict advantage holds / 严格量子优势的区域 |
+| --- | --- | --- |
+| **1a · Pair price / 每对价格** | Review fee $c_R$, expert success $h$ | Let $P=\min\{D,c_R+B(p_Q-h)\}$. All $c_P\ge0$ with $c_P<P$. The interval is nonempty exactly if $D>0$ and $c_R>B(h-p_Q)$. 粒价同时低于两个可支付上限，才值得用对。 |
+| **1b · Review fee / 每次复核费** | Pair price $c_P$, expert success $h$ | If $c_P\ge D$, the set is empty. Otherwise all $c_R\ge0$ with $c_R>R$, where $R=c_P+B(h-p_Q)$. $R<0$ includes zero, and $R=0$ excludes zero. 经典本地关过了以后，复核费超过这个门槛，才值得放弃送审。 |
+| **1c · Expert success / 已送审案件的专家正确率** | Pair price $c_P$, review fee $c_R$ | If $c_P\ge D$, the set is empty. Otherwise all $h\in[0,1]$ with $h<H$, where $H=p_Q+(c_R-c_P)/B$. For $H>1$ the pair beats even a perfect expert; $H=1$ excludes 1. $H\le0$ gives no feasible success rate. 在两种价格下，专家正确率低于此界，用对有严格净优势。 |
+
+**Proof / 证明。** Write the common failure loss as $L$. Subtract $Bp_C-L$ and $Bh-L-c_R$, in turn, from $Bp_Q-L-c_P$. Keeping both differences positive gives the three rows by elementary rearrangement. Equality on a binding comparison gives a tie. Outside the strict region optional access adds zero to the optimum because the team can still choose the best classical route. The third coordinate is the expert accuracy used in the experiments. If local pair accuracy itself is the unknown, the same comparison gives $p_Q>\max\{p_C+c_P/B,h+(c_P-c_R)/B\}$ at fixed prices and expert quality.
+
+![Three conditional ranges through one case and a separate two-band review example. Green means a consuming policy strictly beats every classical alternative. Open endpoints exclude ties.](figures/conditional-adoption-slices.png)
+
+**Read all three at the same claim.** Take $B=4.10$, $p_C=.75$ and $p_Q=(1+1/\sqrt{2})/2$. Start at $(c_P,c_R,h)=(.055,.50,.96)$. In row 1a the price ceiling is about $.063569$; changing only the price to $.10$ loses the advantage. In row 1b the review floor is about $.491431$; changing only the review fee to $.30$ loses it. In row 1c the expert ceiling is about $.962090$; changing only expert success to $1$ loses it. Calculations use the unrounded boundaries. / 从同一个点出发，每次只改一个数就能跨出优势区。$96\%$ 指已经送到专家手上的高风险案件中专家办对的概率。
+
+**How to test one of the three hypotheses / 判定伪代码**
+
+~~~text
+D ← B × (pair local success − classical local success)
+For the chosen two fixed inputs, return the remaining parameter values:
+    pair price     → all nonnegative prices below min(D, review fee + B × (pair success − expert success))
+    review fee     → empty if pair price ≥ D, else all nonnegative fees above pair price + B × (expert success − pair success)
+    expert success → empty if pair price ≥ D, else all probabilities below pair success + (review fee − pair price) / B
+~~~
+
+**When different teams refer different cases / 多种送审策略。** Keep $c_P,h$ fixed. For one pair-using policy $\pi$ and conventional plan $\rho$, write $d=b_\pi-b_\rho-c_Pn_{\pi P}$ and $m=n_{\pi R}-n_{\rho R}$. Keep review fees $r\ge0$ satisfying $mr<d$. Positive $m$ gives an upper bound, negative $m$ a lower bound, and zero requires $d>0$. Intersect over classical competitors and take the union over pair-using policies. At $c_P=.05$ and fixed $h$, suppose one classical policy scores $1-.40r$ and the two consuming policies score $1.16-.60r$ and $.685-.10r$. Direct comparison gives $[0,.80)\cup(1.05,\infty)$. Between the bands the classical option is optimal, including ties at the two endpoints. The low-fee route reviews more cases than the classical team; the high-fee route reviews fewer. 这是两个分离的优势区的构造例。下方 90 格训练结果另行检验所选算法是否出现这种形状。
+
+With a finite menu the general pair-price ceiling remains $\tau(c_R,\eta)$ above. For the general success slice, let each policy's score and resource use depend on $h$ and keep the $h$ values where a consuming policy beats every conventional policy. With terminal review and fixed per-policy consumption, a base score $a_\pi+s_\pi h$ gives the comparison $(s_\pi-s_\rho)h>a_\rho-a_\pi+c_Pn_{\pi P}+c_R(n_{\pi R}-n_{\rho R})$. A positive coefficient gives a lower bound, a negative coefficient an upper bound, and zero requires the right side to be negative. Intersection over alternatives followed by union over consuming policies gives intervals clipped to $[0,1]$. If review results change future behavior, evaluate the full dependence on $h$. A single cutoff requires the assumptions above. [Team decision theory](https://doi.org/10.1214/aoms/1177704455) · [Bell correlations in Bayesian games](https://www.nature.com/articles/ncomms3057) · [Policy-envelope derivatives](https://doi.org/10.1111/1468-0262.00296)
+
 
 ![The permissible pair price lies below the selected curve; the left and right panels use different executed pair success probabilities.](figures/exact-adoption-region.png)
 

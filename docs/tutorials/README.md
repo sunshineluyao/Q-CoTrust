@@ -20,7 +20,7 @@ Two desks must check **one claim** before a deadline. Each sees one private flag
 
 [Follow one claim through three game trees / 沿三棵博弈树核查同一案](one-claim.md) · [Matched staffing experiment / 人人与人机的配对实验](notebooks/ai-101.ipynb)
 
-[Adoption region and three corollaries / 优势区域与三个子定理](adoption-theory.md#region) · [90 trained comparisons / 90 组配对模拟](adoption-theory.md#trained90)
+[Adoption region and three conditional theorems / 优势区域与三个条件区域定理](adoption-theory.md#slices) · [90 trained comparisons / 90 组配对模拟](adoption-theory.md#trained90)
 
 ### What each discipline contributes / 三门学科各答一问
 
