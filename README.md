@@ -23,6 +23,8 @@ At the study’s default prices, the complete system gains **+0.076** units of n
 
 **New to the subject?** Work through the [bilingual 101 tutorials](docs/tutorials/README.md) in order: [economic coordination](docs/tutorials/econ-101.md), [qubits and entanglement](docs/tutorials/quantum-101.md), and [distributed human–AI decisions](docs/tutorials/ai-101.md). Each lesson includes a worked example and a runnable Python lab. [SaTQuML slides, bilingual speaker script and films](docs/talks/satquml/README.md). 中英双语，含公式推导、图解与可运行实验。 [One claim with a human and an AI](docs/tutorials/ai-101.md#human-ai) · [When a pair beats a late message / 纠缠何时胜过延迟的消息](docs/tutorials/ai-101.md#when-quantum-helps)。
 
+[How to solve the team game](docs/tutorials/adoption-theory.md#team101) · [Compare fairness, expert workload and net value with and without a pair](docs/tutorials/adoption-theory.md#welfare) · [Follow the same claim through three game trees](docs/tutorials/one-claim.md)
+
 **Contents** · [101 tutorials](docs/tutorials/README.md) · [First result](#first-result) · [Glossary at a glance](#glossary-at-a-glance) · [Suggested order](#route) · [Folder-to-asset map](#folders) · [Results](#results) · [Figures and poster](figures_camera_ready/README.md) · [Citation and reuse](#cite)
 
 <a id="first-result"></a>

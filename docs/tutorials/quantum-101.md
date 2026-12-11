@@ -1,10 +1,15 @@
 # Quantum 101 · What can two qubits do for a team? 两个量子比特能怎样帮团队配合？
 
+**Quantum information asks which joint actions the same separated desks can physically produce.** Prepare one Bell pair in PennyLane, let each flag select a local axis, and measure. Compare the joint distribution with the classical game tree and the independent toqito XOR-game optimum. The payoffs, objective and reviewer remain the same. / 物理改变同一棵树各联合行动叶子的概率。本地知道什么、联合行动如何打分、谁有复核权仍由机构决定。 [Worked circuit and bounds](one-claim.md) · [2022 physics Nobel](https://www.nobelprize.org/prizes/physics/2022/press-release/) · [Brunner & Linden, *Nature Communications*](https://doi.org/10.1038/ncomms3057) · [Deshpande & Kulkarni, *IEEE TCNS*, 2026](https://doi.org/10.1109/TCNS.2026.3682171)
+
+
 [Course map / 导读](README.md) · [Econ 101 / 经济篇](econ-101.md) · [AI 101 / 人机篇](ai-101.md)
+
+[Follow one claim through three game trees / 沿三棵博弈树核查同一案](one-claim.md) · [Matched staffing experiment / 人人与人机的配对实验](notebooks/ai-101.ipynb)
 
 [Open the PennyLane Colab / 打开互动实验](https://colab.research.google.com/github/sunshineluyao/Q-CoTrust/blob/main/docs/tutorials/notebooks/quantum-101.ipynb) · [Notebook / 笔记本](notebooks/quantum-101.ipynb)
 
-[Talk and bilingual speaker cues · slides 6–9, 18 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Quantum-101.mp4)
+[Talk and bilingual speaker cues · slides 6–9, 22 / 演讲与逐页中英口播](../talks/satquml/README.md) · [Watch the lesson film / 观看本课动画](../../media/tutorials/Quantum-101.mp4)
 
 Before either desk sees its private flag, give each desk one half of a specially prepared pair. When the flags arrive, each desk chooses a local measurement and records one bit. Each person’s list of bits looks like fair coin tosses. Lay the two lists side by side afterward and the chance that the bits match depends on both measurement settings. The claim-verification game rewards precisely a relation between bits. How large an effect can that have?
 
