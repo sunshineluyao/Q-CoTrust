@@ -1,0 +1,13 @@
+{
+  "cells": 525,
+  "shared_cases_per_setting": 122880,
+  "independent_seed_blocks": 30,
+  "cases_per_seed": 4096,
+  "max_absolute_mc_gain_error": 0.00412537929700571,
+  "dip_example": {
+    "0.50": 0.11,
+    "0.95": 0.02,
+    "1.40": 0.155
+  },
+  "prng_seed_start": 20261211
+}

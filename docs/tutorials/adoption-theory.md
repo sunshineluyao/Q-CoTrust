@@ -53,68 +53,64 @@ Equality is a tie. If no pair is ready, the team selects from the conventional o
 
 $V$ 是做对所得，$L$ 是做错所失，$B$ 是一次“从错变对”值多少；$M$ 是本案最好的常规选项已经能挣的净分。先扣掉其他成本，再减去 $M$，剩下的才是机构愿为一对粒子付的最高价格。库存紧张时，还要把留给下一案的价值算进去。该比较在同一时限、信息、用工和复核权下成立。
 
-## General theorem: price an entire policy / 一般定理：为整套团队策略定价
+<a id="region"></a>
 
-A policy $\pi$ is a full set of rules specifying actions, staffing, communication, referral and stock use at every information set. Let $\Pi_C,\Pi_Q$ be finite feasible policy sets for the classical and pair-enabled teams. For a fixed policy, let $b_\pi$ be expected value after costs other than review and pair use, and $n_{\pi P},n_{\pi R}$ expected numbers of consumed pairs and reviews per case. Assume additive, linear prices; fixed-policy outcome and use distributions do not change under simple repricing; classical policies consume zero pairs. For $g=C,Q$,
-$$J_g^*(c_P,c_R)=\max_{\pi\in\Pi_g}\{b_\pi-c_P n_{\pi P}-c_R n_{\pi R}\},\qquad \Delta=J_Q^*-J_C^*.$$
-If no zero-pair policy in the quantum menu beats $J_C^*$, a consuming policy strictly beats the classical team precisely when its price lies below
-$$\bar c_P(c_R)=\max_{\pi\in\Pi_Q:\ n_{\pi P}>0}\frac{b_\pi-c_Rn_{\pi R}-J_C^*(c_R)}{n_{\pi P}}.$$
-If there is no consuming policy the threshold is $-\infty$. A mixture of fixed policies only averages their values. Rearranging the strict inequality for each consuming policy and taking the largest cutoff proves the result. If the pair-enabled team can freely copy every classical policy, its optimized option value is nonnegative. Separately trained policies may underperform their comparators.
+## Theorem 1 · Where can a pair strictly improve outcomes? / 总定理：在哪个区域存在量子净优势？
 
-$J^*$ 表示在给定价格下可行的最好政策值。$b$ 为尚未扣粒子费与复核费的净分，$n_P,n_R$ 为平均每案用对数和复核数。证明只需让每套耗对策略与最佳经典策略比较，再取可接受的最高单价。这是有限策略、线性按量计费、固定策略的结果分布不随重新定价而改变时的结论。实测学习算法找到的策略值可另行核验。[Model and implementation](../METHOD_CARD.md) · [Archived policy comparisons](../../results/camera_ready_sensitivity/summary.csv)
+The merchant checks its own receipt; the platform checks its own ledger. An organization chooses feasible local rules, executors and review before it knows the joint records. Let $c_P$ be the cost per pair consumed and $c_R$ the price per review. A policy $\pi$ earns expected base score $b_\pi$ after all other costs, uses $n_{\pi P}$ pairs and sends $n_{\pi R}$ cases to review per submitted case. The vector $\eta$ holds the case mix, availability, deadlines, local reliability and reviewer quality fixed. Let $\Pi_C$ be the conventional policies and $\Pi_Q$ the menu that also permits a pair. Assume finite menus, equal conventional rights, and additive per-use prices. For a **fixed** policy and $\eta$, repricing does not change its physical outcomes or consumption. Let $J_g^*$ be its menu’s best expected net value and $\Delta^*=J_Q^*-J_C^*$.
 
-### Result 1. What happens when pairs get cheaper? / 子结论一：降粒价
+**Existence condition.** A strictly beneficial use of a pair exists if and only if there is at least one feasible policy $\pi\in\Pi_Q$ with $n_{\pi P}>0$ such that **for every** conventional policy $\rho\in\Pi_C$,
+$$ n_{\pi P}c_P+(n_{\pi R}-n_{\rho R})c_R < b_\pi-b_\rho. $$
+This is a union of intersections of half-planes at fixed $\eta$. The region can be empty. At fixed $c_R$ its slice is $0\le c_P<\tau(c_R,\eta)$, where
+$$\tau=\max_{\pi\in\Pi_Q:n_{\pi P}>0}\frac{b_\pi-c_Rn_{\pi R}-J_C^*(c_R,\eta)}{n_{\pi P}}.$$
+If the set is empty take $\tau=-\infty$. A nonnegative price with strict gain exists exactly when $\tau>0$. The feasible boundary gives a tie. **Proof.** Subtract a conventional policy's net score from a pair-consuming policy's net score. Each strict comparison gives a half-plane. One consuming policy must satisfy all comparisons; take the union over these candidates. Dividing by its positive consumption gives the price bound. Randomizing over these policies averages their values. [Radner, 1962](https://doi.org/10.1214/aoms/1177704455) · [Milgrom & Segal, 2002](https://doi.org/10.1111/1468-0262.00296) · [Brunner & Linden, 2013](https://doi.org/10.1038/ncomms3057)
 
-At fixed review cost, the optimized advantage is weakly decreasing and convex in pair price. Within a region with a unique active optimum, $\partial\Delta/\partial c_P=-n^*_{QP}$. Lowering the price by 0.01 saves 0.002 per case for a frozen team using 0.20 pairs per case. A team using none saves zero. Each policy value is affine in price and their maximum has these properties. Fixed capacity, stocked quality and access to alternatives are part of the comparison. A changed supply contract may also change those quantities.
+两站付得起粒子还不够。必须至少有一套真正耗对、且尊重两端信息限制的策略，能够同时超过所有有相同复核权、用工权和时限的经典方案。严格大于才有净优势，等号表示打平，可行区域也可能为空。若使用粒子是可选项，最优团队总可退回经典策略；实际训练算法可能达不到这个最优值。
 
-单价下降只给真正用到的对省钱，经典方案从不用对。固定一套策略按新价重算，省下的钱恰是降幅乘以耗量；允许重新择优后，这条关系分段成立。在策略切换点读两侧斜率。
+| Corollary / 子定理 | Statement and reason / 条件与直觉 |
+| --- | --- |
+| **1 · Pair price / 粒价** | At fixed $c_R,\eta$, $\Delta^*$ is convex and weakly decreasing in $c_P$. In a stable policy region its slope is $-n_{QP}^*$. Each active policy is an affine cost line; taking the best gives the upper envelope. 消耗过的对在降价时节省开支；完全没有用对的策略不会因此多得分。 |
+| **2 · Review price / 复核费** | At stable optima $\partial_{c_R}\Delta^*=n_{CR}^*-n_{QR}^*$. Differentiate both active net scores. If the consuming team sends more cases to review below a policy switch and fewer above, the relative gain falls then rises. 两队都付复核费，方向取决于哪队用得更多。在切换点看左右斜率。理论不直接决定统计显著性。 |
+| **3 · Route-specific success / 哪条路线的成功率** | In one eligible case, with one ready pair, no timely message, matched other costs, let $p_Q,p_C$ be executed local success and $h$ expert success conditional on actual referral. Let $B>0$ be the value of converting one failure to success. The exact strict region is $c_P/B<\min\{p_Q-p_C,\ p_Q-h+c_R/B\}$. Compare the pair with each alternative. Raising $p_Q$ by one percentage point raises the ceiling $B/100$. Raising $h$ by one point lowers it $B/100$ when review binds and leaves it flat when classical local handling strictly leads. 96% 是专家接手后办对的条件概率；全队最终正确率需按各路线实际使用频率综合。 |
 
-### Result 2. Why can review prices work in either direction? / 子结论二：复核费影响谁
+![The permissible pair price lies below the selected curve; the left and right panels use different executed pair success probabilities.](figures/exact-adoption-region.png)
 
-Where both optimal policies are locally fixed, $\partial\Delta/\partial c_R=n^*_{CR}-n^*_{QR}$. Both teams pay the same posted price; the one using fewer reviews gains relatively from a price increase. A dip can arise if the pair-enabled team uses more reviews below a policy switch and fewer above it. A flat review-use difference gives a flat difference under frozen-policy repricing. This is a conditional mechanism and does not predict which confidence intervals include zero.
+**One case, six price/quality combinations / 一案六种条件。** Take $V=2$, $L=2.10$, $B=4.10$, four equally frequent private types, perfect local execution and no timely message. Column five is the gain from **using** a pair over the best conventional alternative. A team free to decline the pair takes the positive part. These are normalized score units rather than market prices.
 
-复核涨价时，两方都要付，决定方向的是谁用得更多。对固定政策，这是精确的重标价恒等式；对最优政策，它在没有换策略的小区间内成立。若低价区量子队更常复核、高价区量子队较少复核，重新择优的相对收益可以先降后升。复核率是否真的反转、转折是否精确，是另外要用数据检验的问题。实测网格在每个价格重新训练，有抽样不确定性。
+| Pair price | Review fee | Expert success $h$ | Pair success $p_Q$ | Signed margin | Best route |
+| ---: | ---: | ---: | ---: | ---: | --- |
+| .055 | .30 | .85 | .85355 | +.25957 | Local pair / 本地用对 |
+| .055 | .30 | .96 | .85355 | −.19143 | Expert / 送审 |
+| .055 | .50 | .96 | .85355 | +.00857 | Local pair |
+| .200 | .50 | .96 | .85355 | −.13643 | Expert |
+| .055 | .95 | .96 | .80052 | +.15213 | Local pair |
+| .055 | .95 | .96 | .74749 | −.06530 | Local classical / 本地经典 |
 
-### What does 96% mean? / 96% 到底是谁的成功率？
+**Numerical check.** Seven pair prices × five review fees × five expert accuracies × three visibilities give **525** conditions. All 525 threshold predictions agree with independent enumeration of the 16 classical plans plus the given Bell and review routes. A separate simulation of 30 × 4,096 private flag pairs, Born-rule measurements and expert outcomes evaluates the preselected policies; maximum absolute deviation from exact expected gain is **0.00413** net points per case. The same held-out seeds are paired across conditions. [Exact cases](../../results/adoption_validation/theory_grid.csv) · [Verification code](../../scripts/verify_adoption_theorem.py)
 
-$h=\Pr(\text{reviewer returns a correct terminal outcome}\mid\text{eligible high-risk case actually referred})$. It is a synthetic **review-branch input**. Each submitted case draws a simulated success against this probability. Review use is a separate fraction of **all** cases. In the benchmark, high risk and value at least 1.5 are required. The reviewer takes over that case. Its expected net score is $U_R=Bh-L-c_R$. In a one-case comparison at fixed executed pair accuracy and other costs, the local pair beats review if
-$$c_R>B(h-p_Q)+k+c_P.$$
-Raising $h$ by 0.01 raises expert value by $0.01B$. If expert review uniquely sets $M$, it lowers the reservation price for a pair by the same amount. If another conventional route strictly sets $M$, a small increase in $h$ leaves that cutoff unchanged until the best alternative switches. In an adaptive learning system changing $h$ can also change the policy. [Simulator’s review draw](../../src/qcotrust/benchmark.py) · [Review eligibility and costs](../METHOD_CARD.md)
+**Why a dip is possible.** As a constructive finite-menu example let the classical policy earn $1-.40c_R$. With pair expense already deducted, two available consuming policies earn $1.21-.60c_R$ and $.735-.10c_R$; the classical route is also available. The best consuming route switches at $c_R=.95$. At $.50,.95,1.40$ the optional net gains are $.110,.020,.155$. These are constructed payoffs illustrating Corollary 2. A real or simulated pattern requires a direct test of cross-price contrasts.
 
-教学例：正确得 2 分，错误扣 2.10 分，故 $B=4.10$。假定四类线索等概率、执行完美、来不及发消息、粒子已认证、粒价 0.055、其他成本为零。经典事前计划赢 75%；一对理想粒子赢 85.36%。当 $h=0.96$，复核费约 **0.4914 分**时，专家与本地用对刚好打平。费为 0.30 时专家净得 1.536，超过本地用对的 1.3446；费为 0.50 时专家净得 1.336，本地用对略高，这一案可以留在两站处理。若专家正确率提高 1 个百分点，他的预期净值增加 0.041 分。这是演示预算权衡的例子，同一机构仍可把其他案件交给专家。量子测量只能协调局部行动，材料本身的真假仍须由案件的证据和评分规则判断。
+<a id="trained90"></a>
 
-## Results: hold the pair price fixed / 实验：固定粒价读同一列
+## Which regions did trained policies reach? / 已训练的策略在哪些条件下领先？
 
-In the released simulations below, three adapters are averaged within each paired seed, then results are averaged across 30 seeds. Each policy was retrained at its prices. At **zero per-pair price** and $h=0.96$, examine the full system (111) minus the classical team with equal safeguards (001). Gross minus resource cost equals net. Percentages in the referral column use all cases as their denominator.
+The full system (111) and equally safeguarded classical system (001) face **six pair prices × three review fees × five conditional expert accuracies**. Each cell averages the same three simulated tasks within each of 30 paired seeds. We reused 2,610 unique archived fits and trained 6,840 missing fits for the full Cartesian design, using the original 120 training episodes, 80 evaluation episodes and 12-step horizon. Every one of the 22 distinct archived cell means reproduces to reported precision. Expert accuracy is conditional on referral; each cell's observed success averages over all routes. [Data, assumptions and running instructions](../../results/adoption_validation/README.md)
 
-| Review fee | Gross score difference | Resource-cost difference | Net difference [pointwise 95% paired interval] | Cases sent to review, full / classical |
-| ---: | ---: | ---: | --- | ---: |
-| 0.50 | +0.01507 | +0.00500 | **+0.01007** [+0.00515, +0.01500] | 25.52% / 25.31% |
-| 0.95 | +0.00062 | −0.00463 | **+0.00525** [−0.00112, +0.01200] | 22.19% / 23.42% |
-| 1.40 | +0.00496 | −0.01059 | **+0.01555** [+0.00792, +0.02260] | 14.99% / 16.26% |
+![Ninety experimental settings. Purple means the classical system leads, teal the full system leads, and gray the simultaneous 95 percent interval includes zero.](figures/trained-price-quality-grid.png)
 
-低费时两队送审比例非常接近，量子队稍多付资源费，但其毛收益增加足以补回。中费时两队毛收益几乎一样，少花的钱带来小的正点估计，区间含零。高费时完整系统的总资源成本平均少 0.01059，复核率也低一些。成本包含所有实际资源，不能把整笔差值都归给少送审。粒价若是 0.10 或 0.20，三种复核费下都由经典队领先。[Archived intervals](../../results/camera_ready_sensitivity/summary.csv) · [Seed-level outcomes and use](../../results/camera_ready_sensitivity/seed_metrics.csv)
+| Comparison, all 90 settings | Full leads | Classical leads | Interval includes zero |
+| --- | ---: | ---: | ---: |
+| Pointwise 95% paired seed bootstrap | 27 | 30 | 33 |
+| Simultaneous 95% family across 90 mean differences | 9 | 24 | 57 |
 
-**Test the shape directly / 直接检验中间是否更低。** For an exploratory paired check at zero pair fee, take each seed’s average of the low- and high-review-fee gains and subtract its middle-fee gain. The mean is **+0.00756** with a percentile interval **[−0.00013,+0.01547]** (20,000 paired resamples, generator seed 20261211). Low minus middle is +0.00481 [−0.00152,+0.01118]; high minus middle is +0.01030 [−0.00010,+0.02089]. The within-cell intervals and this across-price contrast answer different questions. This exploratory grid does not establish a general U-shape.
+全部 9 个同时区间为正的组合都位于粒价 0 或 .010。全部 24 个同时区间为负的组合都位于粒价 .100 或 .200。粒价为零时 15 个点估计全部为正；粒价为 .100 和 .200 时，共 30 个点估计全部为负。57 个区间跨零的组合保留不确定性。这些是所选网格的结果，不能据此推断真实机构采用概率。
 
-在复核费 0.95、粒价 0.055 的独立质量扫描中，复核质量依次设为 50%、70%、85%、96%、100%，五个“完整减经典”净分差的逐格区间均跨零。提高 $h$ 提高一次专家复核本身的预期价值；整套重训练系统能领先多少，还取决于谁被送审及其他可行路径。[Review-quality sweep](../../results/camera_ready_sensitivity/summary.csv)
+- Fix $c_R=.50,h=.50$. Raising $c_P$ from 0 to .20 changes learned full-minus-classical net score from +.01833 (simultaneous interval +.00106 to +.03560) to −.02974 (−.04636 to −.01312).
+- Fix $c_P=0,c_R=.50$. Changing expert accuracy from .50 to 1.00 changes the learned contrast from +.01833 to +.00844 per case.
+- Fix $c_P=0,h=.96$. The low, middle and high review fees yield +.01007, +.00525 and +.01555. The average of the two endpoints minus the middle is +.00756 (pointwise interval −.00029 to +.01550 using 10,000 shared resamples). Across the 30 pair-price/quality slices, none has *both* endpoint-minus-middle contrasts above zero using a joint family of 90 shape contrasts. This design does not resolve a universal U-shape.
 
-Run the shape check from the repository root. / 在仓库根目录用现有数据复算。
+The working paper puts the region and its three corollaries first. The earlier default $(.055,.95,.96)$ remains one reproducibility anchor. The trained system can lose net value even when a fair mathematical team given optional pair access could retain every classical policy. [Working manuscript and editable source](../working-paper/README.md) · [Cell means and intervals](../../results/adoption_validation/trained_grid.csv) · [Direct shape contrasts](../../results/adoption_validation/review_shape.csv) · [Interactive AI lab](notebooks/ai-101.ipynb)
 
-```python
-import numpy as np
-import pandas as pd
-
-data = pd.read_csv("results/camera_ready_sensitivity/seed_metrics.csv")
-grid = data.query("suite == 'cost_grid' and pair_cost == 0 and review_quality == 0.96")
-by_seed = grid.pivot_table(index="seed", columns=["method", "review_cost"],
-                           values="net_utility", aggfunc="mean")
-gain = by_seed["qcot_ait"] - by_seed["qcot_t"]
-curvature = (gain[0.50] + gain[1.40]) / 2 - gain[0.95]
-rng = np.random.default_rng(20261211)
-resampled = rng.choice(curvature.to_numpy(), size=(20_000, len(curvature)))
-print(curvature.mean(), np.quantile(resampled.mean(axis=1), [.025, .975]))
-```
 
 ## Return to economics / 回到经济学
 

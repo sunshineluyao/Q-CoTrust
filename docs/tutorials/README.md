@@ -20,6 +20,8 @@ Two desks must check **one claim** before a deadline. Each sees one private flag
 
 [Follow one claim through three game trees / 沿三棵博弈树核查同一案](one-claim.md) · [Matched staffing experiment / 人人与人机的配对实验](notebooks/ai-101.ipynb)
 
+[Adoption region and three corollaries / 优势区域与三个子定理](adoption-theory.md#region) · [90 trained comparisons / 90 组配对模拟](adoption-theory.md#trained90)
+
 ### What each discipline contributes / 三门学科各答一问
 
 | Discipline | Object we change | What the institution learns |
@@ -98,6 +100,6 @@ The install reads the project’s pinned packages. The labs then run offline on 
 | 14–16 | Which outcomes improve at equal workload or equal prices? / 同等资源下谁获益？ | [Fairness and Pareto curves](adoption-theory.md#welfare) · [Archived results and intervals](ai-101.md#evidence) |
 | 17–19 | Does an AI change the pair’s value once all costs are counted? / 计入全部成本，人机分工改变什么？ | [Staffing and break-even price](ai-101.md#staffing) · [Field design](one-claim.md) |
 | 20–22 · Q&A | What happens when a bit arrives in time? Why is the triangle probability 3/8? / 通信是否赶得上？三角形为何是 3/8？ | [Message timing](econ-101.md#message-deadlines) · [Triangle derivation](quantum-101.md#triangle-rooms) |
-| 23–27 · Q&A | Which worker matters, which open tool should we use, and which equilibrium is justified, and how do we read the frontier? / 换人、换工具、选解概念各意味着什么？ | [Matched staffing and software](one-claim.md#labs) · [Team-optimal rule](adoption-theory.md#team101) · [Slides and script](../talks/satquml/speaker-script.md#slide-26) |
+| 23–28 · Q&A | Which worker matters, which open tool should we use, and which equilibrium is justified, and how do we read the frontier? / 换人、换工具、选解概念各意味着什么？ | [Matched staffing and software](one-claim.md#labs) · [Team-optimal rule](adoption-theory.md#team101) · [Slides and script](../talks/satquml/speaker-script.md#slide-26) |
 
 [Paper and workshop record](https://openreview.net/forum?id=meGaGboi1G) · [30-second robot film and captions](../../media/highlight/README.md) · [Project glossary](../GLOSSARY.md)

@@ -1,0 +1,36 @@
+{
+  "pair_prices": [
+    0.0,
+    0.01,
+    0.025,
+    0.055,
+    0.1,
+    0.2
+  ],
+  "review_prices": [
+    0.5,
+    0.95,
+    1.4
+  ],
+  "expert_accuracy": [
+    0.5,
+    0.7,
+    0.85,
+    0.96,
+    1.0
+  ],
+  "n_cells": 90,
+  "unique_fits": 9450,
+  "archived_fits": 2610,
+  "new_fits": 6840,
+  "paired_seeds": 30,
+  "adapters": [
+    "global_team",
+    "claim_verify",
+    "public_response"
+  ],
+  "train_episodes": 120,
+  "eval_episodes": 80,
+  "horizon": 12,
+  "pointwise_bootstrap_draws": 5000
+}

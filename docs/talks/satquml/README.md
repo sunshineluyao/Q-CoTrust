@@ -3,7 +3,7 @@
 **Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark**  
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
-Slides 1–19 tell the story in about nine minutes in one language. Slides 20–27 are for discussion. / 主讲为第 1–19 页，单语约九分钟；第 20–27 页供问答。
+Slides 1–19 tell the story in about nine minutes in one language. Slides 20–28 are for discussion. / 主讲为第 1–19 页，单语约九分钟；第 20–28 页供问答。
 
 [PowerPoint with nine embedded films](Q-CoTrust-SaTQuML-Slides.pptx) · [Slides as PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Bilingual speaker script (PDF)](Q-CoTrust-SaTQuML-Speaker-Script.pdf) · [English and Chinese script by slide](speaker-script.md)
 
@@ -33,12 +33,12 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | 8 | [Which endings does entanglement make more likely?](speaker-script.md#slide-8) | [Quantum 101](../../tutorials/quantum-101.md#games) | [Choose the local axes / 本地选择测量轴](../../../media/tutorials/measurement.mp4) |
 | 9 | [What can the offices coordinate without a call?](speaker-script.md#slide-9) | [Econ 101](../../tutorials/econ-101.md#advice) | — |
 | 10 | [Who acts locally, and who can review the whole claim?](speaker-script.md#slide-10) | [AI 101](../../tutorials/ai-101.md#system) | [An execution error / 一次执行差错](../../../media/tutorials/ai.mp4) |
-| 11 | [When should the offices pay for a pair?](speaker-script.md#slide-11) | [Theory and derivation](../../tutorials/adoption-theory.md) | — |
-| 12 | [How do pair and review prices change the gain?](speaker-script.md#slide-12) | [Theory and derivation](../../tutorials/adoption-theory.md) | — |
-| 13 | [When can the offices handle the case locally?](speaker-script.md#slide-13) | [Theory and derivation](../../tutorials/adoption-theory.md) | — |
+| 11 | [Where does a pair strictly improve team value?](speaker-script.md#slide-11) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
+| 12 | [How do the two resource prices move the boundary?](speaker-script.md#slide-12) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
+| 13 | [Whose success rate changes the adoption decision?](speaker-script.md#slide-13) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
 | 14 | [Who gains, and how much expert work is saved?](speaker-script.md#slide-14) | [Theory and derivation](../../tutorials/adoption-theory.md#welfare) | — |
-| 15 | [With equal review rights, the net gain is near zero](speaker-script.md#slide-15) | [AI 101](../../tutorials/ai-101.md#evidence) | — |
-| 16 | [Why is the middle review price uncertain?](speaker-script.md#slide-16) | [AI 101](../../tutorials/ai-101.md#evidence) | — |
+| 15 | [What happened across all 90 trained settings?](speaker-script.md#slide-15) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | — |
+| 16 | [Why is the middle review price uncertain?](speaker-script.md#slide-16) | [90 experiments and direct shape tests](../../../results/adoption_validation/README.md) | — |
 | 17 | [A better joint plan can change whom it pays to hire](speaker-script.md#slide-17) | [AI 101](../../tutorials/ai-101.md#staffing) | — |
 | 18 | [Does a human–AI team gain more from a pair?](speaker-script.md#slide-18) | [AI 101](../../tutorials/ai-101.md#evidence) | — |
 | 19 | [What would a quantum pair be worth to your team?](speaker-script.md#slide-19) | [AI 101](../../tutorials/ai-101.md#evidence) | — |
@@ -50,6 +50,9 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | 25 | [What can I change in each open-source lab?](speaker-script.md#slide-25) | [Six live demos and software citations](../../tutorials/one-claim.md#labs) | — |
 | 26 | [Which game-theoretic solution do we compute?](speaker-script.md#slide-26) | [Theory and derivation](../../tutorials/adoption-theory.md) | — |
 | 27 | [What does the workload–accuracy frontier show?](speaker-script.md#slide-27) | [Theory and derivation](../../tutorials/adoption-theory.md#welfare) | — |
+| 28 | [Where is the strict quantum advantage region?](speaker-script.md#slide-28) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
+
+[Adoption region and 90 trained comparisons](../../tutorials/adoption-theory.md#region) · [Editable working paper](../../working-paper/README.md)
 
 ### Which number belongs to which question? / 每个数回答哪道题？
 
@@ -59,7 +62,7 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | Matched teams, hypothetical handoff rates (slide 21) / 同案假设及时率 | Try one bit or use a ready pair | At 20% on time, the pair leads by 5.36 percentage points. At 80%, the message leads by 9.64 points. Identical timing gives identical success for two humans and a human–AI team. / 及时率相同时，两种团队的结果相同。 |
 | Triangle, fixed ordered starts (1,2), 60° apart (slide 22) | Equal readouts versus a meeting in room 3 | Equal readouts = 3/4. Only 11 meets = 3/8. |
 | Triangle, nine equally likely starts (slide 22) | Average meeting probability; equal-cost message tie | 5/9 no message, 7/12 ideal pair, 2/3 always-timely bit. The attempted bit ties at 25% on time. |
-| Three simulated organizational tasks (slide 15) | Full minus classical net value per case with equal safeguards | −0.003 with paired 95% interval [−0.009,+0.003]. |
+| Historical reference setting for three simulated tasks (the full grid is on slide 15) | Full minus classical net value per case with equal safeguards | −0.003 with paired 95% interval [−0.009,+0.003]. |
 | Worked staffing exercise (slide 17) | Pair fee at which the best staffing plans tie | 0.049 point, using 0.75 and 0.85 as the intended success rates. |
 
 [Archived organizational results](../../../results/camera_ready_sensitivity/matched_role_contrasts.csv) · [Triangle protocol controls](../../../results/robot_pilot_v1/protocol_bounds.csv) · [Workshop paper](https://openreview.net/forum?id=meGaGboi1G)
