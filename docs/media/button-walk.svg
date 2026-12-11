@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="164" height="36" viewBox="0 0 164 36" role="img"><title>Replication guide</title><rect x=".5" y=".5" width="163" height="35" rx="7" fill="#211C34" stroke="#756887"/><g fill="none" stroke="#CAAAFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12 h5 c3 0 4 1 4 3 v10 c-1-2-3-3-6-3 h-3z M21 15 c1-2 2-3 5-3 h3 v10 h-3 c-2 0-3 1-5 3"/></g><text x="38" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#FAF6FF">Replication guide</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="163" height="44" viewBox="0 0 163 44" role="img" aria-labelledby="title desc">
+  <title id="title">Walkthrough</title>
+  <desc id="desc">Follow the replication guide</desc>
+  <rect x="0.75" y="0.75" width="161.5" height="42.5" rx="9" fill="#282337" stroke="#8B819E" stroke-width="1.5"/>
+  <rect x="9" y="8" width="28" height="28" rx="6" fill="#443956"/>
+  <g transform="translate(14.5 13.5)" fill="none" stroke="#E3D8FF" color="#E3D8FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="3.1" cy="4" r="1.45"/><circle cx="13.8" cy="12.7" r="1.45"/><path d="M4.8 4h4.4a2.1 2.1 0 0 1 0 4.2H7a2.2 2.2 0 0 0 0 4.5h5.2"/></g>
+  <text x="43" y="27.25" fill="#F9F6FF" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">Walkthrough</text>
+</svg>

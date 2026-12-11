@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="161" height="36" viewBox="0 0 161 36" role="img"><title>Figures &amp; poster</title><rect x=".5" y=".5" width="160" height="35" rx="7" fill="#211C34" stroke="#756887"/><g fill="none" stroke="#FFD58C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="11" width="16" height="13" rx="2"/><path d="M14 22 l4-5 3 3 3-4 3 5"/></g><text x="38" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#FAF6FF">Figures &amp; poster</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="44" viewBox="0 0 196 44" role="img" aria-labelledby="title desc">
+  <title id="title">Figures &amp; poster</title>
+  <desc id="desc">Explore the eight figures and the workshop poster</desc>
+  <rect x="0.75" y="0.75" width="194.5" height="42.5" rx="9" fill="#F9DDAE" stroke="#A1773F" stroke-width="1.5"/>
+  <rect x="9" y="8" width="28" height="28" rx="6" fill="#765226"/>
+  <g transform="translate(14.5 13.5)" fill="none" stroke="#FFF4DD" color="#FFF4DD" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="13.2" height="10.9" rx="1.5"/><path d="m3.5 12 3.7-4 2.3 2.4 2.2-2.2 2.3 2.5"/><circle cx="11.9" cy="5.9" r=".7" fill="currentColor" stroke="none"/></g>
+  <text x="43" y="27.25" fill="#3B2A17" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">Figures &amp; poster</text>
+</svg>
