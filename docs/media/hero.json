@@ -1,0 +1,12 @@
+{
+  "hero": "Q-CoTrust: When is a quantum pair worth using?",
+  "generator": "scripts/make_readme_hero.py",
+  "desktop": "docs/media/q-cotrust-hero.svg",
+  "phone": "docs/media/q-cotrust-hero-mobile.svg",
+  "source": "results/camera_ready_sensitivity/matched_role_contrasts.csv",
+  "selection": {"adapter": "all", "contrasts": ["111--000", "111--001"], "unit": "normalized net value per task"},
+  "marks": {"source_and_sites": "Illustration of pre-distributed shares at two decision sites", "circle_amber": "Full system versus a classical team without safeguards", "diamond_mint": "Full system versus a classical team with equal safeguards", "horizontal_line": "Pointwise 95% paired-seed interval", "zero": "Equal net value"},
+  "palette": {"field": "#141326", "ink": "#F9F6FF", "mechanism": "#CAAAFF", "matched": "#6EE1D4", "unmatched": "#FFD58C"},
+  "evidence": "Synthetic default-price task. Three scenarios averaged within each of 30 paired seeds. An interval crossing zero leaves the direction uncertain.",
+  "alt": "Two simulated sites share a pair. With equal safeguards the estimated gain is −0.003 per task and the interval includes zero."
+}
