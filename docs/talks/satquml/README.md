@@ -9,7 +9,7 @@ Slides 1–22 form a nine-minute talk in one language. Slides 23–33 are for di
 
 [PowerPoint with ten embedded films](Q-CoTrust-SaTQuML-Slides.pptx) · [Slides as PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Bilingual speaker script (PDF)](Q-CoTrust-SaTQuML-Speaker-Script.pdf) · [English and Chinese script by slide](speaker-script.md)
 
-The opening follows Schelling’s meeting question, four economics laureates, a two-player payoff matrix, and the economics of teams. Slide 5 defines distributed information and action authority. The same human and Unitree G1 move from that general system to the payment dispute on slide 6. Slide 7 decodes the reports and changes the evidence while holding the outputs fixed. / 从谢林的会合问题出发，先讲四位经济学奖得主、协调矩阵与团队理论，第 5 页定义分布式人机系统，第 6 页进入扣款争议。
+The opening moves from Schelling’s station to a human and an AI at two desks. Slide 6 gives truthful raw reporting to an authorized OR receiver. Slide 7 introduces the fixed XOR benchmark and a documented use of XOR for disagreement review. / 第 6 页让平台直接汇总原始标记，四种全对。第 7 页才加上固定异或的假设，并解释实际筛查机构为何用异或识别意见分歧。
 
 ### Watch, then run the same example / 先观看，再复算
 
@@ -34,14 +34,14 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | 3 | [If both people want to meet, why can they still miss?](speaker-script.md#slide-3) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 4 | [Why can a team with one goal still fail?](speaker-script.md#slide-4) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 5 | [What is a distributed human–AI decision system?](speaker-script.md#slide-5) | [Distributed information and authority / 分布式信息与行动权](../../tutorials/ai-101.md#distributed-first) | [Human and Unitree G1 / 人与人形机器人](../../../media/tutorials/humanoid-handoff.mp4) |
-| 6 | [Can these two desks settle one disputed charge?](speaker-script.md#slide-6) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Same desks, receipt and ledger / 同一组人机查两份记录](../../../media/tutorials/opening.mp4) |
-| 7 | [Why do opposite outputs earn points here?](speaker-script.md#slide-7) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Decode 01 and 11 / 比较警示与无异常](../../../media/tutorials/claim-round.mp4) |
+| 6 | [Can the platform just combine the two warnings?](speaker-script.md#slide-6) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Timely raw flags and OR / 原始标记及时汇总](../../../media/tutorials/opening.mp4) |
+| 7 | [Why do different buttons sometimes win?](speaker-script.md#slide-7) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [When raw 11 fails under XOR / 固定异或为何可能漏报](../../../media/tutorials/claim-round.mp4) |
 | 8 | [What can each office know when it chooses?](speaker-script.md#slide-8) | [AI 101](../../tutorials/ai-101.md#system) | — |
 | 9 | [What does measuring one qubit tell us?](speaker-script.md#slide-9) | [Quantum 101](../../tutorials/quantum-101.md#qubit) | [One qubit / 一个量子比特](../../../media/tutorials/qubit.mp4) |
-| 10 | [How do two qubits become an entangled Bell pair?](speaker-script.md#slide-10) | [Quantum 101](../../tutorials/quantum-101.md#pair) | [Prepare a Bell pair / 制备贝尔对](../../../media/tutorials/bell.mp4) |
-| 11 | [Which endings does entanglement make more likely?](speaker-script.md#slide-11) | [Quantum 101](../../tutorials/quantum-101.md#games) | [Choose the local axes / 本地选择测量轴](../../../media/tutorials/measurement.mp4) |
+| 10 | [What do two desks read from one Bell pair?](speaker-script.md#slide-10) | [Quantum 101](../../tutorials/quantum-101.md#pair) | [Prepare a Bell pair / 制备贝尔对](../../../media/tutorials/bell.mp4) |
+| 11 | [What happens in 100 repeats of one warning case?](speaker-script.md#slide-11) | [Quantum 101](../../tutorials/quantum-101.md#games) | [Choose the local axes / 本地选择测量轴](../../../media/tutorials/measurement.mp4) |
 | 12 | [What can the offices coordinate without a call?](speaker-script.md#slide-12) | [Econ 101](../../tutorials/econ-101.md#advice) | — |
-| 13 | [Who acts locally, and who can review the whole claim?](speaker-script.md#slide-13) | [AI 101](../../tutorials/ai-101.md#system) | [An execution error / 一次执行差错](../../../media/tutorials/ai.mp4) |
+| 13 | [How do the two desks choose, act and request review?](speaker-script.md#slide-13) | [AI 101](../../tutorials/ai-101.md#system) | [An execution error / 一次执行差错](../../../media/tutorials/ai.mp4) |
 | 14 | [Where does a pair strictly improve team value?](speaker-script.md#slide-14) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
 | 15 | [Which values of one parameter favor the pair?](speaker-script.md#slide-15) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |
 | 16 | [When does a better expert change the decision?](speaker-script.md#slide-16) | [Theory and derivation](../../tutorials/adoption-theory.md#region) | — |

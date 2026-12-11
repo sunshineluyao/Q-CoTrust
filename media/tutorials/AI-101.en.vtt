@@ -10,13 +10,16 @@ Each commits a local action before the records can be pooled.
 Two desks and one shared outcome. What could they decide together?
 
 00:00:08.000 --> 00:00:08.670
-The same two desks.
+The same two desks. First allow direct reporting.
 
 00:00:08.670 --> 00:00:11.300
-A customer disputes a duplicate charge. The human checks the receipt and the AI checks the ledger.
+The receipt has a warning. The ledger has no warning.
 
-00:00:11.300 --> 00:00:16.000
-The receipt raises a warning; the ledger is clear. In this example the desks send 0 and 1.
+00:00:11.300 --> 00:00:13.400
+Only the merchant’s one-bit flag needs to reach the platform in time.
+
+00:00:13.400 --> 00:00:16.000
+Direct OR gives the right answer on all four flag pairs, with accurate and timely reports.
 
 00:00:16.000 --> 00:00:19.000
 Before the claim arrives, give one qubit of a Bell pair to each local reader.

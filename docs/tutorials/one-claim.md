@@ -18,21 +18,26 @@ A **player** is a decision maker. A **strategy** maps each possible private obse
 
 <a id="decode"></a>
 
-### Why would different bits win? / 为什么两个动作不同，这次就能得分？
+### From choosing a gate to reporting a warning / 从同门会合到报对警示
 
-Ask one question about the **records**. Did either desk see a warning? Then decode the **report**. Equal output bits report no warning. Different output bits report a warning. A single bit carries no independent vote or verdict. / 先问两份记录中有没有警示，再问两位合起来报告的是什么。每一位都是同一份报告的一部分。
+At the station **A and B are the two travelers**, and **a and b are their choices**. Write East as 0 and West as 1. They meet when their choices match. At the two desks, keep the same notation. Now **x and y are the warnings in the receipt and ledger**. The team’s factual question is whether either record warns. “No warning” means neither record showed this flag. The records could still be incomplete. / 车站要求两人选同门。核查案要求团队报对“有无警示”。甲乙是站点，小写 a、b 始终是两方动作，x、y 只表示所见。对本案的观察标记判对，不等于查明真实欺诈。
 
-| Evidence $(x,y)$ / 记录 | Correct answer / 标准答案 | Report $(a,b)$ / 提交 | Decoded answer / 读码 | Gross team points / 收益 |
-| --- | --- | --- | --- | ---: |
-| 1, 0 | Warning / 有警示 | 0, 1 | Warning / 有警示 | +2.00 |
-| 1, 0 | Warning / 有警示 | 1, 1 | No warning / 无警示 | −2.10 |
-| 0, 0 | No warning / 无警示 | 1, 1 | No warning / 无警示 | +2.00 |
+**Why not send both flags and take OR?** Yes. If the merchant can send its warning bit to an authorized platform in time, the platform already has the ledger bit. It can correctly report “warning” whenever either record warns, on every input. An inability to send a complete receipt does not establish that one warning bit cannot be sent. / 平台已有自己的账本，只需商户那一位及时送到，四种都正确。
 
-Hold case value at 2 and the high-risk flag at 1 in every row. The failure multiplier is 0.70 and the high-risk factor is 1.5. A wrong answer therefore costs $0.70 × 2 × 1.5=2.10$ points before resource fees. Changing the evidence reverses the score of the very same report 11. / 三行都固定案值为 2、高风险标记为 1。即使两份记录都查清无异常，这个教学比较仍固定案件的风险等级；风险等级和局部警示是两个变量。
+| Receipt / 收据 | Ledger / 账本 | Correct OR / 应报告 | Buttons that earn the reward with fixed XOR / 固定异或时得分的选择 |
+| --- | --- | --- | --- |
+| No warning | No warning | No warning / 无警示 | Same / 相同 · 00 or 11 |
+| No warning | Warning | Warning / 有警示 | Different / 不同 · 01 or 10 |
+| Warning | No warning | Warning / 有警示 | Different / 不同 · 01 or 10 |
+| Warning | Warning | Warning / 有警示 | Different / 不同 · 01 or 10 |
 
-The research design asks how well separated agents can coordinate under one fixed output rule. The target $x\lor y$ equals one when either record warns. The decoder $a\oplus b$ equals one when the two action bits differ. The benchmark scores their equality after commitment. If an authorized decision maker receives both original flags in time and can choose the decoder, computing OR directly answers every case under perfect execution. A real dispute workflow would need evidence for imposing this interface and deadline. / 固定读码方式使我们可以比较不同协调资源。若能及时汇总原始警示，直接判断是否至少有一个 1 即可；实际支付业务是否有这样的接口限制要另行验证。
+**Why can different buttons win?** In the fixed-XOR benchmark, the pair of buttons encodes one team answer: different means “warning”, same means “no warning”. If both records warn and both desks truthfully submit 1, an OR receiver returns 1 (correct) and a fixed XOR receiver returns 0 (miss). If neither record warns, different buttons cause a false warning. The benchmark scores the decoded answer against the observed records. It awards the same points to the team. In the high-risk teaching example a correct answer earns +2 and a wrong answer earns −2.10, before resource fees. / 把两方的动作用 XOR 读成一句话，再和两份记录对照。可能错的是这句话。不同本身没有奖励；同样的两个按钮换一种案情，可能从对变错。
 
-[Slide 7 animation](../../media/tutorials/claim-round.mp4) · [Change all four bits in the Econ notebook](notebooks/econ-101.ipynb) · [ClaimVerify source](../../src/qcotrust/adapters.py) · [Error cost](../../src/qcotrust/config.py)
+The station requires $a\oplus b=0$. ClaimVerify requires $a\oplus b=x\lor y$. The second condition is a modeling assumption. One bit per desk, records kept private and using an AI do not imply fixed XOR. With uniform inputs, perfect execution, no timely message and no review, the same fixed-XOR interface yields 75% for the best classical strategy and about 85.36% for the ideal pair. Timely pooling with OR gives 100%, under any distribution of warning flags.
+
+**A documented reason to use XOR.** In a retrospective human–AI breast-screening study, one center referred a case for arbitration if the two readers disagreed about recall for either breast (XOR per breast, then OR across breasts). Another referred any recall recommendation (OR). These rules answer “do we disagree?” and “did anyone recommend recall?” Both are ordinary classical comparisons. This study did not evaluate ClaimVerify, quantum devices or payments. / 一家中心关心同侧乳房的召回意见有没有分歧；另一家关心有没有人建议召回。论文没有验证支付平台必须用异或。[Warren et al., *Nature Cancer*, 2026](https://doi.org/10.1038/s43018-026-01128-z) · [Arbitration methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC13035470/)
+
+[Watch the scoring matrix](../../media/tutorials/claim-round.mp4) · [Switch between the two receivers in the Econ notebook](notebooks/econ-101.ipynb) · [ClaimVerify source](../../src/qcotrust/adapters.py) · [Error cost](../../src/qcotrust/config.py)
 
 ```mermaid
 flowchart TD

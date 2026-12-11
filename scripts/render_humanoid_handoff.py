@@ -146,13 +146,21 @@ def scene(robot, seconds, case, still=False):
     rendered=robot.pose(motion).crop((0,0,302,286));im.paste(rendered,(710,77),rendered)
     d=ImageDraw.Draw(im);d.line((662,340,1122,340),fill="#C2B8CF",width=3)
     committed=seconds>=3.3 and not bridge
-    left=("RECEIPT  /  x","1   Warning") if concrete else ("LOCAL RECORD","x")
-    right=("LEDGER  /  y","0   Clear") if concrete else ("LOCAL RECORD","y")
-    display(im,350,TEAL,left,("Sent   a = 0" if concrete else "Submitted   a") if committed else "")
-    display(im,940,PLUM,right,("Sent   b = 1" if concrete else "Submitted   b") if committed else "")
+    left=("RECEIPT","1   Warning") if concrete else ("LOCAL RECORD","x")
+    right=("LEDGER","0   No warning") if concrete else ("LOCAL RECORD","y")
+    display(im,350,TEAL,left,("Send warning" if concrete else "Submitted   a") if committed else "")
+    display(im,940,PLUM,right,("Local record" if concrete else "Submitted   b") if committed else "")
+    if concrete and committed:
+        # A timely classical bit reaches B. The larger source records stay local.
+        d=ImageDraw.Draw(im)
+        d.line((550,125,920,125),fill=TEAL,width=4)
+        d.polygon([(920,118),(936,125),(920,132)],fill=TEAL)
+        d.rounded_rectangle((567,108,713,141),8,fill="#FFFFFF",outline=TEAL,width=2)
+        label(d,(579,124),"warning = 1",17,TEAL,True)
     if bridge:line="Two desks. Two records. One shared outcome."
     elif concrete and seconds<3.3:line="The merchant sees its receipt. The platform sees its ledger."
-    elif concrete:line="Both submit before either can see the other record. How is 01 scored?"
+    elif concrete and seconds<5.4:line="The receipt flag arrives at the authorized platform before the decision."
+    elif concrete:line="The platform computes 1 OR 0 = 1. At least one record has a warning."
     elif seconds<3.3:line="Each site reads its own record. The other site’s record stays private."
     else:line="Before the deadline, both sites commit a local action."
     d=ImageDraw.Draw(im);d.rounded_rectangle((1,377,1198,438),12,fill="#30263C")
