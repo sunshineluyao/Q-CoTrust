@@ -1,13 +1,15 @@
 # SaTQuML talk · 现场报告
 
+[Watch slides 5–7 in 26 seconds / 26 秒看人机交接与计分](../../../media/tutorials/humanoid-handoff-and-score.mp4)
+
 **Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark**  
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
 Slides 1–22 form a nine-minute talk in one language. Slides 23–33 are for discussion. / 主讲为第 1–22 页，单语约九分钟。第 23–33 页供问答。
 
-[PowerPoint with nine embedded films](Q-CoTrust-SaTQuML-Slides.pptx) · [Slides as PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Bilingual speaker script (PDF)](Q-CoTrust-SaTQuML-Speaker-Script.pdf) · [English and Chinese script by slide](speaker-script.md)
+[PowerPoint with ten embedded films](Q-CoTrust-SaTQuML-Slides.pptx) · [Slides as PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Bilingual speaker script (PDF)](Q-CoTrust-SaTQuML-Speaker-Script.pdf) · [English and Chinese script by slide](speaker-script.md)
 
-The opening follows Schelling’s meeting question, four economics laureates, a two-player payoff matrix, and the economics of teams. Slide 5 defines distributed information and action authority. Slide 6 introduces the payment dispute. / 从谢林的会合问题出发，先讲四位经济学奖得主、协调矩阵与团队理论，第 5 页定义分布式人机系统，第 6 页进入扣款争议。
+The opening follows Schelling’s meeting question, four economics laureates, a two-player payoff matrix, and the economics of teams. Slide 5 defines distributed information and action authority. The same human and Unitree G1 move from that general system to the payment dispute on slide 6. Slide 7 decodes the reports and changes the evidence while holding the outputs fixed. / 从谢林的会合问题出发，先讲四位经济学奖得主、协调矩阵与团队理论，第 5 页定义分布式人机系统，第 6 页进入扣款争议。
 
 ### Watch, then run the same example / 先观看，再复算
 
@@ -31,9 +33,9 @@ The slide clips and the three compilations carry selectable English and Chinese 
 | 2 | [Four laureates on how we coordinate](speaker-script.md#slide-2) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 3 | [If both people want to meet, why can they still miss?](speaker-script.md#slide-3) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
 | 4 | [Why can a team with one goal still fail?](speaker-script.md#slide-4) | [How economic coordination developed / 协调博弈史](../../tutorials/econ-101.md#history) | — |
-| 5 | [What is a distributed human–AI decision system?](speaker-script.md#slide-5) | [Distributed information and authority / 分布式信息与行动权](../../tutorials/ai-101.md#distributed-first) | — |
-| 6 | [Why can neither office settle this claim alone?](speaker-script.md#slide-6) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Two desks see different flags / 两站看到不同线索](../../../media/tutorials/opening.mp4) |
-| 7 | [What do two desks decide about one claim?](speaker-script.md#slide-7) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [One completed claim / 核查案逐步回放](../../../media/tutorials/claim-round.mp4) |
+| 5 | [What is a distributed human–AI decision system?](speaker-script.md#slide-5) | [Distributed information and authority / 分布式信息与行动权](../../tutorials/ai-101.md#distributed-first) | [Human and Unitree G1 / 人与人形机器人](../../../media/tutorials/humanoid-handoff.mp4) |
+| 6 | [Can these two desks settle one disputed charge?](speaker-script.md#slide-6) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Same desks, receipt and ledger / 同一组人机查两份记录](../../../media/tutorials/opening.mp4) |
+| 7 | [Why do opposite outputs earn points here?](speaker-script.md#slide-7) | [Econ 101](../../tutorials/econ-101.md#private-clues) | [Decode 01 and 11 / 比较警示与无异常](../../../media/tutorials/claim-round.mp4) |
 | 8 | [What can each office know when it chooses?](speaker-script.md#slide-8) | [AI 101](../../tutorials/ai-101.md#system) | — |
 | 9 | [What does measuring one qubit tell us?](speaker-script.md#slide-9) | [Quantum 101](../../tutorials/quantum-101.md#qubit) | [One qubit / 一个量子比特](../../../media/tutorials/qubit.mp4) |
 | 10 | [How do two qubits become an entangled Bell pair?](speaker-script.md#slide-10) | [Quantum 101](../../tutorials/quantum-101.md#pair) | [Prepare a Bell pair / 制备贝尔对](../../../media/tutorials/bell.mp4) |

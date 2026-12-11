@@ -113,6 +113,8 @@ Each desk returns a bit, $a$ or $b$. The symbol $\oplus$ (XOR) is 1 when the two
 
 两站分别交回 $a,b$ 两个比特。$\oplus$ 叫“异或”，两位不同得 1，相同得 0。$\lor$ 叫“或”，至少有一个标记是 1 就得 1。判分规则是 $a\oplus b=x\lor y$。两个结果**合起来**编码答案。例如一站报 1，并不能单独解释成整条消息是假的。
 
+**Why might a “disagreement” win?** Read the outputs as a code. 00 and 11 report no warning. 01 and 10 report a warning. Different bits win only when the evidence calls for a warning. Keep the report at 11 and change the records from 10 to 00. A missed warning becomes a correct answer. / 把输出固定为 1、1，只改案情，就能从扣分变成得分。[Two cases and the reason for the fixed decoder](one-claim.md#decode) · [Play the scoring matrix](../../media/tutorials/claim-round.mp4)
+
 | Private flags $(x,y)$ / 私人线索 | Required relation / 赢的条件 | Winning outputs $(a,b)$ / 得分的组合 |
 | --- | --- | --- |
 | (0,0) | Match / 相同 | 00, 11 |
