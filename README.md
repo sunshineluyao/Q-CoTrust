@@ -1,5 +1,7 @@
 # Q-CoTrust
 
+[![Zenodo DOI for NeurIPS 2026 SaTQuML v2](https://zenodo.org/badge/DOI/10.5281/zenodo.25125907.svg)](https://doi.org/10.5281/zenodo.25125907)
+
 **When does better coordination justify the cost of entanglement?** Q-CoTrust compares simulated human–AI teams on the same cases with equal access to expert review. It separates the policy that guides a decision, the supply of usable entangled pairs and the rules for seeking help.
 
 **NeurIPS 2026 · SaTQuML** &nbsp; [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [PDF slides](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf) · [Animated PowerPoint](docs/talks/satquml/Q-CoTrust-NeurIPS-2026.pptx) · [Reading guide](docs/talks/satquml/Q-CoTrust-Reading-Guide.md) · [GitHub releases](https://github.com/sunshineluyao/Q-CoTrust/releases) · [Evidence by slide](docs/talks/satquml/nine-minute-talk.md) · [Open questions](docs/talks/satquml/README.md#future)
@@ -107,6 +109,6 @@ python scripts/check_first_result.py
 
 Luyao Zhang. *[Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark](https://openreview.net/forum?id=meGaGboi1G)*. NeurIPS 2026 SaTQuML Workshop.
 
-[Machine-readable citation](CITATION.cff) · [Presentation and checksums](docs/talks/satquml/README.md) · [Replication map](docs/replication-map.csv)
+[Machine-readable citation](CITATION.cff) · [SaTQuML v2 archive](https://doi.org/10.5281/zenodo.25125907) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25125906) · [Presentation and checksums](docs/talks/satquml/README.md) · [Replication map](docs/replication-map.csv)
 
 [Folder index](docs/WALKTHROUGH.md#directory-index) · [Glossary](docs/GLOSSARY.md) · [Configuration](configs/) · [Code](src/qcotrust/) · [Tests](tests/) · [Data card](docs/DATA_CARD.md) · [Limits](docs/CLAIMS_AND_LIMITATIONS.md) · [Code license](LICENSE) · [Data license](LICENSE-DATA.md) · [AI use](docs/AI_USE.md)
