@@ -14,7 +14,7 @@
 
 | Research question | Method and scientific reasoning | Open-source implementation | Finding |
 | --- | --- | --- | --- |
-| [**RQ1**](#rq1) · Under what conditions does a pair strictly improve the best feasible decision? | **Method 1 · Deduction.** Compare expected payoffs, derive necessary and sufficient conditions, and test the boundaries. | Exact algebra, Python, NumPy and rational arithmetic. [Z3 checks](#verification) added after the paper. | **Finding 1.** A pair must cover its cost against every feasible alternative. Lower review fees or better experts can reverse the decision. |
+| [**RQ1**](#rq1) · Under what conditions does a pair strictly improve the best feasible decision? | **Method 1 · Deduction.** Compare expected payoffs, derive necessary and sufficient conditions, and test the boundaries. | Algebra, Python, NumPy and exact fractions. [Lean and Z3 verification](#verification) added after the paper. | **Finding 1.** A pair must cover its cost against every feasible alternative. Lower review fees or better experts can reverse the decision. |
 | [**RQ2**](#rq2) · Do trained teams achieve that gain when both receive the same safeguards? | **Method 2 · Controlled computational experiment.** Vary roles and prices, pair simulation runs and estimate uncertainty. | [Python benchmark](../src/qcotrust/), NumPy, pandas and Matplotlib | **Finding 2.** At default prices the matched estimate is −0.003 with a 95% interval of [−0.009, +0.003]. Across 90 settings, 9 favor the full system, 24 favor the classical team and 57 are inconclusive. |
 
 This is a **theoretical and computational study**. RQ1 describes an optimum. RQ2 measures what learned policies achieve. An optimal team can decline the pair, while a trained policy can overpay. The two labels organize the working paper for readers. All benchmark workers, pairs and outcomes were simulated on conventional computers.
@@ -30,7 +30,7 @@ Each row is a component of RQ1. References use the [working paper](working-paper
 | **1.1** What can local plans achieve? | Constructive proof and exhaustive enumeration of a published three-room game, §3 | [Research solver](../src/qcotrust/rendezvous.py) · [Nashpy, QuantEcon and Mesa teaching lab](tutorials/robot-101/README.md) | The best of 64 deterministic plan pairs meets in 5 of 9 starts. Mixing plans cannot improve the maximum. |
 | **1.2** What changes with entanglement? | Derive the joint measurement probabilities and sum winning branches, §3 | [PennyLane demonstration](tutorials/robot-101/bell-actions.csv) · [MuJoCo replay](tutorials/robot-101/replay.mp4) | The ideal protocol meets with probability 7/12, a gain of 1/36. The replay shows one branch. |
 | **1.3** How does execution change the gain? | Condition on independent worker errors, §3 | [Python execution model](../scripts/coordination_101.py#L92-L118) · [AI lab](tutorials/notebooks/ai-101.ipynb) | At reliabilities 0.9 and 0.8, a 10-point intended success gain becomes 4.8 percentage points. The separate staffing example breaks even at a fee of 0.049. |
-| **1.4** When is optional access valuable? | Deduction over finite policy menus, Theorem 1 | [Proof](tutorials/adoption-theory.md#region) · [Z3 comparison](../scripts/check_adoption.smt2) | Some pair-consuming policy must beat every conventional policy. Compare all alternatives for each candidate, then combine the winning regions. |
+| **1.4** When is optional access valuable? | Deduction over finite policy menus, Theorem 1 | [Proof](tutorials/adoption-theory.md#region) · [Lean 4 + Mathlib](../formal/QCoTrust/Menus.lean#L89) · [Z3 comparison](../scripts/check_adoption.smt2) | Some pair-consuming policy must beat every conventional policy. Compare all alternatives for each candidate, then combine the winning regions. |
 | **1.5** How expensive can the pair be? | Hold review fee and expert success fixed, Theorem 1a | [Conditional ranges](tutorials/figures/conditional-adoption-slices.png) · [Code](../scripts/conditional_adoption_regions.py) | In the solved case, the pair price must stay below about 0.06357. |
 | **1.6** When does expert review win? | Hold pair price and expert success fixed, Theorem 1b | [Decision timeline](talks/satquml/README.md#decision) | The pair needs a review fee above roughly 0.49143. A cut from 0.50 to 0.30 makes review optimal. |
 | **1.7** How good can the expert be? | Hold both prices fixed, Theorem 1c | [Three comparisons](tutorials/adoption-theory.md#slices) · [All cutoffs](../results/adoption_validation/conditional_slices.csv) | Pair use wins below about 96.21% conditional expert accuracy. At 97%, review wins. |
@@ -71,10 +71,11 @@ $$
 c_P < \min\{B(p_Q-p_C),\ c_R+B(p_Q-h)\}.
 $$
 
-[Z3](https://github.com/Z3Prover/z3) is an additional repository check introduced after the paper. We ask it to find a real-valued assignment where a derived rule disagrees with direct payoff comparison. Four `unsat` responses verify the encoded equivalences over the stated domains. The fourth checks the policy-by-policy inequality. The finite-menu existence argument and the translation of the model into equations remain part of the mathematical proof.
+[Z3](https://github.com/Z3Prover/z3) is an additional repository check introduced after the paper. We ask it to find a real-valued assignment where a derived rule disagrees with direct payoff comparison. Four `unsat` responses verify the encoded equivalences over the stated domains. The fourth checks the policy-by-policy inequality. Lean additionally checks the quantifiers over finite policies and the maxima. The model assumptions still need scientific justification.
 
 | Verification | Input | Expected response |
 | --- | --- | --- |
+| [Lean 4 + Mathlib](../formal/README.md) · Theorem 1, its price ceiling, 1a–1c and the execution lemma | [Proof sources](../formal/QCoTrust/) · [Axiom audit](../formal/Audit.lean) | 22 declarations including supporting lemmas, with only the three standard axioms used. |
 | Theorems 1a, 1b and 1c, followed by the general pairwise inequality | [Four disagreement tests](../scripts/check_adoption.smt2) | `unsat` four times |
 | Deliberately allow an equality at the pair-price ceiling | [Counterexample](../scripts/counterexample_tie.smt2) | `sat` at a pair price of 1/4. Local scores 2 and both other routes score 9/4. The weaker rule incorrectly accepts a tie. |
 | Finite numerical cross-check | [Enumeration](../scripts/verify_adoption_theorem.py) · [Thresholds](../scripts/conditional_adoption_regions.py) | 525 rows agree across all three cutoffs. Python `Fraction` checks exact ties. Matplotlib draws the ranges. |
@@ -93,6 +94,6 @@ python scripts/verify_adoption_theorem.py --out build/checks
 python scripts/conditional_adoption_regions.py --data build/checks --figures build/figures
 ~~~
 
-**Further formalization.** [Lean 4](https://lean-lang.org/) with [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) could formalize the quantifiers over finite policy menus and their maxima. This repository does not claim a Lean-verified proof.
+**Lean verification.** The [finite-menu proof](../formal/QCoTrust/Menus.lean), [three cutoffs](../formal/QCoTrust/Cutoffs.lean) and [execution identity](../formal/QCoTrust/Execution.lean) passed Lean 4.19.0 with Mathlib. [Reproduce the check and inspect its assumptions](../formal/README.md#reproduce). The simulation estimates and field assumptions require independent evaluation.
 
 [Research guide](../README.md#route) · [Full replication instructions](WALKTHROUGH.md) · [Tools by discipline](tutorials/README.md#compare)

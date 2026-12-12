@@ -54,6 +54,8 @@ Equality is a tie. If no pair is ready, the team selects from the conventional o
 
 ## Theorem 1 · Where can a pair strictly improve outcomes?
 
+[Lean proof of the finite-menu result](../../formal/QCoTrust/Menus.lean#L89) · [Theorems 1a–1c](../../formal/QCoTrust/Cutoffs.lean) · [Execution lemma](../../formal/QCoTrust/Execution.lean) · [Assumptions and verification](../../formal/README.md)
+
 The merchant checks its own receipt; the platform checks its own ledger. An organization chooses feasible local rules, executors and review before it knows the joint records. Let $c_P$ be the cost per pair consumed and $c_R$ the price per review. A policy $\pi$ earns expected base score $b_\pi$ after all other costs, uses $n_{\pi P}$ pairs and sends $n_{\pi R}$ cases to review per submitted case. The vector $\eta$ holds the case mix, availability, deadlines, local reliability and reviewer quality fixed. Let $\Pi_C$ be the conventional policies and $\Pi_Q$ the menu that also permits a pair. Assume finite menus, equal conventional rights, and additive per-use prices. For a **fixed** policy and $\eta$, repricing does not change its physical outcomes or consumption. Let $J_g^*$ be its menu’s best expected net value and $\Delta^*=J_Q^*-J_C^*$.
 
 **Existence condition.** A strictly beneficial use of a pair exists if and only if there is at least one feasible policy $\pi\in\Pi_Q$ with $n_{\pi P}>0$ such that **for every** conventional policy $\rho\in\Pi_C$,
