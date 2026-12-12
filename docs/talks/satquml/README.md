@@ -18,6 +18,12 @@ Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 | 21 · Intellectual merits | Where do the disciplines meet? | [Literature](#merit) |
 | 22–23 · Practical impacts | What could an organization measure before a pilot? | [Candidate trials](#trial) |
 
+## How the three roles fit together
+
+[![Roles, learning rules and the equal-oversight comparison](slide-12.jpg)](../../ARCHITECTURE.md)
+
+[Install and run](../../QUICKSTART.md) · [Pilot API](../../../extensions/rendezvous_env.py) · [Optimization bounds](../../../extensions/bounds.json)
+
 <a id="merit"></a>
 
 ## What the three fields contribute

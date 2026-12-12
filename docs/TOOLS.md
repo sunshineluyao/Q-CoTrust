@@ -1,5 +1,7 @@
 # Which tool answers which question?
 
+[Install and run](QUICKSTART.md) · [Architecture and contribution](ARCHITECTURE.md) · [Optimization results](../extensions/bounds.json)
+
 [Research map](RESEARCH_MAP.md) · [Run the labs](tutorials/README.md#lab) · [Study environment](WALKTHROUGH.md#setup) · [Proof environment](../formal/README.md#reproduce)
 
 The same study uses different kinds of evidence. A game solver can check a strategy, a proof assistant can certify an implication, and a simulation can estimate how a learned policy performs. The choice below depends on what each step has to establish.

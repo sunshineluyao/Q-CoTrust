@@ -1,0 +1,26 @@
+{
+  "robot": {
+    "classical_lp": 0.555555556,
+    "quantum_sdp": 0.583333333,
+    "pennylane_witness": 0.583333333,
+    "model_fee": 0.018,
+    "certification_fee": 0.012,
+    "pair_price": 0.055,
+    "break_even_visibility": 0.971815718,
+    "by_visibility": {
+      "0.96": {
+        "max_pair_price_at_tie": 0.042888889,
+        "net_if_used": -0.012111111
+      },
+      "1.0": {
+        "max_pair_price_at_tie": 0.083888889,
+        "net_if_used": 0.028888889
+      }
+    }
+  },
+  "eligible_case": {
+    "settings": 525,
+    "strict_gains": 219,
+    "matched_option_values": 525
+  }
+}

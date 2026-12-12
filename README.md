@@ -1,5 +1,7 @@
 # Q-CoTrust
 
+[**Install and run**](#install) · [**Inputs and outputs**](docs/QUICKSTART.md) · [**Benchmark architecture**](docs/ARCHITECTURE.md) · [**Try your own policy**](docs/QUICKSTART.md#4-call-python-or-supply-a-new-robot-policy)
+
 [![Play the 30-second film with sound](docs/media/button-watch.png)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 [![Browse 18 animations](docs/media/button-gallery.png)](media/tutorials/README.md)
 [![Start the seven-step reading path](docs/media/button-guide.png)](#route)
@@ -10,6 +12,26 @@
 [![Is an entangled pair worth the price? See a handoff, the three research methods and 90 matched settings.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 
 [Station clock animation](media/highlight/Q-CoTrust-Clock.mp4) · [Inside the simulator](docs/SIMULATOR.md) · [Captions](media/highlight/narration.srt) · [Source](media/highlight/README.md) · [Research map](docs/RESEARCH_MAP.md) · [23-slide PDF](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
+
+<a id="install"></a>
+
+### Price one pair with Python 3.12
+
+~~~bash
+git clone https://github.com/sunshineluyao/Q-CoTrust.git
+cd Q-CoTrust
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install .
+qcotrust price --visibility 0.96 --pair-price 0.055
+~~~
+
+| Visibility | Pair price | Net points if used | Decision |
+| ---: | ---: | ---: | --- |
+| 0.96 | 0.055 | −0.01211 | Keep the local plan |
+| 1.00 | 0.055 | +0.02889 | Use the pair |
+
+[Windows installation and JSON fields](docs/QUICKSTART.md) · [Train eight teams](docs/QUICKSTART.md#3-run-all-eight-configurations-on-two-seeds) · [Check the optimization bounds](extensions/solve_bounds.py)
 
 ### [Animation gallery · 18 films →](media/tutorials/README.md)
 

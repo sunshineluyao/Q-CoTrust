@@ -1,5 +1,7 @@
 # How Q-CoTrust simulates a distributed human–AI team
 
+[Install and run](QUICKSTART.md) · [Architecture and contribution](ARCHITECTURE.md) · [Optimization results](../extensions/bounds.json)
+
 [Run the checks](#reproduce) · [Source](../src/qcotrust/benchmark.py) · [Design](RESEARCH_MAP.md) · [Results](../results/adoption_validation/README.md) · [Teaching pilot](tutorials/robot-101/README.md)
 
 **What does the pair add if both teams can call the same expert?** Q-CoTrust is a purpose-built, discrete-time Python benchmark. The package is called `qcotrust`. Two sites act on partial information and share one score. A simulated human or AI can execute the local instruction at each site.

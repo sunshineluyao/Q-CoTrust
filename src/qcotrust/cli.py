@@ -11,7 +11,7 @@ import pandas as pd
 
 from .config import load_config
 from .experiment import run_experiment, write_results
-from .figures_v7 import generate_all
+from .pricing import price_robot
 from .quantum import best_classical_local_win_probability, quantum_win_probability
 from .rendezvous import (
     best_classical_no_communication,
@@ -114,6 +114,13 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="qcotrust")
     sub = parser.add_subparsers(dest="command", required=True)
 
+    price = sub.add_parser("price", help="price one ready pair in the three-room pilot")
+    price.add_argument("--visibility", default="0.96", help="pair visibility in [0, 1]")
+    price.add_argument("--pair-price", default="0.055", help="points per consumed pair")
+    price.add_argument("--model-fee", default="0.018", help="computation cost in points")
+    price.add_argument("--certification-fee", default="0.012", help="quality check in points")
+    price.add_argument("--swing", default="4.10", help="reward for a success minus reward for a miss")
+
     run_parser = sub.add_parser("run", help="run paired-seed experiment suites")
     run_parser.add_argument("--config", default="configs/paper_v2.json")
     run_parser.add_argument("--seeds")
@@ -137,6 +144,16 @@ def main(argv: list[str] | None = None) -> int:
     verify_parser.add_argument("--robot-results", default="results/robot_pilot_v1")
 
     args = parser.parse_args(argv)
+    if args.command == "price":
+        try:
+            result = price_robot(args.visibility, args.pair_price, args.model_fee,
+                                 args.certification_fee, args.swing)
+        except (ValueError, ZeroDivisionError) as exc:
+            price.error(str(exc))
+        print(json.dumps(result, indent=2))
+        return 0
+    if args.command in {"figures", "all"}:
+        from .figures_v7 import generate_all
     if args.command == "verify":
         root = Path(args.root).resolve()
         verify_reference(root, args.results)

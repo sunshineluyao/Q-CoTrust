@@ -1,5 +1,7 @@
 # When is quantum adoption responsible in a distributed human–AI system?
 
+[Install and run](QUICKSTART.md) · [Architecture and contribution](ARCHITECTURE.md) · [Optimization results](../extensions/bounds.json)
+
 [Visual guide](../README.md#route) · [23-slide PDF](talks/satquml/Q-CoTrust-Interdisciplinary.pdf) · [Why these tools?](TOOLS.md) · [Reproduce](#verification)
 
 **Integrated question.** When does using an entangled pair improve a distributed human–AI team's expected payoff after costs, compared with the best feasible alternative under the same deadline and oversight?

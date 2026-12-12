@@ -1,0 +1,6 @@
+# Optional, tested on Python 3.12 alongside requirements.txt
+cvxpy==1.7.5
+highspy==1.16.1
+clarabel==0.11.1
+pettingzoo==1.28.0
+gymnasium==1.4.0

@@ -44,11 +44,11 @@
 
 ## 11 · One successful handoff
 
-[Slide 11](Q-CoTrust-Interdisciplinary.pdf#page=11) · [Evidence](../../tutorials/robot-101/replay.mp4)
+[Reproduce](../../../extensions/rendezvous_env.py) · [Slide 11](Q-CoTrust-Interdisciplinary.pdf#page=11) · [Evidence](../../tutorials/robot-101/replay.mp4)
 
 ## 12 · Eight role combinations
 
-[Slide 12](Q-CoTrust-Interdisciplinary.pdf#page=12) · [Evidence](../../../figures_camera_ready/README.md#fig-1)
+[Reproduce](../../ARCHITECTURE.md) · [Slide 12](Q-CoTrust-Interdisciplinary.pdf#page=12) · [Evidence](../../../figures_camera_ready/README.md#fig-1)
 
 ## 13 · Two branches of the decision
 
@@ -60,11 +60,11 @@
 
 ## 15 · Methods and findings
 
-[Slide 15](Q-CoTrust-Interdisciplinary.pdf#page=15) · [Evidence](../../RESEARCH_MAP.md)
+[Reproduce](../../../extensions/solve_bounds.py) · [Slide 15](Q-CoTrust-Interdisciplinary.pdf#page=15) · [Evidence](../../RESEARCH_MAP.md)
 
 ## 16 · Robot costs
 
-[Slide 16](Q-CoTrust-Interdisciplinary.pdf#page=16) · [Evidence](../../../src/qcotrust/rendezvous.py)
+[Reproduce](../../QUICKSTART.md) · [Slide 16](Q-CoTrust-Interdisciplinary.pdf#page=16) · [Evidence](../../../src/qcotrust/rendezvous.py)
 
 ## 17 · Fixed-visibility counterexample
 
