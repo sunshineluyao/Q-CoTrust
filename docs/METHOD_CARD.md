@@ -1,5 +1,7 @@
 # Method card
 
+[Shared application scenario](RESEARCH_MAP.md#scenario) · [RQ1 · Proof](RESEARCH_MAP.md#rq1) · [RQ2 · Counterexamples](RESEARCH_MAP.md#rq2) · [RQ3 · Experiments](RESEARCH_MAP.md#rq3) · [Tools by purpose](TOOLS.md)
+
 ## Decision problem
 
 Each trajectory contains repeated two-site decisions. The sites receive private binary evidence, public task value and risk, and beliefs about one synthetic human and one synthetic AI worker per site. They choose intended local actions and workers; executed actions can fail according to time-varying latent reliability.

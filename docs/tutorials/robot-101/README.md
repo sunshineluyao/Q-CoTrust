@@ -4,6 +4,17 @@
 
 This teaching extension runs the same two-agent meeting task in Mesa, PennyLane and MuJoCo. It follows the one-step, no-wait, check-later protocol in Tucker et al. (2024), [Quantum-assisted rendezvous on graphs](https://doi.org/10.1088/1367-2630/ad78f8), and the human-supervised robot pilot in the Q-CoTrust working paper. The station labels run from 1 to 3. The supervisor sets a policy before the move and observes the outcome afterward.
 
+## Why are there two files called rendezvous.py?
+
+*Rendezvous* means meeting at the same place. These are two Python files written for Q-CoTrust.
+
+| Goal | Open this file | What it does |
+| --- | --- | --- |
+| See the decision | [Teaching program](rendezvous.py) | Mesa assigns destinations. PennyLane computes four possible pairs of readings for each start. MuJoCo shows the two humanoids following one successful branch. |
+| Reproduce the study | [Research module](../../../src/qcotrust/rendezvous.py) | [Enumerate classical strategies](../../../src/qcotrust/rendezvous.py#L98-L165), [compute exact quantum probabilities](../../../src/qcotrust/rendezvous.py#L47-L84) and [simulate limited stock and charges](../../../src/qcotrust/rendezvous.py#L271-L365) with Python, NumPy and pandas. |
+
+[Why each tool fits](../../TOOLS.md) · [Research pilot instructions](../../WALKTHROUGH.md#robots) · [Counterexample at 96% visibility](../../RESEARCH_MAP.md#rq2)
+
 ## Reproduce the live example
 
 Use Python 3.12. Install the packages with `python -m pip install -r requirements.txt`. From this folder, run `python rendezvous.py`. The rendering step expects FFmpeg and EGL on Linux. For just the calculations run `SKIP_RENDER=1 python rendezvous.py`. A pre-rendered replay is included. On machines with a graphical desktop, setting MUJOCO_GL to glfw is also possible.

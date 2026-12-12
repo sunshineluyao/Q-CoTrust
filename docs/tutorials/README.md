@@ -26,6 +26,8 @@ Start with two people trying to meet. Then give each person private information 
 
 ## Compare the disciplines
 
+[Why each tool was chosen](../TOOLS.md) · [Formal proof](../RESEARCH_MAP.md#rq1) · [Counterexample testing](../RESEARCH_MAP.md#rq2) · [Computational experiments](../RESEARCH_MAP.md#rq3)
+
 Read down the tables to follow the same problem from a meeting place to an adoption decision. Read across each row to see which assumption the corresponding code checks.
 
 | Field and reading | Mathematical idea | Visual explanation |

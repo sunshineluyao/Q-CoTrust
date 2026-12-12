@@ -26,12 +26,15 @@
   <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="One solved case favors a pair when review costs 0.50 and review when it costs 0.30. Across 90 matched settings, 9 favor the full system, 24 favor the classical team and 57 are inconclusive.">
 </picture>
 
+[**Application scenario**](docs/RESEARCH_MAP.md#scenario) · [Build the role-separated benchmark](docs/TOOLS.md) · [Why two rendezvous files?](docs/TOOLS.md#which-rendezvous-file-should-i-open)
+
 | Question | Method | Finding |
 | --- | --- | --- |
-| [**RQ1** · When is adoption worthwhile?](docs/RESEARCH_MAP.md#rq1) | **M1** · Compare net payoffs. | **F1** · The pair must beat every feasible alternative after costs. |
-| [**RQ2** · Do trained teams achieve that gain?](docs/RESEARCH_MAP.md#rq2) | **M2** · Separate roles and match oversight. | **F2** · At default prices the matched gain is uncertain (−0.003). |
+| [**RQ1** · When is a pair worth its price?](docs/RESEARCH_MAP.md#rq1) | [**M1** · Proof with Lean and Mathlib](formal/README.md) | **F1** · A pair must beat every conventional option after costs. |
+| [**RQ2** · Does higher success suffice?](docs/RESEARCH_MAP.md#rq2) | [**M2** · Counterexamples with Z3](scripts/counterexample_success.smt2) | **F2** · At 96% visibility, success rises but net value falls by 0.01211 points. |
+| [**RQ3** · Do trained teams gain?](docs/RESEARCH_MAP.md#rq3) | [**M3** · Matched simulations](results/adoption_validation/README.md) | **F3** · At default prices the matched estimate is −0.003. Its interval includes zero. |
 
-[**Methods, open-source tools and findings →**](docs/RESEARCH_MAP.md)
+[**Research map →**](docs/RESEARCH_MAP.md) · [**Tools by purpose →**](docs/TOOLS.md)
 
 ## Explore the repository
 
