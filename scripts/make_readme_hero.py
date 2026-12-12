@@ -1,104 +1,100 @@
-"""Draw desktop and phone SVG covers directly from the archived paired contrasts."""
-
+"""Build the responsive README figure and the three small benchmark diagrams."""
+from collections import Counter
 import csv
 from html import escape
+import json
+import math
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-MEDIA = ROOT / 'docs/media'
-MINT, VIOLET, GOLD = '#6EE1D4', '#CAAAFF', '#FFD58C'
-WHITE, MUTED, EDGE = '#F9F6FF', '#D6CEE5', '#61566F'
-FONT = 'system-ui, -apple-system, Segoe UI, sans-serif'
-
-
-def label(x, y, value, size, color=WHITE, weight=500, anchor='start'):
-    return (f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
-            f'text-anchor="{anchor}" fill="{color}">{escape(value)}</text>')
-
-
-def system_drawing(x, y, scale):
-    # One source distributes two shares in advance. No decision-time message is drawn.
-    return f'''<g transform="translate({x} {y}) scale({scale})" stroke-linejoin="round" stroke-linecap="round">
-      <ellipse cx="154" cy="121" rx="141" ry="25" fill="#121021"/>
-      <path d="M155 44 L155 59 L65 108 M155 59 L244 108" fill="none" stroke="#514067" stroke-width="9"/>
-      <path d="M155 44 L155 59 L65 108 M155 59 L244 108" fill="none" stroke="{VIOLET}" stroke-width="2.6" stroke-dasharray="5 8"/>
-      <g fill="url(#metal)" stroke="#8C7FA3" stroke-width="2"><path d="M122 28 L154 9 L188 28 L156 49 Z"/>
-      <path d="M122 28 L156 49 L156 60 L122 39 Z" fill="#4A335F"/><path d="M156 49 L188 28 L188 39 L156 60 Z" fill="#281E39"/></g>
-      <ellipse cx="149" cy="27" rx="8" ry="4.7" fill="none" stroke="{VIOLET}" stroke-width="2"/>
-      <ellipse cx="159" cy="30" rx="8" ry="4.7" fill="none" stroke="{MINT}" stroke-width="2"/>
-      {station(48,108)}{station(258,108)}
-    </g>'''
-
-
-def station(x, y):
-    return f'''<g transform="translate({x} {y})" stroke-width="1.7">
-      <path d="M-34 7 L0 -10 L34 7 L0 24 Z" fill="#483358" stroke="#9C87B3"/>
-      <path d="M-34 7 L0 24 L0 32 L-34 15 Z" fill="#30253F" stroke="#756887"/>
-      <path d="M0 24 L34 7 L34 15 L0 32 Z" fill="#211E36" stroke="#756887"/>
-      <path d="M-18 4 L-18 -14 L13 -29 L13 -11 Z" fill="#202A3A" stroke="{MINT}"/>
-      <path d="M-13 -6 L-8 -9 L-5 -6 L0 -16 L4 -13 L9 -17" fill="none" stroke="{MINT}"/>
-    </g>'''
-
-
-def contrast_plot(x, y, width, row_step, size, contrasts):
-    # The line endpoints are the archived paired 95% intervals. The horizontal axis is shared.
-    def px(value):
-        return round(x + (value + .02) / .12 * width, 2)
-    art = []
-    first, last = y + 22, y + row_step + 24
-    for tick in (-.02, 0, .04, .08, .10):
-        tick_x = px(tick)
-        art.append(f'<path d="M{tick_x} {first-7} v27 M{tick_x} {last-9} v27" stroke="{MUTED if tick == 0 else EDGE}" stroke-width="{1.8 if tick == 0 else 0.8}" opacity="{0.95 if tick == 0 else 0.55}"/>')
-    for i, (key, title, tint) in enumerate([('111--000','Classical without safeguards',GOLD),('111--001','Classical with equal safeguards',MINT)]):
-        row = contrasts[key]
-        at = y + i * row_step
-        low, center, high = (px(float(row[k])) for k in ('ci95_low','mean','ci95_high'))
-        value = f"{float(row['mean']):+.3f}".replace('-', '−')
-        art.extend([label(x, at, title, size),label(x + width, at, value, size+2,tint,700,'end'),
-                    f'<path d="M{low} {at+27} H{high} M{low} {at+22} v10 M{high} {at+22} v10" fill="none" stroke="{tint}" stroke-width="3"/>'])
-        if i:
-            art.append(f'<path d="M{center} {at+21} l6 6 -6 6 -6 -6z" fill="{tint}"/>')
-        else:
-            art.append(f'<circle cx="{center}" cy="{at+27}" r="5" fill="{tint}"/>')
-    axis_y = last + 32
-    for tick, title in [(-.02,'−.02'),(0,'0'),(.04,'+.04'),(.08,'+.08')]:
-        art.append(label(px(tick),axis_y,title,size-1,MUTED,450,'middle' if tick!=-.02 else 'start'))
-    return ''.join(art)
-
-
-def cover(phone, rows):
-    w, h = (400,662) if phone else (1000,496)
-    content = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
-               '<title id="title">Q-CoTrust — When is a quantum pair worth using?</title>',
-               '<desc id="desc">Two simulated sites share a pair. With equal safeguards the estimated gain is −0.003 net value per task. The paired 95% interval includes zero.</desc>',
-               '<defs><linearGradient id="night" x2="1" y2=".8" gradientUnits="objectBoundingBox"><stop stop-color="#141326"/><stop offset=".63" stop-color="#221931"/><stop offset="1" stop-color="#162833"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#765794"/><stop offset="1" stop-color="#3C2D50"/></linearGradient></defs>',
-               f'<rect width="{w}" height="{h}" rx="17" fill="url(#night)"/><g font-family="{FONT}">']
-    if phone:
-        content.extend([label(23,39,'Q-CoTrust',21,VIOLET,700),label(23,86,'When is a quantum',34,WHITE,700),
-                        label(23,126,'pair worth using?',34,WHITE,700),label(23,161,'Two sites. One decision deadline.',18,MUTED),
-                        label(200,204,'Pre-shared pair',17,VIOLET,600,'middle'),system_drawing(58,207,.92),
-                        label(102,357,'Site A',17,MUTED,550,'middle'),label(295,357,'Site B',17,MUTED,550,'middle'),
-                        '<path d="M23 378 H377" stroke="#665675"/>',label(23,414,'Gain in net value per task',23,WHITE,650),
-                        contrast_plot(24,458,350,68,16,rows),label(23,615,'30 paired simulation runs',18,VIOLET,600),
-                        label(23,641,'Bars show 95% intervals.',17,MUTED)])
+root = Path(__file__).resolve().parents[1]
+out = root/'docs/media'
+source = 'results/adoption_validation/trained_grid.csv'
+with (root/source).open() as stream:
+    counts = Counter('full' if float(r['sim95_low'])>0 else 'classical' if float(r['sim95_high'])<0 else 'unclear'
+                     for r in csv.DictReader(stream))
+assert counts == {'full':9, 'classical':24, 'unclear':57}
+p = 4.1*(.5+math.sqrt(2)/4)-2.1-.055
+expert = 4.1*.96-2.1
+assert expert-.50 < p < expert-.30
+ink='#FAF9FF'
+dim='#CECBE3'
+mint='#6AE6CE'
+lav='#CEB2FF'
+gold='#FFD28D'
+night='#19172E'
+def start(w,h,desc):
+    return [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{escape(desc)}</title>',
+            '<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#251B40"/><stop offset="1" stop-color="#112437"/></linearGradient></defs>',
+            f'<rect width="{w}" height="{h}" rx="16" fill="url(#bg)"/><g font-family="DejaVu Sans, sans-serif">']
+def txt(x,y,s,size=21,c=ink,weight=700,anchor='start'):
+    lines.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-weight="{weight}" font-size="{size}" fill="{c}">{escape(str(s))}</text>')
+def rect(x,y,w,h,c,r=5):
+    lines.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>')
+def circle(x,y,r,c):
+    lines.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>')
+def save(file):
+    (out/file).write_text('\n'.join(lines+['</g></svg>'])+'\n')
+desc='In one solved case the team chooses a pair at a review fee of 0.50 and review at 0.30. In 90 matched settings the full system leads in 9 settings, the classical team in 24, and 57 are inconclusive.'
+for small in [False,True]:
+    w,h=(420,503) if small else (960,338)
+    lines=start(w,h,desc)
+    x=22 if small else 32
+    txt(x,37,'Q-CoTrust   /   ADOPTION TEST',15 if small else 17,lav)
+    txt(x,80,'One decision, two tests',22 if small else 36)
+    txt(x,126,'One eligible case',20,mint)
+    txt(x,157,'Pair price 0.055   ·   Expert accuracy 96%',16 if small else 18,dim,400)
+    for i,(fee,win,c) in enumerate([(.50,'Use pair',lav),(.30,'Review',mint)]):
+        y=193+i*49
+        txt(x,y+6,f'Review fee {fee:.2f}',18,ink,400)
+        txt(x+181,y+6,'→',24,dim)
+        rect(x+226,y-19,135,37,c,9)
+        txt(x+293,y+6,win,17,night,700,'middle')
+    dx,dy=(22,298) if small else (510,126)
+    if small:rect(22,271,375,1,'#59516F')
+    else:rect(466,110,1,181,'#59516F')
+    txt(dx,dy,'90 matched settings',20,mint)
+    count=[counts['full'],counts['classical'],counts['unclear']]
+    colors=[mint,lav,'#667290']
+    for i in range(90):
+        col=0 if i<count[0] else 1 if i<sum(count[:2]) else 2
+        circle(dx+5+(i%15)*12,dy+33+(i//15)*13,4.6,colors[col])
+    for i,(num,label) in enumerate(zip(count,['Full leads','Classical leads','Inconclusive'])):
+        txt(dx+228,dy+42+i*30,num,19,colors[i] if i<2 else dim,700,'end')
+        txt(dx+238,dy+42+i*30,label,16,ink,400)
+    txt(dx,dy+142,'Equal safeguards  ·  Simultaneous 95% intervals',14 if small else 16,dim,400)
+    if small:
+        txt(22,479,'Each dot represents one price and accuracy setting.',13,dim,400)
     else:
-        content.extend([label(42,53,'Q-CoTrust',26,VIOLET,700),label(42,117,'When is a quantum pair worth using?',46,WHITE,700),
-                        label(44,160,'Two sites must reach a joint decision before a deadline.',24,MUTED),
-                        '<path d="M44 189 H958" stroke="#5A4B69"/>',label(220,227,'Pre-shared pair',21,VIOLET,600,'middle'),
-                        system_drawing(48,237,1.12),label(102,418,'Site A',21,MUTED,550,'middle'),label(338,418,'Site B',21,MUTED,550,'middle'),
-                        '<path d="M436 214 V418" stroke="#534557"/>',label(471,239,'Gain in net value per task',27,WHITE,650),
-                        contrast_plot(473,292,470,72,20,rows),label(44,466,'30 paired simulation runs',22,VIOLET,650),
-                        label(475,466,'Bars show 95% intervals.',22,MUTED)])
-    content.append('</g></svg>');return '\n'.join(content)+'\n'
-
-
-def main():
-    with (ROOT / 'results/camera_ready_sensitivity/matched_role_contrasts.csv').open(encoding='utf-8',newline='') as f:
-        rows = {r['contrast']:r for r in csv.DictReader(f) if r['adapter']=='all'}
-    MEDIA.mkdir(parents=True,exist_ok=True)
-    for phone, suffix in [(False,''),(True,'-mobile')]:
-        (MEDIA/f'q-cotrust-hero{suffix}.svg').write_text(cover(phone,rows),encoding='utf-8')
-
-
-if __name__ == '__main__':
-    main()
+        txt(32,312,'One decision uses expected scores. The simulations compare trained teams across settings.',17,dim,400)
+    save('q-cotrust-hero'+('-mobile' if small else '')+'.svg')
+lines=start(348,156,'A meeting earns both travelers one. They earn zero if they choose different locations.')
+for i,name in enumerate(['Clock','Gate']):
+    txt(151+119*i,30,name,22,dim,700,'middle')
+    txt(49,77+53*i,name,22,ink,700,'middle')
+    for j in range(2):
+        hit=i==j
+        rect(96+118*j,45+52*i,111,46,mint if hit else '#393756',8)
+        txt(151+118*j,76+52*i,'1, 1' if hit else '0, 0',24,night if hit else dim,700,'middle')
+save('coordination-matrix.svg')
+lines=start(348,156,'Both teams have T. Only the full team has A and I.')
+for i,s in enumerate('AIT'):
+    txt(168+i*71,30,s,22,dim,700,'middle')
+for i,name in enumerate(['Full','Classical']):
+    txt(13,77+i*53,name,20,ink)
+    for j in range(3):
+        on=i==0 or j==2
+        rect(138+j*71,45+i*52,60,46,(mint if j==2 else lav) if on else '#373657',8)
+        txt(168+j*71,77+i*52,int(on),24,night if on else dim,700,'middle')
+save('matched-roles.svg')
+lines=start(348,156,'A sets the rule, I supplies a pair and T chooses a route.')
+rect(42,59,260,3,dim)
+for i,(l,s,c) in enumerate(zip('AIT',['Policy','Supply','Review'],[lav,gold,mint])):
+    x=56+i*118
+    circle(x,60,36,c)
+    txt(x,72,l,34,night,700,'middle')
+    txt(x,132,s,22,ink,700,'middle')
+save('role-order.svg')
+(out/'hero.json').write_text(json.dumps({'alt':desc,'generator':'scripts/make_readme_hero.py',
+ 'desktop':'docs/media/q-cotrust-hero.svg','phone':'docs/media/q-cotrust-hero-mobile.svg',
+ 'source':source,'unit':'one price and expert-accuracy setting','counts':counts,
+ 'example':{'pair':p,'review at .50':expert-.50,'review at .30':expert-.30}},indent=2)+'\n')

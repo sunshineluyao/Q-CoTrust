@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="156" viewBox="0 0 348 156" role="img"><title>A meeting earns both travelers one. They earn zero if they choose different locations.</title>
+<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#251B40"/><stop offset="1" stop-color="#112437"/></linearGradient></defs>
+<rect width="348" height="156" rx="16" fill="url(#bg)"/><g font-family="DejaVu Sans, sans-serif">
+<text x="151" y="30" text-anchor="middle" font-weight="700" font-size="22" fill="#CECBE3">Clock</text>
+<text x="49" y="77" text-anchor="middle" font-weight="700" font-size="22" fill="#FAF9FF">Clock</text>
+<rect x="96" y="45" width="111" height="46" rx="8" fill="#6AE6CE"/>
+<text x="151" y="76" text-anchor="middle" font-weight="700" font-size="24" fill="#19172E">1, 1</text>
+<rect x="214" y="45" width="111" height="46" rx="8" fill="#393756"/>
+<text x="269" y="76" text-anchor="middle" font-weight="700" font-size="24" fill="#CECBE3">0, 0</text>
+<text x="270" y="30" text-anchor="middle" font-weight="700" font-size="22" fill="#CECBE3">Gate</text>
+<text x="49" y="130" text-anchor="middle" font-weight="700" font-size="22" fill="#FAF9FF">Gate</text>
+<rect x="96" y="97" width="111" height="46" rx="8" fill="#393756"/>
+<text x="151" y="128" text-anchor="middle" font-weight="700" font-size="24" fill="#CECBE3">0, 0</text>
+<rect x="214" y="97" width="111" height="46" rx="8" fill="#6AE6CE"/>
+<text x="269" y="128" text-anchor="middle" font-weight="700" font-size="24" fill="#19172E">1, 1</text>
+</g></svg>

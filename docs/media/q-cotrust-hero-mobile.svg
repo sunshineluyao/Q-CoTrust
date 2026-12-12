@@ -1,40 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="662" viewBox="0 0 400 662" role="img" aria-labelledby="title desc">
-<title id="title">Q-CoTrust — When is a quantum pair worth using?</title>
-<desc id="desc">Two simulated sites share a pair. With equal safeguards the estimated gain is −0.003 net value per task. The paired 95% interval includes zero.</desc>
-<defs><linearGradient id="night" x2="1" y2=".8" gradientUnits="objectBoundingBox"><stop stop-color="#141326"/><stop offset=".63" stop-color="#221931"/><stop offset="1" stop-color="#162833"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#765794"/><stop offset="1" stop-color="#3C2D50"/></linearGradient></defs>
-<rect width="400" height="662" rx="17" fill="url(#night)"/><g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<text x="23" y="39" font-size="21" font-weight="700" text-anchor="start" fill="#CAAAFF">Q-CoTrust</text>
-<text x="23" y="86" font-size="34" font-weight="700" text-anchor="start" fill="#F9F6FF">When is a quantum</text>
-<text x="23" y="126" font-size="34" font-weight="700" text-anchor="start" fill="#F9F6FF">pair worth using?</text>
-<text x="23" y="161" font-size="18" font-weight="500" text-anchor="start" fill="#D6CEE5">Two sites. One decision deadline.</text>
-<text x="200" y="204" font-size="17" font-weight="600" text-anchor="middle" fill="#CAAAFF">Pre-shared pair</text>
-<g transform="translate(58 207) scale(0.92)" stroke-linejoin="round" stroke-linecap="round">
-      <ellipse cx="154" cy="121" rx="141" ry="25" fill="#121021"/>
-      <path d="M155 44 L155 59 L65 108 M155 59 L244 108" fill="none" stroke="#514067" stroke-width="9"/>
-      <path d="M155 44 L155 59 L65 108 M155 59 L244 108" fill="none" stroke="#CAAAFF" stroke-width="2.6" stroke-dasharray="5 8"/>
-      <g fill="url(#metal)" stroke="#8C7FA3" stroke-width="2"><path d="M122 28 L154 9 L188 28 L156 49 Z"/>
-      <path d="M122 28 L156 49 L156 60 L122 39 Z" fill="#4A335F"/><path d="M156 49 L188 28 L188 39 L156 60 Z" fill="#281E39"/></g>
-      <ellipse cx="149" cy="27" rx="8" ry="4.7" fill="none" stroke="#CAAAFF" stroke-width="2"/>
-      <ellipse cx="159" cy="30" rx="8" ry="4.7" fill="none" stroke="#6EE1D4" stroke-width="2"/>
-      <g transform="translate(48 108)" stroke-width="1.7">
-      <path d="M-34 7 L0 -10 L34 7 L0 24 Z" fill="#483358" stroke="#9C87B3"/>
-      <path d="M-34 7 L0 24 L0 32 L-34 15 Z" fill="#30253F" stroke="#756887"/>
-      <path d="M0 24 L34 7 L34 15 L0 32 Z" fill="#211E36" stroke="#756887"/>
-      <path d="M-18 4 L-18 -14 L13 -29 L13 -11 Z" fill="#202A3A" stroke="#6EE1D4"/>
-      <path d="M-13 -6 L-8 -9 L-5 -6 L0 -16 L4 -13 L9 -17" fill="none" stroke="#6EE1D4"/>
-    </g><g transform="translate(258 108)" stroke-width="1.7">
-      <path d="M-34 7 L0 -10 L34 7 L0 24 Z" fill="#483358" stroke="#9C87B3"/>
-      <path d="M-34 7 L0 24 L0 32 L-34 15 Z" fill="#30253F" stroke="#756887"/>
-      <path d="M0 24 L34 7 L34 15 L0 32 Z" fill="#211E36" stroke="#756887"/>
-      <path d="M-18 4 L-18 -14 L13 -29 L13 -11 Z" fill="#202A3A" stroke="#6EE1D4"/>
-      <path d="M-13 -6 L-8 -9 L-5 -6 L0 -16 L4 -13 L9 -17" fill="none" stroke="#6EE1D4"/>
-    </g>
-    </g>
-<text x="102" y="357" font-size="17" font-weight="550" text-anchor="middle" fill="#D6CEE5">Site A</text>
-<text x="295" y="357" font-size="17" font-weight="550" text-anchor="middle" fill="#D6CEE5">Site B</text>
-<path d="M23 378 H377" stroke="#665675"/>
-<text x="23" y="414" font-size="23" font-weight="650" text-anchor="start" fill="#F9F6FF">Gain in net value per task</text>
-<path d="M24.0 473 v27 M24.0 541 v27" stroke="#61566F" stroke-width="0.8" opacity="0.55"/><path d="M82.33 473 v27 M82.33 541 v27" stroke="#D6CEE5" stroke-width="1.8" opacity="0.95"/><path d="M199.0 473 v27 M199.0 541 v27" stroke="#61566F" stroke-width="0.8" opacity="0.55"/><path d="M315.67 473 v27 M315.67 541 v27" stroke="#61566F" stroke-width="0.8" opacity="0.55"/><path d="M374.0 473 v27 M374.0 541 v27" stroke="#61566F" stroke-width="0.8" opacity="0.55"/><text x="24" y="458" font-size="16" font-weight="500" text-anchor="start" fill="#F9F6FF">Classical without safeguards</text><text x="374" y="458" font-size="18" font-weight="700" text-anchor="end" fill="#FFD58C">+0.076</text><path d="M285.32 485 H324.65 M285.32 480 v10 M324.65 480 v10" fill="none" stroke="#FFD58C" stroke-width="3"/><circle cx="305.44" cy="485" r="5" fill="#FFD58C"/><text x="24" y="526" font-size="16" font-weight="500" text-anchor="start" fill="#F9F6FF">Classical with equal safeguards</text><text x="374" y="526" font-size="18" font-weight="700" text-anchor="end" fill="#6EE1D4">−0.003</text><path d="M57.46 553 H89.94 M57.46 548 v10 M89.94 548 v10" fill="none" stroke="#6EE1D4" stroke-width="3"/><path d="M73.16 547 l6 6 -6 6 -6 -6z" fill="#6EE1D4"/><text x="24.0" y="582" font-size="15" font-weight="450" text-anchor="start" fill="#D6CEE5">−.02</text><text x="82.33" y="582" font-size="15" font-weight="450" text-anchor="middle" fill="#D6CEE5">0</text><text x="199.0" y="582" font-size="15" font-weight="450" text-anchor="middle" fill="#D6CEE5">+.04</text><text x="315.67" y="582" font-size="15" font-weight="450" text-anchor="middle" fill="#D6CEE5">+.08</text>
-<text x="23" y="615" font-size="18" font-weight="600" text-anchor="start" fill="#CAAAFF">30 paired simulation runs</text>
-<text x="23" y="641" font-size="17" font-weight="500" text-anchor="start" fill="#D6CEE5">Bars show 95% intervals.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="503" viewBox="0 0 420 503" role="img"><title>In one solved case the team chooses a pair at a review fee of 0.50 and review at 0.30. In 90 matched settings the full system leads in 9 settings, the classical team in 24, and 57 are inconclusive.</title>
+<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#251B40"/><stop offset="1" stop-color="#112437"/></linearGradient></defs>
+<rect width="420" height="503" rx="16" fill="url(#bg)"/><g font-family="DejaVu Sans, sans-serif">
+<text x="22" y="37" text-anchor="start" font-weight="700" font-size="15" fill="#CEB2FF">Q-CoTrust   /   ADOPTION TEST</text>
+<text x="22" y="80" text-anchor="start" font-weight="700" font-size="22" fill="#FAF9FF">One decision, two tests</text>
+<text x="22" y="126" text-anchor="start" font-weight="700" font-size="20" fill="#6AE6CE">One eligible case</text>
+<text x="22" y="157" text-anchor="start" font-weight="400" font-size="16" fill="#CECBE3">Pair price 0.055   ·   Expert accuracy 96%</text>
+<text x="22" y="199" text-anchor="start" font-weight="400" font-size="18" fill="#FAF9FF">Review fee 0.50</text>
+<text x="203" y="199" text-anchor="start" font-weight="700" font-size="24" fill="#CECBE3">→</text>
+<rect x="248" y="174" width="135" height="37" rx="9" fill="#CEB2FF"/>
+<text x="315" y="199" text-anchor="middle" font-weight="700" font-size="17" fill="#19172E">Use pair</text>
+<text x="22" y="248" text-anchor="start" font-weight="400" font-size="18" fill="#FAF9FF">Review fee 0.30</text>
+<text x="203" y="248" text-anchor="start" font-weight="700" font-size="24" fill="#CECBE3">→</text>
+<rect x="248" y="223" width="135" height="37" rx="9" fill="#6AE6CE"/>
+<text x="315" y="248" text-anchor="middle" font-weight="700" font-size="17" fill="#19172E">Review</text>
+<rect x="22" y="271" width="375" height="1" rx="5" fill="#59516F"/>
+<text x="22" y="298" text-anchor="start" font-weight="700" font-size="20" fill="#6AE6CE">90 matched settings</text>
+<circle cx="27" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="39" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="51" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="63" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="75" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="87" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="99" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="111" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="123" cy="331" r="4.6" fill="#6AE6CE"/>
+<circle cx="135" cy="331" r="4.6" fill="#CEB2FF"/>
+<circle cx="147" cy="331" r="4.6" fill="#CEB2FF"/>
+<circle cx="159" cy="331" r="4.6" fill="#CEB2FF"/>
+<circle cx="171" cy="331" r="4.6" fill="#CEB2FF"/>
+<circle cx="183" cy="331" r="4.6" fill="#CEB2FF"/>
+<circle cx="195" cy="331" r="4.6" fill="#CEB2FF"/>
+<circle cx="27" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="39" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="51" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="63" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="75" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="87" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="99" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="111" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="123" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="135" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="147" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="159" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="171" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="183" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="195" cy="344" r="4.6" fill="#CEB2FF"/>
+<circle cx="27" cy="357" r="4.6" fill="#CEB2FF"/>
+<circle cx="39" cy="357" r="4.6" fill="#CEB2FF"/>
+<circle cx="51" cy="357" r="4.6" fill="#CEB2FF"/>
+<circle cx="63" cy="357" r="4.6" fill="#667290"/>
+<circle cx="75" cy="357" r="4.6" fill="#667290"/>
+<circle cx="87" cy="357" r="4.6" fill="#667290"/>
+<circle cx="99" cy="357" r="4.6" fill="#667290"/>
+<circle cx="111" cy="357" r="4.6" fill="#667290"/>
+<circle cx="123" cy="357" r="4.6" fill="#667290"/>
+<circle cx="135" cy="357" r="4.6" fill="#667290"/>
+<circle cx="147" cy="357" r="4.6" fill="#667290"/>
+<circle cx="159" cy="357" r="4.6" fill="#667290"/>
+<circle cx="171" cy="357" r="4.6" fill="#667290"/>
+<circle cx="183" cy="357" r="4.6" fill="#667290"/>
+<circle cx="195" cy="357" r="4.6" fill="#667290"/>
+<circle cx="27" cy="370" r="4.6" fill="#667290"/>
+<circle cx="39" cy="370" r="4.6" fill="#667290"/>
+<circle cx="51" cy="370" r="4.6" fill="#667290"/>
+<circle cx="63" cy="370" r="4.6" fill="#667290"/>
+<circle cx="75" cy="370" r="4.6" fill="#667290"/>
+<circle cx="87" cy="370" r="4.6" fill="#667290"/>
+<circle cx="99" cy="370" r="4.6" fill="#667290"/>
+<circle cx="111" cy="370" r="4.6" fill="#667290"/>
+<circle cx="123" cy="370" r="4.6" fill="#667290"/>
+<circle cx="135" cy="370" r="4.6" fill="#667290"/>
+<circle cx="147" cy="370" r="4.6" fill="#667290"/>
+<circle cx="159" cy="370" r="4.6" fill="#667290"/>
+<circle cx="171" cy="370" r="4.6" fill="#667290"/>
+<circle cx="183" cy="370" r="4.6" fill="#667290"/>
+<circle cx="195" cy="370" r="4.6" fill="#667290"/>
+<circle cx="27" cy="383" r="4.6" fill="#667290"/>
+<circle cx="39" cy="383" r="4.6" fill="#667290"/>
+<circle cx="51" cy="383" r="4.6" fill="#667290"/>
+<circle cx="63" cy="383" r="4.6" fill="#667290"/>
+<circle cx="75" cy="383" r="4.6" fill="#667290"/>
+<circle cx="87" cy="383" r="4.6" fill="#667290"/>
+<circle cx="99" cy="383" r="4.6" fill="#667290"/>
+<circle cx="111" cy="383" r="4.6" fill="#667290"/>
+<circle cx="123" cy="383" r="4.6" fill="#667290"/>
+<circle cx="135" cy="383" r="4.6" fill="#667290"/>
+<circle cx="147" cy="383" r="4.6" fill="#667290"/>
+<circle cx="159" cy="383" r="4.6" fill="#667290"/>
+<circle cx="171" cy="383" r="4.6" fill="#667290"/>
+<circle cx="183" cy="383" r="4.6" fill="#667290"/>
+<circle cx="195" cy="383" r="4.6" fill="#667290"/>
+<circle cx="27" cy="396" r="4.6" fill="#667290"/>
+<circle cx="39" cy="396" r="4.6" fill="#667290"/>
+<circle cx="51" cy="396" r="4.6" fill="#667290"/>
+<circle cx="63" cy="396" r="4.6" fill="#667290"/>
+<circle cx="75" cy="396" r="4.6" fill="#667290"/>
+<circle cx="87" cy="396" r="4.6" fill="#667290"/>
+<circle cx="99" cy="396" r="4.6" fill="#667290"/>
+<circle cx="111" cy="396" r="4.6" fill="#667290"/>
+<circle cx="123" cy="396" r="4.6" fill="#667290"/>
+<circle cx="135" cy="396" r="4.6" fill="#667290"/>
+<circle cx="147" cy="396" r="4.6" fill="#667290"/>
+<circle cx="159" cy="396" r="4.6" fill="#667290"/>
+<circle cx="171" cy="396" r="4.6" fill="#667290"/>
+<circle cx="183" cy="396" r="4.6" fill="#667290"/>
+<circle cx="195" cy="396" r="4.6" fill="#667290"/>
+<text x="250" y="340" text-anchor="end" font-weight="700" font-size="19" fill="#6AE6CE">9</text>
+<text x="260" y="340" text-anchor="start" font-weight="400" font-size="16" fill="#FAF9FF">Full leads</text>
+<text x="250" y="370" text-anchor="end" font-weight="700" font-size="19" fill="#CEB2FF">24</text>
+<text x="260" y="370" text-anchor="start" font-weight="400" font-size="16" fill="#FAF9FF">Classical leads</text>
+<text x="250" y="400" text-anchor="end" font-weight="700" font-size="19" fill="#CECBE3">57</text>
+<text x="260" y="400" text-anchor="start" font-weight="400" font-size="16" fill="#FAF9FF">Inconclusive</text>
+<text x="22" y="440" text-anchor="start" font-weight="400" font-size="14" fill="#CECBE3">Equal safeguards  ·  Simultaneous 95% intervals</text>
+<text x="22" y="479" text-anchor="start" font-weight="400" font-size="13" fill="#CECBE3">Each dot represents one price and accuracy setting.</text>
 </g></svg>

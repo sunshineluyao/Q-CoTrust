@@ -1,34 +1,29 @@
 1
-00:00:00,000 --> 00:00:04,000
-A human sets the rules. Two robots each see
-only their own corner of a triangle.
+00:00:00,000 --> 00:00:05,900
+Two robots must meet before a location update arrives.
+Would you pay for an entangled pair?
 
 2
-00:00:04,000 --> 00:00:08,250
-They have one move to meet.
-Here, both choose the same corner.
+00:00:06,000 --> 00:00:11,400
+Separate three roles. Set a rule, supply a pair,
+then decide whether to use it.
 
 3
-00:00:08,250 --> 00:00:12,500
-Across all starts, the best conventional rule
-without a message succeeds with probability 5/9.
+00:00:11,500 --> 00:00:15,600
+For one eligible case, the pair narrowly beats
+a reviewer who costs half a point.
 
 4
-00:00:12,500 --> 00:00:16,750
-An ideal shared quantum pair gives 7/12.
-One timely yes-or-no message gives 2/3.
+00:00:15,700 --> 00:00:20,900
+Cut the review fee to 0.30.
+Now choose expert review.
 
 5
-00:00:16,750 --> 00:00:21,000
-In a separate human–AI simulation, the full system’s
-estimated gain is +0.076 points per task at default prices.
+00:00:21,000 --> 00:00:25,600
+With equal safeguards, the full system leads
+in nine of ninety simulated settings.
 
 6
-00:00:21,000 --> 00:00:25,500
-With equal safeguards the estimate is −0.003.
-The 95% interval suggests either team could lead.
-
-7
-00:00:25,500 --> 00:00:30,000
-What price would make a quantum pair worthwhile?
-Rerun the comparison at your prices.
+00:00:25,700 --> 00:00:29,900
+Use a pair only when it beats
+the best alternative after costs.

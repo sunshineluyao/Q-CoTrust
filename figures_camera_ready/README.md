@@ -74,11 +74,11 @@ The poster’s QR code opens the original benchmark and robot archive. This chec
 
 [Exact protocol probabilities](../results/robot_pilot_v1/protocol_bounds.csv) · [Finite-supply runs](../results/robot_pilot_v1/seed_metrics.csv) · [Panel-to-input map](../artifacts/robot_pilot_v1/source_data_mapping_robot_pilot_v1.json) · [Plot or layout code](../scripts/make_robot_pilot_assets_v1.py) · [Replication instructions](../docs/WALKTHROUGH.md#robots)
 
-**Watch the triangle game.** Two humanoids move from different corners to a common destination in one possible play. The 30-second film then shows how often three rules succeed across all possible starts.
+**Watch the 30-second film.** A robot handoff introduces the decision. A separate solved example compares pair use and review before the film shows the 90 matched settings.
 
-[![Two humanoids each choose one edge of a triangle and finish at the same corner. Select the animation for the full MP4 with sound.](../media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
+[![Two humanoids meet, review costs change and 90 matched comparisons show when adoption pays.](../media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 
-[Full MP4 with sound (0:30)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4) · [English captions](../media/highlight/narration.srt) · [How to rebuild the animation](../media/highlight/README.md#rebuild-the-film)
+[Full MP4 with sound (0:30)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4) · [English captions](../media/highlight/narration.srt) · [How to rebuild the animation](../media/highlight/README.md#rebuild-the-film)
 
 <a id="fig-6"></a>
 ## Figure 6. Which questions need new evidence?

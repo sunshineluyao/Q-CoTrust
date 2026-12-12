@@ -1,6 +1,6 @@
 # Q-CoTrust · Animation gallery
 
-[![Play the 30-second film with sound](../../docs/media/button-watch.png)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
+[![Play the 30-second film with sound](../../docs/media/button-watch.png)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 [![Return to the reading path](../../docs/media/button-guide.png)](../../README.md#route)
 [![Open the slides](../../docs/media/button-slides.png)](../../docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
 [![Open the figures and poster](../../docs/media/button-figures.png)](../../figures_camera_ready/README.md)
@@ -61,9 +61,9 @@ Select a moving preview for the full MP4. [Lessons](#lessons) · [Human–AI dec
 | :---: | :---: |
 | **[Three roles · 0:10](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/ai.mp4)** | **[Price and review · 0:08](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/adoption-price.mp4)** |
 
-| [![Count full-system wins, classical wins and inconclusive comparisons](previews/adoption-results.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/adoption-results.mp4) | [![Watch the robot game and the effect of matching review rights](../highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4) |
+| [![Count full-system wins, classical wins and inconclusive comparisons](previews/adoption-results.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/adoption-results.mp4) | [![Watch the humanoid handoff, the cost of review and all 90 comparisons](../highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4) |
 | :---: | :---: |
-| **[90 settings · 0:08](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/adoption-results.mp4)** | **[Study in 30 seconds · 0:30](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)** |
+| **[90 settings · 0:08](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/adoption-results.mp4)** | **[Study in 30 seconds · 0:30](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)** |
 
 [Trace the two decisions](../../README.md#timeline) · [Read the theorem](../../README.md#theorem) · [Inspect all 90 settings](../../results/adoption_validation/README.md)
 

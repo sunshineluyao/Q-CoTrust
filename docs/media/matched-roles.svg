@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="156" viewBox="0 0 348 156" role="img"><title>Both teams have T. Only the full team has A and I.</title>
+<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#251B40"/><stop offset="1" stop-color="#112437"/></linearGradient></defs>
+<rect width="348" height="156" rx="16" fill="url(#bg)"/><g font-family="DejaVu Sans, sans-serif">
+<text x="168" y="30" text-anchor="middle" font-weight="700" font-size="22" fill="#CECBE3">A</text>
+<text x="239" y="30" text-anchor="middle" font-weight="700" font-size="22" fill="#CECBE3">I</text>
+<text x="310" y="30" text-anchor="middle" font-weight="700" font-size="22" fill="#CECBE3">T</text>
+<text x="13" y="77" text-anchor="start" font-weight="700" font-size="20" fill="#FAF9FF">Full</text>
+<rect x="138" y="45" width="60" height="46" rx="8" fill="#CEB2FF"/>
+<text x="168" y="77" text-anchor="middle" font-weight="700" font-size="24" fill="#19172E">1</text>
+<rect x="209" y="45" width="60" height="46" rx="8" fill="#CEB2FF"/>
+<text x="239" y="77" text-anchor="middle" font-weight="700" font-size="24" fill="#19172E">1</text>
+<rect x="280" y="45" width="60" height="46" rx="8" fill="#6AE6CE"/>
+<text x="310" y="77" text-anchor="middle" font-weight="700" font-size="24" fill="#19172E">1</text>
+<text x="13" y="130" text-anchor="start" font-weight="700" font-size="20" fill="#FAF9FF">Classical</text>
+<rect x="138" y="97" width="60" height="46" rx="8" fill="#373657"/>
+<text x="168" y="129" text-anchor="middle" font-weight="700" font-size="24" fill="#CECBE3">0</text>
+<rect x="209" y="97" width="60" height="46" rx="8" fill="#373657"/>
+<text x="239" y="129" text-anchor="middle" font-weight="700" font-size="24" fill="#CECBE3">0</text>
+<rect x="280" y="97" width="60" height="46" rx="8" fill="#6AE6CE"/>
+<text x="310" y="129" text-anchor="middle" font-weight="700" font-size="24" fill="#19172E">1</text>
+</g></svg>

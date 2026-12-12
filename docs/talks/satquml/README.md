@@ -2,7 +2,7 @@
 
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
-**[View the 23 slides](Q-CoTrust-Interdisciplinary.pdf)** · [English speaker notes](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Teaching labs](../../tutorials/README.md) · [Earlier presentation](#legacy)
+**[View the 23 slides](Q-CoTrust-Interdisciplinary.pdf)** · [English speaker notes](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Teaching labs](../../tutorials/README.md) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
 
 ## The nine-minute talk
 
@@ -40,7 +40,7 @@ Hold expert accuracy at 96% and the pair price at 0.055. With a review fee of 0.
 
 The earlier presentation uses an office case and a 13-slide route through a 33-slide deck. Its slide numbers apply only to the material below.
 
-[Animated PowerPoint](Q-CoTrust-SaTQuML-Slides.pptx) · [Short PDF](Q-CoTrust-SaTQuML-10min.pdf) · [Full PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Speaker notes](speaker-script.md)
+[Short PDF](Q-CoTrust-SaTQuML-10min.pdf) · [Full PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Speaker notes](speaker-script.md)
 
 <details>
 <summary><strong>Earlier slides, examples and films</strong></summary>
