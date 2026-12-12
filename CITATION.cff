@@ -1,9 +1,21 @@
 cff-version: 1.2.0
 message: "Please cite the workshop paper when using Q-CoTrust in research."
-title: "Q-CoTrust: Responsible Quantum Adoption in Distributed Human-AI Systems"
+title: "Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark"
+abstract: >-
+  Q-CoTrust accompanies the NeurIPS 2026 SaTQuML workshop presentation.
+  It compares simulated teams under equal oversight to study when
+  entanglement improves expected team payoff after costs. The archive
+  includes the presentation, Python benchmark, synthetic reference
+  results, replication instructions and interdisciplinary tutorials.
+keywords:
+  - quantum information
+  - multi-agent learning
+  - human-AI coordination
+  - game theory
+  - reproducibility
 type: software
 version: 0.4.0
-date-released: 2026-10-03
+date-released: 2026-12-12
 authors:
   - family-names: Zhang
     given-names: Luyao

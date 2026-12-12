@@ -90,6 +90,8 @@
 
 [Slide 22](Q-CoTrust-Interdisciplinary.pdf#page=22) · [Evidence](README.md#trial)
 
-## 23 · What is one more meeting worth?
+## 23 · Whose time could better coordination give back?
+
+[Closing questions](README.md#future) · [Economics](../../tutorials/econ-101.md) · [AI](../../tutorials/ai-101.md) · [Quantum physics](../../tutorials/quantum-101.md)
 
 [Animation](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Slide 23](Q-CoTrust-Interdisciplinary.pdf#page=23) · [Evidence](../../CLAIMS_AND_LIMITATIONS.md)
