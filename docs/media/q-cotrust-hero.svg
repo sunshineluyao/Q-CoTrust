@@ -1,116 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img"><title>In one solved case the team chooses a pair at a review fee of 0.50 and review at 0.30. In 90 matched settings the full system leads in 9 settings, the classical team in 24, and 57 are inconclusive.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="483" viewBox="0 0 1080 483" role="img"><title>AI determines how agents act, economics values the outcome and quantum physics describes their shared resource. One adoption decision connects proof, counterexample and simulation.</title>
 <defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#251B40"/><stop offset="1" stop-color="#112437"/></linearGradient></defs>
-<rect width="960" height="338" rx="16" fill="url(#bg)"/><g font-family="DejaVu Sans, sans-serif">
-<text x="32" y="37" text-anchor="start" font-weight="700" font-size="17" fill="#CEB2FF">Q-CoTrust   /   ADOPTION TEST</text>
-<text x="32" y="80" text-anchor="start" font-weight="700" font-size="36" fill="#FAF9FF">One decision, two tests</text>
-<text x="32" y="126" text-anchor="start" font-weight="700" font-size="20" fill="#6AE6CE">One eligible case</text>
-<text x="32" y="157" text-anchor="start" font-weight="400" font-size="18" fill="#CECBE3">Pair price 0.055   ·   Expert accuracy 96%</text>
-<text x="32" y="199" text-anchor="start" font-weight="400" font-size="18" fill="#FAF9FF">Review fee 0.50</text>
-<text x="213" y="199" text-anchor="start" font-weight="700" font-size="24" fill="#CECBE3">→</text>
-<rect x="258" y="174" width="135" height="37" rx="9" fill="#CEB2FF"/>
-<text x="325" y="199" text-anchor="middle" font-weight="700" font-size="17" fill="#19172E">Use pair</text>
-<text x="32" y="248" text-anchor="start" font-weight="400" font-size="18" fill="#FAF9FF">Review fee 0.30</text>
-<text x="213" y="248" text-anchor="start" font-weight="700" font-size="24" fill="#CECBE3">→</text>
-<rect x="258" y="223" width="135" height="37" rx="9" fill="#6AE6CE"/>
-<text x="325" y="248" text-anchor="middle" font-weight="700" font-size="17" fill="#19172E">Review</text>
-<rect x="466" y="110" width="1" height="181" rx="5" fill="#59516F"/>
-<text x="510" y="126" text-anchor="start" font-weight="700" font-size="20" fill="#6AE6CE">90 matched settings</text>
-<circle cx="515" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="527" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="539" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="551" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="563" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="575" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="587" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="599" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="611" cy="159" r="4.6" fill="#6AE6CE"/>
-<circle cx="623" cy="159" r="4.6" fill="#CEB2FF"/>
-<circle cx="635" cy="159" r="4.6" fill="#CEB2FF"/>
-<circle cx="647" cy="159" r="4.6" fill="#CEB2FF"/>
-<circle cx="659" cy="159" r="4.6" fill="#CEB2FF"/>
-<circle cx="671" cy="159" r="4.6" fill="#CEB2FF"/>
-<circle cx="683" cy="159" r="4.6" fill="#CEB2FF"/>
-<circle cx="515" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="527" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="539" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="551" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="563" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="575" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="587" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="599" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="611" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="623" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="635" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="647" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="659" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="671" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="683" cy="172" r="4.6" fill="#CEB2FF"/>
-<circle cx="515" cy="185" r="4.6" fill="#CEB2FF"/>
-<circle cx="527" cy="185" r="4.6" fill="#CEB2FF"/>
-<circle cx="539" cy="185" r="4.6" fill="#CEB2FF"/>
-<circle cx="551" cy="185" r="4.6" fill="#667290"/>
-<circle cx="563" cy="185" r="4.6" fill="#667290"/>
-<circle cx="575" cy="185" r="4.6" fill="#667290"/>
-<circle cx="587" cy="185" r="4.6" fill="#667290"/>
-<circle cx="599" cy="185" r="4.6" fill="#667290"/>
-<circle cx="611" cy="185" r="4.6" fill="#667290"/>
-<circle cx="623" cy="185" r="4.6" fill="#667290"/>
-<circle cx="635" cy="185" r="4.6" fill="#667290"/>
-<circle cx="647" cy="185" r="4.6" fill="#667290"/>
-<circle cx="659" cy="185" r="4.6" fill="#667290"/>
-<circle cx="671" cy="185" r="4.6" fill="#667290"/>
-<circle cx="683" cy="185" r="4.6" fill="#667290"/>
-<circle cx="515" cy="198" r="4.6" fill="#667290"/>
-<circle cx="527" cy="198" r="4.6" fill="#667290"/>
-<circle cx="539" cy="198" r="4.6" fill="#667290"/>
-<circle cx="551" cy="198" r="4.6" fill="#667290"/>
-<circle cx="563" cy="198" r="4.6" fill="#667290"/>
-<circle cx="575" cy="198" r="4.6" fill="#667290"/>
-<circle cx="587" cy="198" r="4.6" fill="#667290"/>
-<circle cx="599" cy="198" r="4.6" fill="#667290"/>
-<circle cx="611" cy="198" r="4.6" fill="#667290"/>
-<circle cx="623" cy="198" r="4.6" fill="#667290"/>
-<circle cx="635" cy="198" r="4.6" fill="#667290"/>
-<circle cx="647" cy="198" r="4.6" fill="#667290"/>
-<circle cx="659" cy="198" r="4.6" fill="#667290"/>
-<circle cx="671" cy="198" r="4.6" fill="#667290"/>
-<circle cx="683" cy="198" r="4.6" fill="#667290"/>
-<circle cx="515" cy="211" r="4.6" fill="#667290"/>
-<circle cx="527" cy="211" r="4.6" fill="#667290"/>
-<circle cx="539" cy="211" r="4.6" fill="#667290"/>
-<circle cx="551" cy="211" r="4.6" fill="#667290"/>
-<circle cx="563" cy="211" r="4.6" fill="#667290"/>
-<circle cx="575" cy="211" r="4.6" fill="#667290"/>
-<circle cx="587" cy="211" r="4.6" fill="#667290"/>
-<circle cx="599" cy="211" r="4.6" fill="#667290"/>
-<circle cx="611" cy="211" r="4.6" fill="#667290"/>
-<circle cx="623" cy="211" r="4.6" fill="#667290"/>
-<circle cx="635" cy="211" r="4.6" fill="#667290"/>
-<circle cx="647" cy="211" r="4.6" fill="#667290"/>
-<circle cx="659" cy="211" r="4.6" fill="#667290"/>
-<circle cx="671" cy="211" r="4.6" fill="#667290"/>
-<circle cx="683" cy="211" r="4.6" fill="#667290"/>
-<circle cx="515" cy="224" r="4.6" fill="#667290"/>
-<circle cx="527" cy="224" r="4.6" fill="#667290"/>
-<circle cx="539" cy="224" r="4.6" fill="#667290"/>
-<circle cx="551" cy="224" r="4.6" fill="#667290"/>
-<circle cx="563" cy="224" r="4.6" fill="#667290"/>
-<circle cx="575" cy="224" r="4.6" fill="#667290"/>
-<circle cx="587" cy="224" r="4.6" fill="#667290"/>
-<circle cx="599" cy="224" r="4.6" fill="#667290"/>
-<circle cx="611" cy="224" r="4.6" fill="#667290"/>
-<circle cx="623" cy="224" r="4.6" fill="#667290"/>
-<circle cx="635" cy="224" r="4.6" fill="#667290"/>
-<circle cx="647" cy="224" r="4.6" fill="#667290"/>
-<circle cx="659" cy="224" r="4.6" fill="#667290"/>
-<circle cx="671" cy="224" r="4.6" fill="#667290"/>
-<circle cx="683" cy="224" r="4.6" fill="#667290"/>
-<text x="738" y="168" text-anchor="end" font-weight="700" font-size="19" fill="#6AE6CE">9</text>
-<text x="748" y="168" text-anchor="start" font-weight="400" font-size="16" fill="#FAF9FF">Full leads</text>
-<text x="738" y="198" text-anchor="end" font-weight="700" font-size="19" fill="#CEB2FF">24</text>
-<text x="748" y="198" text-anchor="start" font-weight="400" font-size="16" fill="#FAF9FF">Classical leads</text>
-<text x="738" y="228" text-anchor="end" font-weight="700" font-size="19" fill="#CECBE3">57</text>
-<text x="748" y="228" text-anchor="start" font-weight="400" font-size="16" fill="#FAF9FF">Inconclusive</text>
-<text x="510" y="268" text-anchor="start" font-weight="400" font-size="16" fill="#CECBE3">Equal safeguards  ·  Simultaneous 95% intervals</text>
-<text x="32" y="312" text-anchor="start" font-weight="400" font-size="17" fill="#CECBE3">One decision uses expected scores. The simulations compare trained teams across settings.</text>
+<rect width="1080" height="483" rx="16" fill="url(#bg)"/><g font-family="DejaVu Sans, sans-serif">
+<g transform="translate(2 13) scale(.94)">
+<circle cx="280" cy="158" r="154" fill="#CEB2FF" fill-opacity=".105" stroke="#CEB2FF" stroke-width="2.5"/>
+<circle cx="174" cy="324" r="154" fill="#6AE6CE" fill-opacity=".105" stroke="#6AE6CE" stroke-width="2.5"/>
+<circle cx="386" cy="324" r="154" fill="#FFD28D" fill-opacity=".105" stroke="#FFD28D" stroke-width="2.5"/>
+<text x="280" y="94" text-anchor="middle" font-weight="700" font-size="23" fill="#CEB2FF">AI</text>
+<text x="280" y="123" text-anchor="middle" font-weight="400" font-size="18" fill="#FAF9FF">Local decisions</text>
+<text x="116" y="337" text-anchor="middle" font-weight="700" font-size="23" fill="#6AE6CE">Economics</text>
+<text x="116" y="366" text-anchor="middle" font-weight="400" font-size="18" fill="#FAF9FF">Team payoff</text>
+<text x="442" y="323" text-anchor="middle" font-weight="700" font-size="23" fill="#FFD28D">Quantum</text>
+<text x="442" y="352" text-anchor="middle" font-weight="700" font-size="21" fill="#FFD28D">physics</text>
+<text x="442" y="381" text-anchor="middle" font-weight="400" font-size="18" fill="#FAF9FF">Bell pair</text>
+<text x="191" y="213" text-anchor="middle" font-weight="700" font-size="18" fill="#FAF9FF">Who</text>
+<text x="191" y="235" text-anchor="middle" font-weight="700" font-size="18" fill="#FAF9FF">acts?</text>
+<text x="369" y="213" text-anchor="middle" font-weight="700" font-size="18" fill="#FAF9FF">Local</text>
+<text x="369" y="235" text-anchor="middle" font-weight="700" font-size="18" fill="#FAF9FF">readout</text>
+<text x="280" y="350" text-anchor="middle" font-weight="700" font-size="18" fill="#FAF9FF">Pair</text>
+<text x="280" y="372" text-anchor="middle" font-weight="700" font-size="18" fill="#FAF9FF">price</text>
+<text x="280" y="261" text-anchor="middle" font-weight="700" font-size="18" fill="#6AE6CE">Buy a</text>
+<text x="280" y="283" text-anchor="middle" font-weight="700" font-size="18" fill="#6AE6CE">pair?</text>
+</g>
+<text x="561" y="70" text-anchor="start" font-weight="700" font-size="39" fill="#FAF9FF">Q-CoTrust</text>
+<text x="561" y="107" text-anchor="start" font-weight="400" font-size="23" fill="#CECBE3">One decision under equal oversight</text>
+<text x="561" y="182" text-anchor="start" font-weight="700" font-size="24" fill="#CEB2FF">RQ1    Proof</text>
+<text x="561" y="213" text-anchor="start" font-weight="400" font-size="20" fill="#FAF9FF">Beat every feasible alternative after costs.</text>
+<text x="561" y="283" text-anchor="start" font-weight="700" font-size="24" fill="#FFD28D">RQ2    Counterexample</text>
+<text x="561" y="314" text-anchor="start" font-weight="400" font-size="20" fill="#FAF9FF">More meetings can still cost the team points.</text>
+<text x="561" y="384" text-anchor="start" font-weight="700" font-size="24" fill="#6AE6CE">RQ3    Matched simulations</text>
+<text x="561" y="415" text-anchor="start" font-weight="400" font-size="20" fill="#FAF9FF">9 full wins, 24 classical wins, 57 inconclusive.</text>
 </g></svg>

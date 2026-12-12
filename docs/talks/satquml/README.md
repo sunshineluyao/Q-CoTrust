@@ -2,17 +2,42 @@
 
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
-**[View the 23 slides](Q-CoTrust-Interdisciplinary.pdf)** · [English speaker notes](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Teaching labs](../../tutorials/README.md) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
+[**Open the 23 slides**](Q-CoTrust-Interdisciplinary.pdf) · [30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
 
-## The nine-minute talk
+<a id="fields"></a>
+
+[![Three disciplines meet in a supervisor’s decision about a shared pair](slide-01.jpg)](Q-CoTrust-Interdisciplinary.pdf#page=1)
 
 | Slides | Question | Explore the evidence |
 | --- | --- | --- |
-| 1–6 | What happens when two people delegate a meeting to robots? | [Coordination theory](../../tutorials/econ-101.md#history) |
-| 7–11 | How can a pair change where the robots meet? | [Robot 101](../../tutorials/robot-101/README.md) |
-| 12–14 | When does a better chance justify the fee? | [Decision timeline](#decision) |
-| 15–20 | How much does the pair add under equal oversight? | [Matched simulations](../../../results/adoption_validation/README.md) |
-| 21–23 | Which conclusions carry over to other industries? | [Literature map](../../../figures_camera_ready/README.md#fig-8) and [limits](../../CLAIMS_AND_LIMITATIONS.md) |
+| 2–3 · Background and motivation | Why can a team with a shared goal miss a meeting? | [Coordination game](../../tutorials/econ-101.md#history) |
+| 4 · Research questions | When does coordination pay after costs? | [Three research questions](../../RESEARCH_MAP.md) |
+| 5–6 · Application scenarios | Who delegates, acts and checks the outcome? | [Robot task](../../tutorials/robot-101/README.md) and [AI 101](../../tutorials/ai-101.md) |
+| 7–14 · Method | What changes when policy, supply and oversight vary separately? | [Tools](../../TOOLS.md), [decision timeline](#decision) and [Lean proofs](../../../formal/README.md) |
+| 15–20 · Results | What survives equal oversight? | [Counterexample](../../../scripts/counterexample_success.smt2) and [90 comparisons](../../../results/adoption_validation/README.md) |
+| 21 · Intellectual merits | Where do the disciplines meet? | [Literature](#merit) |
+| 22–23 · Practical impacts | What could an organization measure before a pilot? | [Candidate trials](#trial) |
+
+<a id="merit"></a>
+
+## What the three fields contribute
+
+[![Original literature figure and the three disciplinary intersections](slide-21.jpg)](Q-CoTrust-Interdisciplinary.pdf#page=21)
+
+| Intersection | Related work | What Q-CoTrust tests |
+| --- | --- | --- |
+| AI and economics | [Fügener, Walzner and Gupta (2026)](https://doi.org/10.1287/mnsc.2024.05684) on human and AI work allocation | How much of an intended gain remains after execution errors? |
+| AI and quantum physics | [DeRieux and Saad (2025)](https://openreview.net/forum?id=cR5GTis5II) on entangled multi-agent learning | What does a learned policy achieve with finite, noisy supply? |
+| Economics and quantum physics | [Brunner and Linden (2013)](https://doi.org/10.1038/ncomms3057) on Bayesian games and Bell correlations | Is the gain worth paying for when expert review is also available? |
+| All three | [Q-CoTrust](../../RESEARCH_MAP.md) | What is the incremental team payoff after costs under equal oversight? |
+
+<a id="trial"></a>
+
+## What would a field trial measure?
+
+[![Prospective measures for warehouse handoffs, payment review and rover navigation](slide-22.jpg)](Q-CoTrust-Interdisciplinary.pdf#page=22)
+
+[Warehouse handoffs](https://www.aboutamazon.com/news/operations/how-amazon-deploys-robots-in-its-operations-facilities), [payment reviews](https://docs.stripe.com/radar/transaction-reviews) and [rover navigation](https://www.nasa.gov/solar-system/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/) illustrate local decisions. The study tests simulated teams. Quantum adoption in each industry remains an open empirical question.
 
 <a id="decision"></a>
 
@@ -40,7 +65,7 @@ Hold expert accuracy at 96% and the pair price at 0.055. With a review fee of 0.
 
 The earlier presentation uses an office case and a 13-slide route through a 33-slide deck. Its slide numbers apply only to the material below.
 
-[Short PDF](Q-CoTrust-SaTQuML-10min.pdf) · [Full PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Speaker notes](speaker-script.md)
+[Short PDF](Q-CoTrust-SaTQuML-10min.pdf) · [Full PDF](Q-CoTrust-SaTQuML-Slides.pdf) · [Earlier slide index](speaker-script.md)
 
 <details>
 <summary><strong>Earlier slides, examples and films</strong></summary>
@@ -94,7 +119,7 @@ The earlier presentation uses an office case and a 13-slide route through a 33-s
 | Triangle, fixed ordered starts (1,2), 60° apart (slide 27) | Equal readouts versus a meeting in room 3 | Equal readouts = 3/4. Only 11 meets = 3/8. |
 | Triangle, nine equally likely starts (slide 27) | Average meeting probability; equal-cost message tie | 5/9 no message, 7/12 ideal pair, 2/3 always-timely bit. The attempted bit ties at 25% on time. |
 | Historical reference setting for three simulated tasks (the full grid is on slide 18) | Full minus classical net value per case with equal safeguards | −0.003 with paired 95% interval [−0.009,+0.003]. |
-| Worked staffing exercise (slide 20 backup notes) | Pair fee at which the best staffing plans tie | 0.049 point, using 0.75 and 0.85 as the intended success rates. |
+| Worked staffing exercise (earlier staffing example) | Pair fee at which the best staffing plans tie | 0.049 point, using 0.75 and 0.85 as the intended success rates. |
 
 [Archived organizational results](../../../results/camera_ready_sensitivity/matched_role_contrasts.csv) · [Triangle protocol controls](../../../results/robot_pilot_v1/protocol_bounds.csv) · [Workshop paper](https://openreview.net/forum?id=meGaGboi1G)
 

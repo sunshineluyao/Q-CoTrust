@@ -62,7 +62,7 @@ def base(name,n):
     text(117,66,'Q-CoTrust',32)
     text(1214,64,f'0{n}   /   '+name,24,purple,1,1)
     line(65,92,1215,92,dim,1,.3)
-    for i,(l,r) in enumerate([(0,6),(6,11.5),(11.5,21),(21,30)]):
+    for i,(l,r) in enumerate([(0,6),(6,10.5),(10.5,17),(17,22.5),(22.5,30)]):
         x=65+38.5*l;w=(r-l)*38.5-6
         box(x,674,w,5,2,dim,.21)
         if t>l:box(x,674,w*min(1,(t-l)/(r-l)),5,2,mint)
@@ -71,14 +71,19 @@ def opening():
     data=bytearray(dec.stdout.read(640*388*4))
     pic=cairo.ImageSurface.create_for_data(data,cairo.FORMAT_RGB24,640,388)
     g.save()
-    box(579,153,636,388,26,panel,clip=True)
-    g.set_source_surface(pic,577,153);g.paint();g.restore()
-    text(65,176,'A handoff before the deadline',30,mint)
-    for i,s in enumerate(['Is a quantum','pair worth','the price?']):
-        text(63,288+i*96,s,99,display=True)
-    text(65,562,'Two robots. One move.',34)
-    text(65,607,'Each knows only its own room.',29,dim,0)
-    text(896,590,'MuJoCo  /  One successful handoff',24,dim,0,.5)
+    box(585,189,630,388,24,panel,clip=True)
+    g.set_source_surface(pic,580,189);g.paint();g.restore()
+    text(65,146,'Should the supervisor pay for a quantum pair?',46)
+    for j,(cx,cy,c) in enumerate([(313,300,purple),(200,457,mint),(426,457,gold)]):
+        pct=ease((t-j*.35+.65)/1.65)
+        dot(cx,cy,145,c,.07+pct*.075)
+        g.arc(cx,cy,145,-math.pi/2,math.tau*pct-math.pi/2)
+        paint(c,.95);g.set_line_width(2.7);g.stroke()
+    for x,y,title,l,c in [(313,240,'AI','Local rules',purple),(157,469,'Economics','Payoff',mint),(468,469,'Quantum','physics',gold)]:
+        text(x,y,title,27,c,1,.5)
+        text(x,y+31,l,23,paper,0,.5)
+    text(313,391,'Buy?',25,paper,1,.5,False,ease((t-.9)/.6))
+    text(899,621,'Two robots must meet before an update arrives.',26,dim,0,.5)
 def roles():
     base('ROLE-SEPARATED BENCHMARK',2)
     text(64,203,'Who decides whether to use the pair?',72,display=True)
@@ -90,7 +95,7 @@ def roles():
         ('I','Supply the pair','Check availability.',gold),
         ('T','Choose a route','Apply safeguards.',mint)]):
         x=209+431*i
-        pulse=ease((age-i*1.25+.16)/.65)
+        pulse=ease((age-i*.83+.16)/.65)
         dot(x,337,69+12*pulse,color,.1)
         dot(x,337,57,panel)
         dot(x,337,57,color,pulse)
@@ -99,11 +104,11 @@ def roles():
         text(x,537,detail,28,dim,0,.5)
     text(640,626,'Compare teams with the same access to expert review.',31,mint,1,.5)
 def choose():
-    base('ONE ELIGIBLE CASE',3)
-    age=t-11.5
-    k=ease((age-4.1)/.92)
+    base('RQ1   /   PROOF     +     LEAN 4 AND MATHLIB CHECKS',3)
+    age=t-10.5
+    k=ease((age-2.55)/.82)
     fee=.50-.20*k
-    text(63,183,'What if expert review gets cheaper?',69,display=True)
+    text(63,183,'One office case. What if review gets cheaper?',69,display=True)
     text(65,246,'Pair price  0.055',29,purple)
     text(410,246,'Expert accuracy  96%',29,dim)
     text(840,246,f'Review fee  {fee:.2f}',31,gold)
@@ -120,9 +125,24 @@ def choose():
     if k==0:text(65,632,'Use the pair. It leads by just 0.00857 points.',36,purple)
     elif k==1:text(65,632,'Choose review. The expert now earns more.',36,mint)
     else:text(65,632,'Only the review fee changes.',36,gold)
+def example():
+    base('RQ2   /   COUNTEREXAMPLE     +     Z3 CHECK',4)
+    text(64,187,'The robots meet more often. Does it pay?',64,display=True)
+    a,b=5/9,1/3+.96/4
+    change=4.1*(b-a)-.085
+    assert abs(change+109/9000)<1e-10
+    text(66,244,'One available pair at 96% visibility',30,dim,0)
+    for i,(label,prob,col) in enumerate([('Local plan',a,mint),('Shared pair',b,purple)]):
+        y=329+82*i
+        text(65,y,label,32,col)
+        box(312,y-26,671,31,6,panel)
+        box(312,y-26,671*prob*ease((t-17+.4)/1.1),31,6,col)
+        text(1020,y,f'{prob:.2%}',36,col)
+    text(65,510,'Extra meetings add 0.07289 points. Using the pair costs 0.085.',31,paper,0)
+    text(65,610,'Net change   −0.01211 points. Keep the local plan.',39,gold,1,0,False,ease((t-18.1)/.5))
 def findings():
-    base('MATCHED SIMULATIONS',4)
-    age=t-21
+    base('RQ3   /   CONTROLLED SIMULATIONS',5)
+    age=t-22.5
     text(64,186,'The full system led in 9 of 90 settings',69,display=True)
     text(65,242,'Both teams had the same safeguards and access to review.',31,dim,0)
     colors=[mint]*counts['full']+[purple]*counts['classical']+['5B617D']*counts['unclear']
@@ -165,10 +185,11 @@ if __name__=='__main__':
             surface=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H)
             g=cairo.Context(surface)
             if t<6:opening()
-            elif t<11.5:roles()
-            elif t<21:choose()
+            elif t<10.5:roles()
+            elif t<17:choose()
+            elif t<22.5:example()
             else:findings()
-            for cut in (6,11.5,21,30):
+            for cut in (6,10.5,17,22.5,30):
                 if abs(t-cut)<.18:box(0,0,W,H,0,night,.95*(1-ease(abs(t-cut)/.18)))
             surface.flush()
             enc.stdin.write(surface.get_data())
@@ -177,4 +198,4 @@ if __name__=='__main__':
         sp.run(['ffmpeg','-y','-loglevel','error','-i',str(silent),'-i',str(audio),'-i',str(OUT/'narration.srt'),'-map','0:v','-map','1:a','-map','2:s','-c:v','copy','-c:a','aac','-b:a','96k','-c:s','mov_text','-metadata:s:s:0','language=eng','-movflags','+faststart',str(video)],check=True)
         filters='fps=9,scale=800:450:flags=lanczos,split[v][p];[p]palettegen=max_colors=176[p1];[v][p1]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle'
         sp.run(['ffmpeg','-loglevel','error','-y','-i',str(video),'-filter_complex_threads','2','-filter_complex',filters,'-loop','0',str(video.with_suffix('.gif'))],check=True)
-        sp.run(['ffmpeg','-loglevel','error','-y','-ss','1.75','-i',str(video),'-frames:v','1','-q:v','2',str(OUT/'cover.jpg')],check=True)
+        sp.run(['ffmpeg','-loglevel','error','-y','-ss','2.65','-i',str(video),'-frames:v','1','-q:v','2',str(OUT/'cover.jpg')],check=True)

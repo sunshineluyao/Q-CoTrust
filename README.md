@@ -7,7 +7,7 @@
 [![Open the 23 slides](docs/media/button-slides.png)](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
 [![Check one result](docs/media/button-check.png)](#first-result)
 
-[![Is an entangled pair worth the price? Watch a handoff, a switch to expert review and 90 matched settings.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
+[![Is an entangled pair worth the price? See a handoff, the three research methods and 90 matched settings.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 
 [Captions](media/highlight/narration.srt) · [Source](media/highlight/README.md) · [Research map](docs/RESEARCH_MAP.md) · [23-slide PDF](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
 
@@ -23,16 +23,16 @@
 
 <picture>
   <source media="(max-width: 760px)" srcset="docs/media/q-cotrust-hero-mobile.svg">
-  <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="One solved case favors a pair when review costs 0.50 and review when it costs 0.30. Across 90 matched settings, 9 favor the full system, 24 favor the classical team and 57 are inconclusive.">
+  <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="AI, economics and quantum physics meet in a decision about net value. Proof, a counterexample and 90 controlled simulations test that decision.">
 </picture>
 
-[**Application scenario**](docs/RESEARCH_MAP.md#scenario) · [Build the role-separated benchmark](docs/TOOLS.md) · [Why two rendezvous files?](docs/TOOLS.md#which-rendezvous-file-should-i-open)
+[**Three disciplines**](docs/talks/satquml/README.md#fields) · [**Application scenario**](docs/RESEARCH_MAP.md#scenario) · [Build the role-separated benchmark](docs/TOOLS.md) · [Why two rendezvous files?](docs/TOOLS.md#which-rendezvous-file-should-i-open)
 
 | Question | Method | Finding |
 | --- | --- | --- |
-| [**RQ1** · When is a pair worth its price?](docs/RESEARCH_MAP.md#rq1) | [**M1** · Proof with Lean and Mathlib](formal/README.md) | **F1** · A pair must beat every conventional option after costs. |
+| [**RQ1** · When is a pair worth its price?](docs/RESEARCH_MAP.md#rq1) | [**M1** · Proof with Lean and Mathlib](formal/README.md) | **F1** · One pair policy must beat every feasible conventional option after costs. |
 | [**RQ2** · Does higher success suffice?](docs/RESEARCH_MAP.md#rq2) | [**M2** · Counterexamples with Z3](scripts/counterexample_success.smt2) | **F2** · At 96% visibility, success rises but net value falls by 0.01211 points. |
-| [**RQ3** · Do trained teams gain?](docs/RESEARCH_MAP.md#rq3) | [**M3** · Matched simulations](results/adoption_validation/README.md) | **F3** · At default prices the matched estimate is −0.003. Its interval includes zero. |
+| [**RQ3** · Do trained teams gain?](docs/RESEARCH_MAP.md#rq3) | [**M3** · Matched simulations](results/adoption_validation/README.md) | **F3** · 9 full wins, 24 classical wins and 57 inconclusive settings under equal oversight. |
 
 [**Research map →**](docs/RESEARCH_MAP.md) · [**Tools by purpose →**](docs/TOOLS.md)
 
@@ -41,11 +41,11 @@
 | Visual guide | Follow the seven steps |
 | :---: | :--- |
 | [![Clock and gate payoff matrix](docs/media/coordination-matrix.svg)](docs/tutorials/econ-101.md#history) | <a id="background"></a>**1 · Background and motivation**<br>Where would two strangers meet?<br>[Econ 101](docs/tutorials/econ-101.md#history) · [Game tree](docs/tutorials/figures/gate-tree.svg) |
-| [![Two local measurements of a shared pair](media/tutorials/previews/bell.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/tutorials/bell.mp4) | <a id="questions"></a>**2 · Research questions**<br>Can two sites coordinate before a message arrives?<br>[AI 101](docs/tutorials/ai-101.md#distributed-first) · [Quantum 101](docs/tutorials/quantum-101.md#pair) |
+| [![Two local measurements of a shared pair](media/tutorials/previews/bell.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/tutorials/bell.mp4) | <a id="questions"></a>**2 · Research questions**<br>When does better coordination justify the cost of a pair?<br>[AI 101](docs/tutorials/ai-101.md#distributed-first) · [Quantum 101](docs/tutorials/quantum-101.md#pair) |
 | [![The four possible outcomes for rooms 1 and 2](media/tutorials/previews/triangle.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/tutorials/triangle.mp4) | <a id="scenarios"></a>**3 · Application scenarios**<br>Which actions earn the team a point?<br>[Robot 101](docs/tutorials/robot-101/README.md) · [One claim](docs/tutorials/one-claim.md) · [Three tasks](src/qcotrust/adapters.py) |
 | [![A sets the rule, I supplies a pair and T checks the choices](docs/media/role-order.svg)](docs/talks/satquml/README.md#decision) | <a id="method"></a><a id="timeline"></a><a id="theorem"></a>**4 · Method**<br>Who decides whether to use the pair?<br>[Timeline](docs/talks/satquml/README.md#decision) · [Theorem](docs/tutorials/adoption-theory.md#region) · [Lean proofs](formal/README.md) · [Checks](docs/RESEARCH_MAP.md#verification) |
 | [![Ninety simulated comparisons by outcome](media/tutorials/previews/adoption-results.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/tutorials/adoption-results.mp4) | <a id="results"></a>**5 · Results**<br>Which prices and expert accuracies change the decision?<br>[525 solved cases](results/adoption_validation/theory_grid.csv) · [90 matched settings](results/adoption_validation/README.md) · [Stress tests](figures_camera_ready/README.md#fig-4) |
-| [![Both teams have the same T safeguards](docs/media/matched-roles.svg)](figures_camera_ready/README.md#fig-3) | <a id="merits"></a>**6 · Intellectual merits**<br>How much of the gain comes from oversight?<br>[Literature map](figures_camera_ready/README.md#fig-8) · [Eight role combinations](figures_camera_ready/README.md#fig-3) |
+| [![Both teams have the same T safeguards](docs/media/matched-roles.svg)](figures_camera_ready/README.md#fig-3) | <a id="merits"></a>**6 · Intellectual merits**<br>How much of the gain comes from oversight?<br>[Literature map](figures_camera_ready/README.md#fig-8) · [Intersections](docs/talks/satquml/README.md#merit) · [Eight role combinations](figures_camera_ready/README.md#fig-3) |
 | [<img src="docs/media/industry-examples.png" width="348" alt="Warehousing, payments and space exploration">](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf#page=22) | <a id="impacts"></a>**7 · Practical impacts**<br>What would a field trial need to measure?<br>[Workload and fairness](docs/tutorials/adoption-theory.md#welfare) · [Evidence gaps](figures_camera_ready/README.md#fig-6) |
 
 [Interactive labs](docs/tutorials/README.md#compare) · [Comparison tables](docs/talks/satquml/Q-CoTrust-Comparison-Tables.pdf)

@@ -1,15 +1,18 @@
 # When is an entangled pair worth buying?
 
-[![The robots meet, the review fee changes and 90 matched settings appear.](Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
+[![Three disciplines, one handoff and three tests of the adoption rule.](Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 
 [Full film with sound](Q-CoTrust-30s.mp4) · [English captions](narration.srt) · [Cover](cover.jpg) · [18 films](../tutorials/README.md) · [Research map](../../docs/RESEARCH_MAP.md)
 
 | Time | What changes | Source |
 | --- | --- | --- |
-| 0–6 s | Two robots move into the same room in one selected branch. | [MuJoCo replay](../../docs/tutorials/robot-101/README.md) |
-| 6–11.5 s | A chooses a policy, I supplies a pair and T checks the available routes. | [Role definitions](../../docs/GLOSSARY.md#the-three-switches) |
-| 11.5–21 s | A 96% accurate expert becomes the best choice when review drops from 0.50 to 0.30. The pair still costs 0.055. | [Solved case](../../docs/talks/satquml/README.md#decision) |
-| 21–30 s | Equal safeguards across 90 simulated settings. Each dot represents one setting, grouped by the sign of its simultaneous 95% interval. | [Trained policies](../../results/adoption_validation/README.md) |
+| 0–6 s | Economics values a meeting. AI agents choose local moves. Physics limits their correlation. | [MuJoCo replay](../../docs/tutorials/robot-101/README.md) |
+| 6–10.5 s | A sets the rule, I tracks usable supply and T checks routes. | [Role definitions](../../docs/GLOSSARY.md#the-three-switches) |
+| 10.5–17 s | RQ1. In one eligible office case, a review fee cut from 0.50 to 0.30 reverses the choice. | [Theorem](../../docs/RESEARCH_MAP.md#rq1) and [formal verification](../../formal/README.md) |
+| 17–22.5 s | RQ2. At 96% visibility, meeting probability rises but net value falls by 0.01211 points in the robot pilot. | [Exact counterexample](../../scripts/counterexample_success.smt2) |
+| 22.5–30 s | RQ3. Each dot represents one setting. Simultaneous 95% intervals classify the 90 matched comparisons. | [Results](../../results/adoption_validation/README.md) |
+
+The office example varies the cost of review. The robot calculation fixes the quality of one available pair. The 90 settings compare trained teams on three organizational tasks. The repository adds the Lean and Z3 checks to the paper’s analysis.
 
 ## Rebuild the film
 

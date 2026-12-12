@@ -34,38 +34,28 @@ def circle(x,y,r,c):
     lines.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>')
 def save(file):
     (out/file).write_text('\n'.join(lines+['</g></svg>'])+'\n')
-desc='In one solved case the team chooses a pair at a review fee of 0.50 and review at 0.30. In 90 matched settings the full system leads in 9 settings, the classical team in 24, and 57 are inconclusive.'
+desc='AI determines how agents act, economics values the outcome and quantum physics describes their shared resource. One adoption decision connects proof, counterexample and simulation.'
 for small in [False,True]:
-    w,h=(420,503) if small else (960,338)
+    w,h=(510,778) if small else (1080,483)
     lines=start(w,h,desc)
-    x=22 if small else 32
-    txt(x,37,'Q-CoTrust   /   ADOPTION TEST',15 if small else 17,lav)
-    txt(x,80,'One decision, two tests',22 if small else 36)
-    txt(x,126,'One eligible case',20,mint)
-    txt(x,157,'Pair price 0.055   ·   Expert accuracy 96%',16 if small else 18,dim,400)
-    for i,(fee,win,c) in enumerate([(.50,'Use pair',lav),(.30,'Review',mint)]):
-        y=193+i*49
-        txt(x,y+6,f'Review fee {fee:.2f}',18,ink,400)
-        txt(x+181,y+6,'→',24,dim)
-        rect(x+226,y-19,135,37,c,9)
-        txt(x+293,y+6,win,17,night,700,'middle')
-    dx,dy=(22,298) if small else (510,126)
-    if small:rect(22,271,375,1,'#59516F')
-    else:rect(466,110,1,181,'#59516F')
-    txt(dx,dy,'90 matched settings',20,mint)
-    count=[counts['full'],counts['classical'],counts['unclear']]
-    colors=[mint,lav,'#667290']
-    for i in range(90):
-        col=0 if i<count[0] else 1 if i<sum(count[:2]) else 2
-        circle(dx+5+(i%15)*12,dy+33+(i//15)*13,4.6,colors[col])
-    for i,(num,label) in enumerate(zip(count,['Full leads','Classical leads','Inconclusive'])):
-        txt(dx+228,dy+42+i*30,num,19,colors[i] if i<2 else dim,700,'end')
-        txt(dx+238,dy+42+i*30,label,16,ink,400)
-    txt(dx,dy+142,'Equal safeguards  ·  Simultaneous 95% intervals',14 if small else 16,dim,400)
-    if small:
-        txt(22,479,'Each dot represents one price and accuracy setting.',13,dim,400)
-    else:
-        txt(32,312,'One decision uses expected scores. The simulations compare trained teams across settings.',17,dim,400)
+    lines.append('<g transform="translate(3 11) scale(.9)">' if small else '<g transform="translate(2 13) scale(.94)">')
+    for x,y,c in [(280,158,lav),(174,324,mint),(386,324,gold)]:
+        lines.append(f'<circle cx="{x}" cy="{y}" r="154" fill="{c}" fill-opacity=".105" stroke="{c}" stroke-width="2.5"/>')
+    for x,y,c,title,detail in [(280,94,lav,'AI','Local decisions'),(116,337,mint,'Economics','Team payoff'),(442,323,gold,'Quantum','physics')]:
+        txt(x,y,title,23,c,700,'middle')
+        txt(x,y+29,detail,21 if c==gold else 18,gold if c==gold else ink,700 if c==gold else 400,'middle')
+    txt(442,381,'Bell pair',18,ink,400,'middle')
+    for x,y,l1,l2,c in [(191,213,'Who','acts?',ink),(369,213,'Local','readout',ink),(280,350,'Pair','price',ink),(280,261,'Buy a','pair?',mint)]:
+        txt(x,y,l1,18,c,700,'middle')
+        txt(x,y+22,l2,18,c,700,'middle')
+    lines.append('</g>')
+    x,y=(28,488) if small else (561,70)
+    txt(x,y,'Q-CoTrust',33 if small else 39,ink)
+    txt(x,y+37,'One decision under equal oversight',21 if small else 23,dim,400)
+    for i,(method,finding,c) in enumerate([('RQ1    Proof','Beat every feasible alternative after costs.',lav),('RQ2    Counterexample','More meetings can still cost the team points.',gold),('RQ3    Matched simulations','9 full wins, 24 classical wins, 57 inconclusive.',mint)]):
+        yy=y+(82 if small else 112)+i*(78 if small else 101)
+        txt(x,yy,method,21 if small else 24,c)
+        txt(x,yy+31,finding,18 if small else 20,ink,400)
     save('q-cotrust-hero'+('-mobile' if small else '')+'.svg')
 lines=start(348,156,'A meeting earns both travelers one. They earn zero if they choose different locations.')
 for i,name in enumerate(['Clock','Gate']):

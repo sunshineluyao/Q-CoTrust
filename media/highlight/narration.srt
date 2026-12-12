@@ -1,29 +1,33 @@
 1
-00:00:00,000 --> 00:00:05,900
-Two robots must meet before a location update arrives.
-Would you pay for an entangled pair?
+00:00:00,000 --> 00:00:05,950
+Two robots must meet before an update arrives.
+Should their supervisor pay for entanglement?
 
 2
-00:00:06,000 --> 00:00:11,400
-Separate three roles. Set a rule, supply a pair,
-then decide whether to use it.
+00:00:06,000 --> 00:00:10,450
+A sets the rule, I supplies a pair and T checks
+which routes the team can use.
 
 3
-00:00:11,500 --> 00:00:15,600
-For one eligible case, the pair narrowly beats
-a reviewer who costs half a point.
+00:00:10,500 --> 00:00:13,150
+In one office case, the pair narrowly
+beats expert review at a fee of 0.50.
 
 4
-00:00:15,700 --> 00:00:20,900
-Cut the review fee to 0.30.
-Now choose expert review.
+00:00:13,300 --> 00:00:16,950
+Cut the fee to 0.30 and review wins.
 
 5
-00:00:21,000 --> 00:00:25,600
-With equal safeguards, the full system leads
-in nine of ninety simulated settings.
+00:00:17,000 --> 00:00:22,400
+In the robot pilot, a pair at 96% visibility
+increases meetings but reduces net value.
 
 6
-00:00:25,700 --> 00:00:29,900
-Use a pair only when it beats
-the best alternative after costs.
+00:00:22,500 --> 00:00:26,300
+With equal safeguards the full system leads
+in nine of ninety simulated settings.
+
+7
+00:00:26,350 --> 00:00:29,950
+Pay only when the pair beats
+the best alternative after all costs.
