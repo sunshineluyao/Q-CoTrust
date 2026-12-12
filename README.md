@@ -1,13 +1,25 @@
 # Q-CoTrust
 
-**Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark**  
-Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
+[![Play the 30-second film with sound](docs/media/button-watch.png)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
+[![Browse 18 animations](docs/media/button-gallery.png)](media/tutorials/README.md)
+[![Start the seven-step reading path](docs/media/button-guide.png)](#route)
+[![Read the workshop paper](docs/media/button-paper.png)](https://openreview.net/forum?id=meGaGboi1G)
+[![Open the 23 slides](docs/media/button-slides.png)](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
+[![Check one result](docs/media/button-check.png)](#first-result)
+
+[![Watch two humanoid robots attempt a handoff, followed by the comparison with equal review rights.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
+
+[Captions](media/highlight/narration.srt) · [Source](media/highlight/README.md) · [9-minute script](docs/talks/satquml/nine-minute-talk.md)
+
+### [Animation gallery · 18 films →](media/tutorials/README.md)
+
+| [![Two workers choose actions using private clues](media/tutorials/previews/econ.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/econ.mp4) | [![The measurement axis changes the probabilities on the Bloch sphere](media/tutorials/previews/qubit.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/qubit.mp4) | [![Two humanoids walk to room 3 in a MuJoCo replay](media/tutorials/previews/replay.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/docs/tutorials/robot-101/replay.mp4) |
+| :---: | :---: | :---: |
+| [Econ 101](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/econ.mp4) | [Qubits](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/media/tutorials/qubit.mp4) | [Robots](https://github.com/sunshineluyao/Q-CoTrust/raw/5720cea235100b21a252b0ee2054147770ec291b/docs/tutorials/robot-101/replay.mp4) |
 
 <a id="route"></a>
 
-## Start here · Seven questions guide the study
-
-**Would you pay for an entangled pair to help two robots meet before a deadline?** Start with a familiar coordination game. Follow the numbered links to work out what a pair changes, what it costs and how to test the decision.
+## Read the study in seven steps
 
 | Read in order | Follow the evidence |
 | --- | --- |
@@ -19,18 +31,7 @@ Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 | [**6 · Intellectual merits**](#merits) | How does the benchmark extend earlier work? [Literature map](figures_camera_ready/README.md#fig-8) |
 | [**7 · Practical impacts**](#impacts) | What should a team measure before adoption? [Workload and fairness](docs/tutorials/adoption-theory.md#welfare) |
 
-**Research materials** · [Run the labs](docs/tutorials/README.md) · [Reproduce the results](#first-result) · [Find any folder](#folders) · [Cite the work](#cite)
-
-<picture>
-  <source media="(max-width: 760px)" srcset="docs/media/q-cotrust-hero-mobile.svg">
-  <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="Two sites share a quantum pair. The simulated gain is 0.076 points per task against a team without safeguards. With equal safeguards the estimate is −0.003 and the interval includes zero.">
-</picture>
-
-[![Read the workshop paper](docs/media/button-paper.png)](https://openreview.net/forum?id=meGaGboi1G)
-[![Check one result](docs/media/button-check.png)](#first-result)
-[![Figures and poster](docs/media/button-figures.png)](figures_camera_ready/README.md)
-
-[Working paper and source](docs/working-paper/README.md) · [23 slides](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf) · [Nine-minute script](docs/talks/satquml/nine-minute-talk.md) · [Poster](figures_camera_ready/README.md#poster) · [Glossary](#glossary-at-a-glance)
+[Working paper and source](docs/working-paper/README.md) · [Run the labs](docs/tutorials/README.md) · [Repository map](#folders) · [Glossary](#glossary-at-a-glance)
 
 <a id="background"></a>
 
@@ -50,10 +51,6 @@ Both diagonal cells are **Nash equilibria**. Once you agree on either place, mov
 Now give each traveler a different view of the station. **John Harsanyi** showed how to model private information. **Robert Aumann** asked when each person would follow a recommendation from a mediator. These four economics laureates give us distinct questions about incentives, expectations, information and advice. [Read the original works and explore the game tree](docs/tutorials/econ-101.md#history).
 
 ### What changes when a human delegates the meeting?
-
-[![Watch two humanoid robots attempt a handoff, followed by the comparison with equal review rights.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/39f16c2336bbcc4cd83c861f77c4be3cca89a4ba/media/highlight/Q-CoTrust-30s.mp4)
-
-[Watch with sound · 30 seconds](media/highlight/Q-CoTrust-30s.mp4) · [Captions](media/highlight/narration.srt) · [Animation source](media/highlight/README.md)
 
 A supervisor assigns a handoff to two robots. Each robot sees only its starting room and must move once. Robot A starts in room 1. If B starts in 2, the only meeting place is 3. If B starts in 3, they must meet in 2. **A sees exactly the same thing in both cases.**
 
@@ -197,6 +194,13 @@ Each comparison defines one side of a line in the price plane. Keep the overlap 
 
 ## 5 · Results
 
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/media/q-cotrust-hero-mobile.svg">
+  <img src="docs/media/q-cotrust-hero.svg" width="100%" alt="Two sites share a quantum pair. The simulated gain is 0.076 points per task against a team without safeguards. With equal safeguards the estimate is −0.003 and the interval includes zero.">
+</picture>
+
+[![Figures and poster](docs/media/button-figures.png)](figures_camera_ready/README.md)
+
 ### When does better coordination pay?
 
 **Robot handoff.** An ideal pair raises success from $5/9$ to $7/12$, adding one meeting per 36 attempts. The gain is worth $4.10/36$ points per attempt. After 0.085 points for computation, the pair and quality checks, **0.02889 points remain**. At 96% visibility, the robots still meet more often, yet the margin falls to **−0.01211**. [Check the robot costs](docs/tutorials/robot-101/adoption.csv) · [See the inventory experiment](figures_camera_ready/README.md#fig-5).
@@ -331,12 +335,6 @@ flowchart TD
 
 [Method card](docs/METHOD_CARD.md) · [Data card](docs/DATA_CARD.md) · [Study results](docs/RESULTS_SUMMARY.md) · [Revision audit](docs/REVISION_AUDIT.md) · [Evidence record](docs/CAMERA_READY_EVIDENCE.md) · [Reproducibility](docs/REPRODUCIBILITY.md)
 
-<a id="cite"></a>
+[Original replication archive](https://anonymous.4open.science/r/Q-CoTrust-11CE/) · [MIT code license](LICENSE) · [Data and figure terms](LICENSE-DATA.md) · [AI use statement](docs/AI_USE.md)
 
-## Citation and reuse
-
-Luyao Zhang. *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS 2026 SaTQuML. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Software citation](CITATION.cff) · [Original replication archive](https://anonymous.4open.science/r/Q-CoTrust-11CE/)
-
-[MIT code license](LICENSE) · [Data and figure terms](LICENSE-DATA.md) · [AI use statement](docs/AI_USE.md)
-
-[Back to the seven-step reading path ↑](#route)
+[Back to the films ↑](#q-cotrust) · [Seven-step reading path](#route)

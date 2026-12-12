@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this software and the associated manuscript."
+message: "Please cite the workshop paper when using Q-CoTrust in research."
 title: "Q-CoTrust: Responsible Quantum Adoption in Distributed Human-AI Systems"
 type: software
 version: 0.4.0
@@ -11,3 +11,15 @@ authors:
     email: lz183@duke.edu
 repository-code: "https://github.com/sunshineluyao/Q-CoTrust"
 license: MIT
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Zhang
+      given-names: Luyao
+      affiliation: Duke Kunshan University
+  title: "Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark"
+  year: 2026
+  collection-title: "NeurIPS 2026 SaTQuML Workshop"
+  conference:
+    name: "NeurIPS 2026 SaTQuML Workshop"
+  url: "https://openreview.net/forum?id=meGaGboi1G"
