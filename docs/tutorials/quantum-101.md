@@ -1,5 +1,7 @@
 # Quantum 101 · What can two qubits do for a team?
 
+[Reading path](../../README.md#route) · [2 · Research questions](../../README.md#questions) · [Next → 3 · Application scenarios](../../README.md#scenarios)
+
 **Quantum information asks which joint actions the same separated desks can physically produce.** Prepare one Bell pair in PennyLane, let each flag select a local axis, and measure. Compare the joint distribution with the classical game tree and the independent toqito XOR-game optimum. The payoffs, objective and reviewer remain the same.  [Worked circuit and bounds](one-claim.md) · [2022 Nobel Prize in Physics](https://www.nobelprize.org/prizes/physics/2022/press-release/) · [Brunner & Linden, *Nature Communications*](https://doi.org/10.1038/ncomms3057) · [Deshpande & Kulkarni, *IEEE TCNS*, 2026](https://doi.org/10.1109/TCNS.2026.3682171)
 
 [Course map](README.md) · [Econ 101](econ-101.md) · [AI 101](ai-101.md)
@@ -200,3 +202,5 @@ B still sees a fair bit on every setting. **Visibility** $v$ is a noise paramete
 - Zhang, L. (2026). *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS SaTQuML workshop. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Pilot inputs](../../configs/robot_pilot_v1.json)
 
 The circuit gives a local joint success probability. Hold that probability fixed and test how economic adoption changes with either price or expert success. [Three conditional regions](adoption-theory.md#slices)
+
+[Reading path](../../README.md#route) · [2 · Research questions](../../README.md#questions) · [Next → 3 · Application scenarios](../../README.md#scenarios)

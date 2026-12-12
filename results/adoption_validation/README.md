@@ -1,5 +1,7 @@
 # Adoption region, three conditional parameter regions and validation
 
+[Reading path](../../README.md#route) · [5 · Results](../../README.md#results) · [Next → 6 · Intellectual merits](../../README.md#merits)
+
 The general question is whether a consuming, information-feasible policy can beat every conventional policy with the same deadline and review rights. The theorem gives a set of inequalities. One posted price locates one institution in that set. [Proof and 101](../../docs/tutorials/adoption-theory.md#region) · [Working paper and source](../../docs/working-paper/README.md)
 
 | Exercise | What varies | What is evaluated |
@@ -39,3 +41,5 @@ python scripts/verify_adoption_theorem.py --out results/adoption_validation
 python scripts/conditional_adoption_regions.py --data results/adoption_validation --figures docs/tutorials/figures
 python scripts/plot_adoption_regions.py --data results/adoption_validation --figures docs/tutorials/figures
 ```
+
+[Reading path](../../README.md#route) · [5 · Results](../../README.md#results) · [Next → 6 · Intellectual merits](../../README.md#merits)

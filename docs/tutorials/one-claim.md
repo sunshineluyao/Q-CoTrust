@@ -1,5 +1,7 @@
 # One claim, three game trees
 
+[Reading path](../../README.md#route) · [3 · Scenarios](../../README.md#scenarios) · [Next → 4 · Method](../../README.md#method)
+
 A resident is waiting for a claim to be checked. Two offices hold different pieces of evidence. A sees a contradiction, B sees none, and the deadline comes before the next call. Suppose that a correct joint decision earns the team 2 points and a mistake costs 2.10. What would it be worth to buy a reliable phone line, a shared quantum resource or a reviewer’s time? ClaimVerify is a teaching benchmark. The two output bits are an internal coordination code. They do not designate which office approves or rejects the resident.
 
 [Slides 8, 11, 13 and 22](../talks/satquml/README.md)
@@ -147,3 +149,5 @@ These rates are hypothetical. In a field study, block on claim difficulty, compa
 | **MuJoCo** · robotics and dynamics | Simulate physical systems and motion | The AI lab takes an actual unreferred Mesa case and animates two robot actuators carrying out its recorded bits. Replay or scrub the motion and compare the contacts with the case log. The organizational score is computed in Mesa. [AI Colab, animated replay](notebooks/ai-101.ipynb) · [Todorov, Erez & Tassa (2012)](https://doi.org/10.1109/IROS.2012.6386109) · [Code](https://github.com/google-deepmind/mujoco) |
 
 **Independent physics check** The executable toqito example above computes the optimum for each distribution. The PennyLane circuit demonstrates an attainable strategy. [toqito](https://github.com/vprusso/toqito)
+
+[Reading path](../../README.md#route) · [3 · Scenarios](../../README.md#scenarios) · [Next → 4 · Method](../../README.md#method)

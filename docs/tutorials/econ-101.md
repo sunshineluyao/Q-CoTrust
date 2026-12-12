@@ -1,5 +1,7 @@
 # Econ 101 · How can two people coordinate?
 
+[Reading path](../../README.md#route) · [1 · Background](../../README.md#background) · [Next → 2 · Research questions](../../README.md#questions)
+
 <a id="history"></a>
 
 ## Four economists and the decisions they studied
@@ -208,3 +210,5 @@ The triangle gives $5/9$ and $2/3$. At the gates, a single pair of matching acti
 - Zhang, L. (2026). *Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark*. NeurIPS SaTQuML workshop. [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Exact protocol controls](../../results/robot_pilot_v1/protocol_bounds.csv)
 
 Use the same team optimum to ask which pair prices beat both classical local handling and expert review. [Three conditional regions](adoption-theory.md#slices)
+
+[Reading path](../../README.md#route) · [1 · Background](../../README.md#background) · [Next → 2 · Research questions](../../README.md#questions)

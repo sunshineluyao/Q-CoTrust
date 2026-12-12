@@ -1,6 +1,6 @@
 # Coordination 101
 
-[Q-CoTrust](../../README.md) · [Nine-minute talk](../talks/satquml/README.md) · [Glossary](../GLOSSARY.md) · [Run the lab](#lab)
+[Seven-step reading path](../../README.md#route) · [Comparison tables](#compare) · [Nine-minute talk](../talks/satquml/README.md) · [Glossary](../GLOSSARY.md) · [Run the lab](#lab)
 
 Start with two people trying to meet. Then give each person private information and a deadline. The same questions carry over to robots choosing a destination and offices deciding whether a claim needs review.
 
@@ -21,6 +21,56 @@ Start with two people trying to meet. Then give each person private information 
 **The robot game** asks whether two agents finish in the same room. Start at rooms 1 and 2. Both must take their higher exit to meet in room 3. The [nine starting pairs](figures/triangle-tree.svg) show why one successful replay cannot establish the expected success rate.
 
 **The office game** asks whether a shared report is correct under a specified reporting rule. Its four private-signal pairs and paid review option produce different thresholds. [Follow the three game trees](one-claim.md) or [compare the two decision paths](../talks/satquml/README.md#decision).
+
+<a id="compare"></a>
+
+## Compare the disciplines
+
+Read down the tables to follow the same problem from a meeting place to an adoption decision. Read across each row to see which assumption the corresponding code checks.
+
+| Field and reading | Mathematical idea | Visual explanation |
+| --- | --- | --- |
+| [Economics · Nash, Schelling, Harsanyi and Aumann](econ-101.md#history) | Each player chooses an action given what they know. A local strategy maps a private observation $x$ to an action $a=f(x)$. | [Meeting matrix](../../README.md#background) · [Game tree](figures/gate-tree.svg) |
+| [Team decisions · Marschak and Radner](adoption-theory.md#team101) · [Newell and Simon’s Turing lecture](https://doi.org/10.1145/360018.360022) | Choose local workers and rules in advance to maximize expected team payoff under limits on information and time. | [Two local records](figures/distributed-claim.svg) · [Human and AI actions](ai-101.md#human-ai) |
+| [Quantum information · Bell, CHSH and the 2022 physics Nobel](quantum-101.md#references) | Measure a qubit with amplitudes $\alpha,\beta$. The probabilities are $\lvert\alpha\rvert^2$ and $\lvert\beta\rvert^2$. Two local measurements give a joint distribution. | [Bloch sphere and circuit](figures/bloch-and-pair.svg) · [Measurement branches](quantum-101.md#triangle-rooms) |
+| [Robotics · Tucker et al. (2024)](robot-101/README.md) | Score the final locations $u,v$ with $\mathbf{1}\{u=v\}$. Average over all nine starts. | [Room tree](figures/triangle-tree.svg) · [Humanoid replay](robot-101/replay.mp4) |
+| [Adoption · Working paper §2](../working-paper/README.md) | Compare $J_Q$ with the best available conventional score. | [Use or decline](../talks/satquml/README.md#decision) · [Three cutoffs](figures/conditional-adoption-slices.png) |
+| [Evaluation · Working paper §7](adoption-theory.md#trained90) | Compare systems on the same random conditions, then quantify uncertainty across seeds. | [90 comparisons](figures/trained-price-quality-grid.png) · [Review workload](figures/review-workload-frontier.png) |
+
+### From pseudocode to a reproducible output
+
+| Python tool or implementation | Algorithm in words | Inspect the output |
+| --- | --- | --- |
+| [Nashpy and QuantEcon](robot-101/rendezvous.py#L35-L45) | Enumerate the plans, build a payoff matrix, then check whether one robot can gain by switching alone. | [8 × 8 joint plans](robot-101/all-64-plans.csv) |
+| [Mesa](robot-101/rendezvous.py#L17-L34) | Give each agent its own start, apply its local rule and compare destinations. | [Nine starts](robot-101/mesa-trace.csv) |
+| [PennyLane](robot-101/rendezvous.py#L53-L70) | Prepare a Bell pair, rotate each qubit by its room angle and sum the probabilities of the winning outcomes. | [36 branches](robot-101/bell-actions.csv) |
+| [MuJoCo](robot-101/rendezvous.py#L144) | Replay a selected branch with prescribed joint positions. The motion illustrates what a win looks like. | [Scene](robot-101/scene.xml) · [Motion trace](robot-101/replay-trace.csv) |
+| [Python threshold check](../../scripts/verify_adoption_theorem.py) | Find the best conventional plan, then compare its score with the pair route across prices and accuracies. | [525 cases](../../results/adoption_validation/theory_grid.csv) |
+| [Research simulation](../../src/qcotrust/experiment.py) | Train each team, evaluate the policies under matched conditions and aggregate by seed. | [Default contrasts](../../results/camera_ready_sensitivity/matched_role_contrasts.csv) · [Extended grid](../../results/adoption_validation/trained_grid.csv) |
+
+### Try the two branches of the decision timeline
+
+This example uses standard Python. The three feasible routes share the same other costs. Change one input in each call and watch which route wins. On a tie the team keeps a conventional option.
+
+~~~python
+from math import sqrt
+
+def choose(pair_price=0.055, review_fee=0.50, expert=0.96):
+    local = 4.10 * 0.75 - 2.10
+    review = 4.10 * expert - 2.10 - review_fee
+    pair = 4.10 * (0.5 + sqrt(2) / 4) - 2.10 - pair_price
+    if pair > max(local, review):
+        return "Pair"
+    return "Review" if review > local else "Local"
+
+assert choose() == "Pair"
+assert choose(review_fee=0.30) == "Review"
+assert choose(pair_price=0.20) == "Review"
+assert choose(expert=0.97) == "Review"
+assert choose(expert=0.50, pair_price=0.50) == "Local"
+~~~
+
+The [full check](../../scripts/check_talk.py) also handles unavailable pairs and ineligible referrals. [Return to the theorem](../../README.md#theorem) or [compare the trained systems](../../README.md#results).
 
 ## Use a notebook
 
@@ -67,3 +117,5 @@ The install reads the project’s pinned packages. The labs then run offline on 
 ## Presentation materials
 
 [Current talk and decision timeline](../talks/satquml/README.md) · [Earlier presentation by slide](../talks/satquml/README.md#legacy) · [Teaching films](../../media/tutorials/README.md)
+
+[Continue → 4 · Method and decision timeline](../../README.md#method) · [All seven questions](../../README.md#route)
