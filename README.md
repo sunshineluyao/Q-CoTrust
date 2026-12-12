@@ -2,7 +2,7 @@
 
 **When does better coordination justify the cost of entanglement?** Q-CoTrust compares simulated human–AI teams on the same cases with equal access to expert review. It separates the policy that guides a decision, the supply of usable entangled pairs and the rules for seeking help.
 
-**NeurIPS 2026 · SaTQuML** &nbsp; [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [PDF slides](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf) · [Animated PowerPoint](docs/talks/satquml/Q-CoTrust-NeurIPS-2026.pptx) · [Evidence by slide](docs/talks/satquml/nine-minute-talk.md) · [Open questions](docs/talks/satquml/README.md#future)
+**NeurIPS 2026 · SaTQuML** &nbsp; [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [PDF slides](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf) · [Animated PowerPoint](docs/talks/satquml/Q-CoTrust-NeurIPS-2026.pptx) · [Reading guide](docs/talks/satquml/Q-CoTrust-Reading-Guide.md) · [GitHub releases](https://github.com/sunshineluyao/Q-CoTrust/releases) · [Evidence by slide](docs/talks/satquml/nine-minute-talk.md) · [Open questions](docs/talks/satquml/README.md#future)
 
 [**Install and run**](#install) · [**Inputs and outputs**](docs/QUICKSTART.md) · [**Benchmark architecture**](docs/ARCHITECTURE.md) · [**Try your own policy**](docs/QUICKSTART.md#4-call-python-or-supply-a-new-robot-policy)
 

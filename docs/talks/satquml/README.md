@@ -6,7 +6,7 @@ Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
 The PowerPoint opens with the main talk and includes hidden slides for discussion. The PDF contains the projected slides. To check the numerical examples and matched comparisons, run `python scripts/check_talk.py` from the repository root with Python 3.12.
 
-[30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Closing film](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
+[30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Closing film](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Reading guide](Q-CoTrust-Reading-Guide.md) · [GitHub releases](https://github.com/sunshineluyao/Q-CoTrust/releases) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
 
 <a id="fields"></a>
 
