@@ -1,5 +1,9 @@
 # Q-CoTrust
 
+**When does better coordination justify the cost of entanglement?** Q-CoTrust compares simulated human–AI teams on the same cases with equal access to expert review. It separates the policy that guides a decision, the supply of usable entangled pairs and the rules for seeking help.
+
+**NeurIPS 2026 · SaTQuML** &nbsp; [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [PDF slides](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf) · [Animated PowerPoint](docs/talks/satquml/Q-CoTrust-NeurIPS-2026.pptx) · [Evidence by slide](docs/talks/satquml/nine-minute-talk.md) · [Open questions](docs/talks/satquml/README.md#future)
+
 [**Install and run**](#install) · [**Inputs and outputs**](docs/QUICKSTART.md) · [**Benchmark architecture**](docs/ARCHITECTURE.md) · [**Try your own policy**](docs/QUICKSTART.md#4-call-python-or-supply-a-new-robot-policy)
 
 [![Play the 30-second film with sound](docs/media/button-watch.png)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
@@ -15,7 +19,9 @@
 
 <a id="install"></a>
 
-### Price one pair with Python 3.12
+## Price one pair with Python 3.12
+
+In a three-room simulation, a supervisor decides whether to pay for a shared pair. The robots each see only their own starting room. Both must move before a message can arrive.
 
 ~~~bash
 git clone https://github.com/sunshineluyao/Q-CoTrust.git
@@ -26,10 +32,14 @@ python -m pip install .
 qcotrust price --visibility 0.96 --pair-price 0.055
 ~~~
 
-| Visibility | Pair price | Net points if used | Decision |
+The command prints JSON. Change `--visibility` to `1.00` to compare with an ideal pair. The table shows the change in expected points per attempt relative to the best local plan.
+
+| Visibility | Pair price | Net change if used | Decision |
 | ---: | ---: | ---: | --- |
 | 0.96 | 0.055 | −0.01211 | Keep the local plan |
 | 1.00 | 0.055 | +0.02889 | Use the pair |
+
+The benchmark uses synthetic cases and modeled costs. It cannot establish a hardware or field benefit. [What the evidence supports](docs/CLAIMS_AND_LIMITATIONS.md)
 
 [Windows installation and JSON fields](docs/QUICKSTART.md) · [Train eight teams](docs/QUICKSTART.md#3-run-all-eight-configurations-on-two-seeds) · [Check the optimization bounds](extensions/solve_bounds.py)
 
@@ -92,5 +102,11 @@ python scripts/check_first_result.py
 
 <a id="folders"></a>
 <a id="glossary-at-a-glance"></a>
+
+## Cite the workshop paper
+
+Luyao Zhang. *[Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark](https://openreview.net/forum?id=meGaGboi1G)*. NeurIPS 2026 SaTQuML Workshop.
+
+[Machine-readable citation](CITATION.cff) · [Presentation and checksums](docs/talks/satquml/README.md) · [Replication map](docs/replication-map.csv)
 
 [Folder index](docs/WALKTHROUGH.md#directory-index) · [Glossary](docs/GLOSSARY.md) · [Configuration](configs/) · [Code](src/qcotrust/) · [Tests](tests/) · [Data card](docs/DATA_CARD.md) · [Limits](docs/CLAIMS_AND_LIMITATIONS.md) · [Code license](LICENSE) · [Data license](LICENSE-DATA.md) · [AI use](docs/AI_USE.md)

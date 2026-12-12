@@ -2,7 +2,11 @@
 
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
-[**Open the 23 slides**](Q-CoTrust-Interdisciplinary.pdf) · [30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Closing film](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
+[**Open the 23 slides**](Q-CoTrust-Interdisciplinary.pdf) · [**Download animated PowerPoint**](Q-CoTrust-NeurIPS-2026.pptx) · [File checksums](SHA256SUMS) · [Workshop paper](https://openreview.net/forum?id=meGaGboi1G)
+
+The PowerPoint opens with the main talk and includes hidden slides for discussion. The PDF contains the projected slides. To check the numerical examples and matched comparisons, run `python scripts/check_talk.py` from the repository root with Python 3.12.
+
+[30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Closing film](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
 
 <a id="fields"></a>
 
@@ -16,7 +20,8 @@ Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 | 7–14 · Method | What changes when policy, supply and oversight vary separately? | [Tools](../../TOOLS.md), [decision timeline](#decision) and [Lean proofs](../../../formal/README.md) |
 | 15–20 · Results | What survives equal oversight? | [Simulator checks](../../SIMULATOR.md) · [Counterexample](../../../scripts/counterexample_success.smt2) and [90 comparisons](../../../results/adoption_validation/README.md) |
 | 21 · Intellectual merits | Where do the disciplines meet? | [Literature](#merit) |
-| 22–23 · Practical impacts | What could an organization measure before a pilot? | [Candidate trials](#trial) |
+| 22 · Practical impacts | What could an organization measure before a pilot? | [Candidate trials](#trial) |
+| 23 · Looking ahead | Whose time could better coordination give back? | [Future research](#future) |
 
 ## How the three roles fit together
 
@@ -65,9 +70,21 @@ Hold expert accuracy at 96% and the pair price at 0.055. With a review fee of 0.
 | 20 | Quality stress test | 8 | [Figure 4](../../../figures_camera_ready/README.md#fig-4) |
 | 21 | Literature map | 1 | [Figure 8](../../../figures_camera_ready/README.md#fig-8) |
 
-## What is one more meeting worth?
+<a id="future"></a>
 
-[![The team faces the same pair price at two visibility levels](slide-23.jpg)](../../../media/highlight/Q-CoTrust-Clock.mp4)
+## Whose time could better coordination give back?
+
+[![People and robots meet under a station clock beside questions for economics, AI and quantum physics](slide-23.jpg)](../../../media/highlight/Q-CoTrust-Clock.mp4)
+
+Imagine a warehouse cart missing a departing truck. A faster handoff could save the driver a trip while leaving a worker less time to check the load. A field study could start by asking who benefits and who absorbs the extra risk.
+
+| Field | A question to test next |
+| --- | --- |
+| Economics | Whose waiting time counts, and how should a team value the cost of a missed handoff? |
+| Artificial intelligence | When should an agent act on local evidence, and when would a person’s judgment justify a delay? |
+| Quantum physics | For which tasks could shared entanglement help before a message arrives, once we account for noise and supply? |
+
+**In your field, which handoff would you redesign, and whose time would it save?**
 
 [Closing animation](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Robot calculation](../../../src/qcotrust/rendezvous.py) · [Limits](../../CLAIMS_AND_LIMITATIONS.md)
 
