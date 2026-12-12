@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bell pair laboratory · 贝尔对实验室</title>
+<title>Bell pair laboratory</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f7f5;color:#182f39;font:17px/1.5 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:30px 20px}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;margin:0}h2{font-size:19px;margin:0 0 12px}p{margin:10px 0 20px}.panes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}section{border:1px solid #cbd9d5;background:white;padding:20px;border-radius:12px}svg{display:block;width:100%;height:auto}.axis{stroke-width:4;stroke-linecap:round}input{width:100%;accent-color:#196861}button{border:1px solid #196861;color:#15594e;background:#edf7f3;border-radius:6px;padding:8px 11px;margin:3px;cursor:pointer;font:inherit}.bar{height:20px;background:#e8edeb;border-radius:3px}.fill{height:100%;background:#356e85;border-radius:3px}.row{display:grid;grid-template-columns:35px 1fr 54px;gap:8px;align-items:center;margin:10px 0;font-variant-numeric:tabular-nums}output{font-weight:bold}small{color:#40565d}label{display:block}button:focus-visible,input:focus-visible{outline:3px solid #d19020}
-</style><main><h1>Bell pair laboratory <span lang="zh">· 贝尔对实验室</span></h1>
-<p>Choose an axis at each desk. Watch the four joint probabilities change while each local bit stays fair.<br>给两个站点各选一个测量角度。两站合起来的概率会改变，单站的读数始终各半。</p>
-<div class="panes"><section><h2>Local settings · 本地测量轴</h2>
+</style><main><h1>Bell pair laboratory </h1>
+<p>Choose an axis at each desk. Watch the four joint probabilities change while each local bit stays fair.</p>
+<div class="panes"><section><h2>Local settings</h2>
 <svg viewBox="0 0 360 160" aria-label="Two local measurement axes in the X–Z plane" role="img">
 <g fill="#edf3f4" stroke="#adbfbd"><circle cx="90" cy="79" r="52"/><circle cx="270" cy="79" r="52"/></g>
 <g stroke="#9eafaf" stroke-dasharray="4 4"><path d="M90 21v116m-58-58h116M270 21v116m-58-58h116"/></g>
@@ -13,11 +13,11 @@
 <path id="axisA" class="axis" stroke="#654699" d="M90 79v-50m-4 7 4-7 4 7" fill="none"/><path id="axisB" class="axis" stroke="#187769" d="M270 79v-50m-4 7 4-7 4 7" fill="none"/></svg>
 <label>A <output id="outA">0°</output><input id="a" type="range" min="-180" max="180" value="0" aria-label="Desk A angle"></label>
 <label>B <output id="outB">60°</output><input id="b" type="range" min="-180" max="180" value="60" aria-label="Desk B angle"></label>
-<button id="play">Animate B · 转动 B</button><button id="room">Rooms 1 &amp; 2 · 房间</button><button id="claim">Flags 1 &amp; 0 · 线索</button></section>
-<section><h2>Joint readouts · 联合读数</h2><div id="bars"></div>
-<p id="same"></p><p id="local"></p><small>Bar lengths use a 0–100% scale. Each row is one possible pair of measured bits. 条形按 0–100% 绘制，每行是一种联合读数。</small></section></div>
-<p id="score"></p><p><strong>Try it · 试一试</strong><br>Rooms 1 and 2 need readout 11 to meet in room 3. In the claim case (1,0), either 01 or 10 earns the reward. The same readout law feeds two different scoring rules.<br>两人从 1、2 号房出发时，只有 11 能让双方在 3 号房相见。换成线索 (1,0) 的核查案，01 或 10 都得分。</p>
-<small>Ideal Φ⁺ pair, real X–Z axes. This offline animation evaluates the exact Born probabilities. The accompanying Python circuit independently computes them with PennyLane. 离线演示用玻恩公式计算，Python 电路可独立核对。</small></main>
+<button id="play">Animate B</button><button id="room">Rooms 1 &amp; 2</button><button id="claim">Flags 1 &amp; 0</button></section>
+<section><h2>Joint readouts</h2><div id="bars"></div>
+<p id="same"></p><p id="local"></p><small>Bar lengths use a 0–100% scale. Each row is one possible pair of measured bits.</small></section></div>
+<p id="score"></p><p><strong>Try it</strong><br>Rooms 1 and 2 need readout 11 to meet in room 3. In the claim case (1,0), either 01 or 10 earns the reward. The same readout law feeds two different scoring rules.</p>
+<small>Ideal Φ⁺ pair, real X–Z axes. This offline animation evaluates the exact Born probabilities. The accompanying Python circuit independently computes them with PennyLane.</small></main>
 <script>
 const el=id=>document.getElementById(id);
 const labels=['00','01','10','11'];
@@ -30,13 +30,13 @@ function draw(){
  el('outA').value=a+'°';el('outB').value=b+'°';
  el('axisA').setAttribute('transform','rotate('+a+' 90 79)');el('axisB').setAttribute('transform','rotate('+b+' 270 79)');
  [...el('bars').children].forEach((row,i)=>{row.querySelector('.fill').style.width=pct(probs[i]);row.lastElementChild.textContent=pct(probs[i])});
- el('same').textContent='Same bits / 读数相同 P(00)+P(11) = '+pct(probs[0]+probs[3]);
- el('local').textContent='Local / 单站 P(A=1) = '+pct(probs[2]+probs[3])+', P(B=1) = '+pct(probs[1]+probs[3]);
- el('score').textContent=task==='room'?'Rooms (1,2) · 会合率 P(11) = '+pct(probs[3]):'Claim (1,0) · 核查成功率 P(01)+P(10) = '+pct(probs[1]+probs[2]);
+ el('same').textContent='Same bits P(00)+P(11) = '+pct(probs[0]+probs[3]);
+ el('local').textContent='Local P(A=1) = '+pct(probs[2]+probs[3])+', P(B=1) = '+pct(probs[1]+probs[3]);
+ el('score').textContent=task==='room'?'Rooms (1,2) P(11) = '+pct(probs[3]):'Claim (1,0) P(01)+P(10) = '+pct(probs[1]+probs[2]);
 }
-function stop(){clearInterval(animation);animation=null;el('play').textContent='Animate B · 转动 B'}
+function stop(){clearInterval(animation);animation=null;el('play').textContent='Animate B'}
 function preset(name,a,b){stop();task=name;el('a').value=a;el('b').value=b;draw()}
 el('room').onclick=()=>preset('room',0,60);el('claim').onclick=()=>preset('claim',90,-45);
-el('play').onclick=()=>{if(animation!==null){stop();return}el('play').textContent='Pause · 暂停';animation=setInterval(()=>{const b=Number(el('b').value);el('b').value=b===180?-180:b+1;draw()},45)};
+el('play').onclick=()=>{if(animation!==null){stop();return}el('play').textContent='Pause';animation=setInterval(()=>{const b=Number(el('b').value);el('b').value=b===180?-180:b+1;draw()},45)};
 for(const name of ['a','b'])el(name).oninput=()=>{stop();draw()};draw();
 </script></html>

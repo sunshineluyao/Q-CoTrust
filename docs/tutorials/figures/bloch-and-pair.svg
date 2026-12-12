@@ -17,11 +17,11 @@
   </defs>
   <rect x="1" y="1" width="978" height="433" rx="16" fill="#f8fafc" stroke="#cfdae1"/>
 
-  <text x="28" y="44" class="title">What can one site see? <tspan font-size="21" fill="#546c80">/ 单独一站能看到什么？</tspan></text>
+  <text x="28" y="44" class="title">What can one site see?</text>
   <rect x="20" y="66" width="460" height="348" rx="13" fill="#fff" stroke="#ccdbe2"/>
   <rect x="493" y="66" width="467" height="348" rx="13" fill="#fff" stroke="#ccdbe2"/>
-  <text x="42" y="100" class="strong">One pure qubit <tspan class="muted" font-size="16">/ 单量子比特纯态</tspan></text>
-  <text x="515" y="100" class="strong">One half of Φ⁺ <tspan class="muted" font-size="16">/ 贝尔对的一半</tspan></text>
+  <text x="42" y="100" class="strong">One pure qubit</text>
+  <text x="515" y="100" class="strong">One half of Φ⁺</text>
   <g transform="translate(222 252)">
     <circle r="88" fill="#eef5fb" stroke="#8ba3b7" stroke-width="2"/>
     <path d="M-88 0 A88 22 0 0 1 88 0" fill="none" stroke="#a3b5c3" stroke-dasharray="5 5"/>
@@ -35,7 +35,7 @@
     <circle r="7" fill="#fff" stroke="#577082"/>
     <path d="M-4 -4L4 4 M4 -4L-4 4" stroke="#577082" stroke-width="1.5"/>
     <text x="-61" y="-102" class="small">+Z  |0⟩</text><text x="116" y="5" class="small">+X</text><text x="-72" y="104" class="small">−Z  |1⟩</text>
-    <text x="84" y="-49" class="small purple">axis / 测量轴</text>
+    <text x="84" y="-49" class="small purple">axis</text>
   </g>
   <text x="250" y="386" class="small muted" text-anchor="middle">X–Z plane on page · +Y into page (⊗)</text>
   <g transform="translate(629 244)">
@@ -45,10 +45,10 @@
     <circle r="7" fill="#006b68"/>
     <path d="M8 0H75L91 -15" class="line"/>
   </g>
-  <text x="727" y="214" class="strong sea">Centre / 球心</text>
+  <text x="727" y="214" class="strong sea">Centre</text>
   <text x="727" y="242" class="small">Local result 0: ½</text>
   <text x="727" y="265" class="small">Local result 1: ½</text>
-  <text x="727" y="292" class="small muted">Every axis / 任意测量轴</text>
-  <text x="726" y="350" class="body" text-anchor="middle">Joint state / 两体的联合态</text>
+  <text x="727" y="292" class="small muted">Every axis</text>
+  <text x="726" y="350" class="body" text-anchor="middle">Joint state</text>
   <text x="726" y="382" class="strong purple" text-anchor="middle">|Φ⁺⟩ = (|00⟩ + |11⟩) / √2</text>
 </svg>

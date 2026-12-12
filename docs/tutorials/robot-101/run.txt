@@ -1,0 +1,7 @@
+QuantEcon and Nashpy check the same complete local strategies.
+Mesa: 64 plan pairs, 9 starts each. Best number of meetings: 5
+Both choose the lower label: [(1, 1, 2, 2, 1), (1, 2, 2, 1, 0), (1, 3, 2, 1, 0), (2, 1, 1, 2, 0), (2, 2, 1, 1, 1), (2, 3, 1, 1, 1), (3, 1, 1, 2, 0), (3, 2, 1, 1, 1), (3, 3, 1, 1, 1)]
+PennyLane: rooms 1,2: [0.375 0.125 0.125 0.375] mean over all starts: 0.5833333333333333
+Selected one successful branch for replay, not an estimated win rate: (1, 2, 1, 1, 3, 3, 1, 0.37499999999999994)
+Pilot expected scores at fixed visibility: (0.96, 0.07288888888888845, -0.012111111111111558, 'classical') (1.0, 0.11388888888888847, 0.028888888888888464, 'pair')
+Final locations: [-0.388 -0.96   0.707] [ 0.388 -0.96   0.707]

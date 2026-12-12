@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="792" viewBox="0 0 1000 792" role="img" aria-labelledby="title desc">
 <title id="title">The complete triangle game tree</title><desc id="desc">Nine equally likely ordered starting pairs. In each small tree A chooses first on the page, B chooses without observing that action. The four leaves read left to right as 00, 01, 10, 11. Identical A labels and identical B labels are information sets across trees.</desc>
 <rect x="1" y="1" width="998" height="790" rx="15" fill="#f8fafc" stroke="#cfdce3"/><g font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" fill="#20384a">
-<text x="26" y="41" font-size="28" text-anchor="start" fill="#20384a" font-weight="700">All nine private starts / 九种私人起点</text>
+<text x="26" y="41" font-size="28" text-anchor="start" fill="#20384a" font-weight="700">All nine private starts</text>
 <text x="26" y="70" font-size="17" text-anchor="start" fill="#20384a" font-weight="400">Nature chooses one panel with probability 1/9. Each terminal digit is the shared payoff.</text>
 <text x="26" y="94" font-size="15" text-anchor="start" fill="#20384a" font-weight="400">Same A label = same x. Same B label = same y. Each player acts from that information alone.</text>
 <rect x="24" y="113" width="306" height="202" rx="10" fill="white" stroke="#c8d6df"/>
@@ -220,5 +220,5 @@
 <text x="857" y="709" font-size="15" text-anchor="middle" fill="#20384a" font-weight="700">0</text>
 <circle cx="929" cy="704" r="13" fill="#c9e8dc"/>
 <text x="929" y="709" font-size="15" text-anchor="middle" fill="#20384a" font-weight="700">1</text>
-<text x="26" y="772" font-size="17" text-anchor="start" fill="#20384a" font-weight="400">A / first bit · B / second bit · leaf order 00, 01, 10, 11 · 1 = meet / 会合，0 = miss / 错过</text>
+<text x="26" y="772" font-size="17" text-anchor="start" fill="#20384a" font-weight="400">A / first bit · B / second bit · leaf order 00, 01, 10, 11 · 1 = meet and 0 = miss</text>
 </g></svg>

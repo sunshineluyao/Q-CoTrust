@@ -1,6 +1,6 @@
 # Adoption region, three conditional parameter regions and validation
 
-The general question is whether a consuming, information-feasible policy can beat every conventional policy with the same deadline and review rights. The theorem gives a set of inequalities. One posted price locates one institution in that set. [Proof and bilingual 101](../../docs/tutorials/adoption-theory.md#region) · [Working paper and source](../../docs/working-paper/README.md)
+The general question is whether a consuming, information-feasible policy can beat every conventional policy with the same deadline and review rights. The theorem gives a set of inequalities. One posted price locates one institution in that set. [Proof and 101](../../docs/tutorials/adoption-theory.md#region) · [Working paper and source](../../docs/working-paper/README.md)
 
 | Exercise | What varies | What is evaluated |
 | --- | --- | --- |
@@ -39,5 +39,3 @@ python scripts/verify_adoption_theorem.py --out results/adoption_validation
 python scripts/conditional_adoption_regions.py --data results/adoption_validation --figures docs/tutorials/figures
 python scripts/plot_adoption_regions.py --data results/adoption_validation --figures docs/tutorials/figures
 ```
-
-复核费和粒价分别按每次复核、每次耗对计价。五种专家正确率是已实际送审的高风险案件的条件概率。总正确率和净收益需要综合所有路径。主定理刻画优化后的可行区域，90 格比较的是实际训练算法达到的差值，两者回答不同层次的问题。

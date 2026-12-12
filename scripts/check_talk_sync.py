@@ -1,5 +1,7 @@
 """Check the SaTQuML slide order, speaker text and embedded films against the teaching release."""
 from pathlib import Path
+import hashlib
+import json
 import posixpath
 import re
 from xml.etree import ElementTree as ET
@@ -45,10 +47,11 @@ def read_guide():
 def main():
     guide = read_guide()
     script = (TALK / 'speaker-script.md').read_text(encoding='utf-8')
-    matches = re.findall(r'<a id="slide-(\d+)"></a>.*?\*\*English\*\*  \n(.*?)\n\n\*\*中文\*\*  \n(.*?)\n\n', script, re.S)
+    matches = re.findall(r'<a id="slide-(\d+)"></a>.*?\*\*English\*\*  \n(.*?)\n\n', script, re.S)
     if not matches or len(matches) != len(guide):
-        raise ValueError('The talk guide and bilingual script have different numbers of slides')
-    speeches = {int(i): (en, zh) for i,en,zh in matches}
+        raise ValueError('The talk guide and speaker notes have different numbers of slides')
+    speeches = {int(i): (en,) for i, en in matches}
+    translations = json.loads((TALK / 'original-note-hashes.json').read_text(encoding='utf-8'))
     movies = 0
     with ZipFile(TALK / 'Q-CoTrust-SaTQuML-Slides.pptx') as package:
         pres = 'ppt/presentation.xml'
@@ -66,6 +69,8 @@ def main():
             for version in speeches[i]:
                 if version not in paragraphs:
                     raise ValueError(f'Slide {i}: speaker notes differ from the script')
+            if translations[str(i)] not in {hashlib.sha256(t.encode()).hexdigest() for t in paragraphs}:
+                raise ValueError(f'Slide {i}: embedded translation changed since the archived talk')
             embedded = root.findall('.//a:videoFile', NS)
             if len(embedded) != int(guide[i] is not None):
                 raise ValueError(f'Slide {i}: the PowerPoint and guide disagree on the scene')
@@ -74,7 +79,7 @@ def main():
                 if package.read(movie_part) != guide[i].read_bytes():
                     raise ValueError(f'Slide {i}: the embedded film differs from {guide[i].name}')
                 movies += 1
-    print(f'{len(guide)} slides, {len(speeches)} bilingual speaking notes and {movies} identical embedded films.')
+    print(f'{len(guide)} slides, {len(speeches)} English notes and embedded translations and {movies} identical embedded films.')
 
 
 if __name__ == '__main__':
