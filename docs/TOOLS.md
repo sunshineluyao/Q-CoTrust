@@ -49,6 +49,13 @@ A human sets the goal. Two sites act using different local information. A superv
 
 ## RQ3 · Controlled computational experiments
 
+[**Q-CoTrust**](SIMULATOR.md) runs the multi-agent experiment. Its [policy classes](../src/qcotrust/policies.py), [stock model](../src/qcotrust/network.py) and [episode loop](../src/qcotrust/benchmark.py) let the same cases test different combinations of policy, supply and oversight.
+
+| Additional validation after the study | Scope |
+| --- | --- |
+| [Reference run](../scripts/recheck_reference.py) | Retrain 180 fits at the default setting and compare net scores. |
+| [SimPy, arch and rliable](SIMULATOR.md#reproduce) | Reconstruct stock by age, resample matched seed vectors, and check the effect of trimming extreme runs. [Output](../results/adoption_validation/audit_rq3.json) |
+
 | Tool and established use | Why it fits | Inspect |
 | --- | --- | --- |
 | [Python itertools](https://docs.python.org/3/library/itertools.html) · Combinatorial enumeration | The small strategy spaces can be exhausted. A direct search provides an independent check on the analytic rule. | [16 classical plans and 525 settings](../scripts/verify_adoption_theorem.py) |

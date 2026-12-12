@@ -9,7 +9,7 @@
 
 [![Is an entangled pair worth the price? See a handoff, the three research methods and 90 matched settings.](media/highlight/Q-CoTrust-30s.gif)](https://github.com/sunshineluyao/Q-CoTrust/raw/main/media/highlight/Q-CoTrust-30s.mp4)
 
-[Captions](media/highlight/narration.srt) · [Source](media/highlight/README.md) · [Research map](docs/RESEARCH_MAP.md) · [23-slide PDF](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
+[Station clock animation](media/highlight/Q-CoTrust-Clock.mp4) · [Inside the simulator](docs/SIMULATOR.md) · [Captions](media/highlight/narration.srt) · [Source](media/highlight/README.md) · [Research map](docs/RESEARCH_MAP.md) · [23-slide PDF](docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
 
 ### [Animation gallery · 18 films →](media/tutorials/README.md)
 
@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | [**RQ1** · When is a pair worth its price?](docs/RESEARCH_MAP.md#rq1) | [**M1** · Proof with Lean and Mathlib](formal/README.md) | **F1** · One pair policy must beat every feasible conventional option after costs. |
 | [**RQ2** · Does higher success suffice?](docs/RESEARCH_MAP.md#rq2) | [**M2** · Counterexamples with Z3](scripts/counterexample_success.smt2) | **F2** · At 96% visibility, success rises but net value falls by 0.01211 points. |
-| [**RQ3** · Do trained teams gain?](docs/RESEARCH_MAP.md#rq3) | [**M3** · Matched simulations](results/adoption_validation/README.md) | **F3** · 9 full wins, 24 classical wins and 57 inconclusive settings under equal oversight. |
+| [**RQ3** · Do trained teams gain?](docs/RESEARCH_MAP.md#rq3) | [**M3** · Q-CoTrust simulations](docs/SIMULATOR.md) · [Checks](docs/SIMULATOR.md#reproduce) | **F3** · 9 full wins, 24 classical wins and 57 inconclusive settings under equal oversight. |
 
 [**Research map →**](docs/RESEARCH_MAP.md) · [**Tools by purpose →**](docs/TOOLS.md)
 

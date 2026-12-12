@@ -19,3 +19,18 @@ The office example varies the cost of review. The robot calculation fixes the qu
 Run `python media/highlight/build_film.py` from the repository root with Pycairo, FFmpeg, DM Sans and Barlow Condensed installed. The [renderer](build_film.py) reads the robot replay and matched grid, computes the scores, and produces the MP4, silent looping GIF and cover. The MP4 contains an original instrumental track and selectable English captions.
 
 [Earlier film and production files](https://github.com/sunshineluyao/Q-CoTrust/tree/a506db4b01c576e9ec5cc4a9af208e337f0d2dd6/media/highlight) · [Current PDF](../../docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf)
+
+## What is one more meeting worth?
+
+[![Two robots meet a supervisor under the station clock](clock.gif)](Q-CoTrust-Clock.mp4)
+
+[Silent closing film](Q-CoTrust-Clock.mp4) · [Blender scene](station_clock.py) · [Slide 23](../../docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf#page=23)
+
+This scene illustrates the meeting problem. For a physics replay of one successful branch, see [MuJoCo](../../docs/tutorials/robot-101/replay.mp4).
+
+Run from this folder with Blender 4.3.2 and FFmpeg. The example renders the 101 source frames and encodes a local preview.
+
+```bash
+blender -b -P station_clock.py -- movie
+ffmpeg -framerate 10 -i frames/%04d.png -vf "minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.8" -c:v libx264 -pix_fmt yuv420p preview.mp4
+```

@@ -72,15 +72,15 @@
 
 ## 18 · Ninety matched comparisons
 
-[Slide 18](Q-CoTrust-Interdisciplinary.pdf#page=18) · [Evidence](../../../results/adoption_validation/trained_grid.csv)
+[Simulator](../../SIMULATOR.md) · [Slide 18](Q-CoTrust-Interdisciplinary.pdf#page=18) · [Evidence](../../../results/adoption_validation/trained_grid.csv)
 
 ## 19 · Equal oversight
 
-[Slide 19](Q-CoTrust-Interdisciplinary.pdf#page=19) · [Evidence](../../../scripts/check_first_result.py)
+[Sensitivity check](../../../scripts/audit_rq3.py) · [Slide 19](Q-CoTrust-Interdisciplinary.pdf#page=19) · [Evidence](../../../scripts/check_first_result.py)
 
 ## 20 · Robustness to pair quality
 
-[Slide 20](Q-CoTrust-Interdisciplinary.pdf#page=20) · [Evidence](../../../figures_camera_ready/README.md#fig-4)
+[Inventory replay](../../SIMULATOR.md#reproduce) · [Slide 20](Q-CoTrust-Interdisciplinary.pdf#page=20) · [Evidence](../../../figures_camera_ready/README.md#fig-4)
 
 ## 21 · Where the literatures intersect
 
@@ -90,6 +90,6 @@
 
 [Slide 22](Q-CoTrust-Interdisciplinary.pdf#page=22) · [Evidence](README.md#trial)
 
-## 23 · Limits of the evidence
+## 23 · What is one more meeting worth?
 
-[Slide 23](Q-CoTrust-Interdisciplinary.pdf#page=23) · [Evidence](../../CLAIMS_AND_LIMITATIONS.md)
+[Animation](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Slide 23](Q-CoTrust-Interdisciplinary.pdf#page=23) · [Evidence](../../CLAIMS_AND_LIMITATIONS.md)

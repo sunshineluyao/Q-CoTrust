@@ -2,7 +2,7 @@
 
 Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 
-[**Open the 23 slides**](Q-CoTrust-Interdisciplinary.pdf) · [30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
+[**Open the 23 slides**](Q-CoTrust-Interdisciplinary.pdf) · [30-second film](../../../media/highlight/Q-CoTrust-30s.mp4) · [Closing film](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Evidence by slide](nine-minute-talk.md) · [Comparison tables](Q-CoTrust-Comparison-Tables.pdf) · [Research map](../../RESEARCH_MAP.md) · [Earlier PDFs](#legacy)
 
 <a id="fields"></a>
 
@@ -14,7 +14,7 @@ Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
 | 4 · Research questions | When does coordination pay after costs? | [Three research questions](../../RESEARCH_MAP.md) |
 | 5–6 · Application scenarios | Who delegates, acts and checks the outcome? | [Robot task](../../tutorials/robot-101/README.md) and [AI 101](../../tutorials/ai-101.md) |
 | 7–14 · Method | What changes when policy, supply and oversight vary separately? | [Tools](../../TOOLS.md), [decision timeline](#decision) and [Lean proofs](../../../formal/README.md) |
-| 15–20 · Results | What survives equal oversight? | [Counterexample](../../../scripts/counterexample_success.smt2) and [90 comparisons](../../../results/adoption_validation/README.md) |
+| 15–20 · Results | What survives equal oversight? | [Simulator checks](../../SIMULATOR.md) · [Counterexample](../../../scripts/counterexample_success.smt2) and [90 comparisons](../../../results/adoption_validation/README.md) |
 | 21 · Intellectual merits | Where do the disciplines meet? | [Literature](#merit) |
 | 22–23 · Practical impacts | What could an organization measure before a pilot? | [Candidate trials](#trial) |
 
@@ -58,6 +58,12 @@ Hold expert accuracy at 96% and the pair price at 0.055. With a review fee of 0.
 | 19 | Matched comparisons | 7b | [Figure 3](../../../figures_camera_ready/README.md#fig-3) |
 | 20 | Quality stress test | 8 | [Figure 4](../../../figures_camera_ready/README.md#fig-4) |
 | 21 | Literature map | 1 | [Figure 8](../../../figures_camera_ready/README.md#fig-8) |
+
+## What is one more meeting worth?
+
+[![The team faces the same pair price at two visibility levels](slide-23.jpg)](../../../media/highlight/Q-CoTrust-Clock.mp4)
+
+[Closing animation](../../../media/highlight/Q-CoTrust-Clock.mp4) · [Robot calculation](../../../src/qcotrust/rendezvous.py) · [Limits](../../CLAIMS_AND_LIMITATIONS.md)
 
 <a id="legacy"></a>
 

@@ -1,0 +1,11 @@
+{
+  "stock_steps": 16200,
+  "bootstrap_draws": 10000,
+  "cells": 90,
+  "full_leads": 9,
+  "classical_leads": 24,
+  "unresolved": 57,
+  "same_sign_mean_iqm": 87,
+  "default_mean": -0.00314513,
+  "default_iqm": -0.00434531
+}

@@ -28,7 +28,7 @@ A supervisor needs two robots to meet before a location update arrives. Each rob
 | --- | --- | --- | --- |
 | [**RQ1**](#rq1) · When is a pair strictly worthwhile? | **Method 1 · Deduction.** Derive necessary and sufficient conditions and verify the proof. | [Lean 4 and Mathlib](TOOLS.md#proof) | **Finding 1.** One pair-using policy must beat every feasible conventional alternative. Three conditional cutoffs describe the eligible case. |
 | [**RQ2**](#rq2) · Is higher task success sufficient for adoption? | **Method 2 · Refutation.** Construct counterexamples to stronger claims and test boundary cases. | [Z3 and exact fractions](TOOLS.md#counterexamples) | **Finding 2.** No. At 96% visibility, meeting probability rises to 57.33% from 55.56%, yet net value falls by 0.01211 points. |
-| [**RQ3**](#rq3) · Do trained teams realize that value under equal oversight? | **Method 3 · Controlled computational experiments.** Compare matched policies and estimate uncertainty. | [Python, NumPy, pandas and Matplotlib](TOOLS.md#experiments) | **Finding 3.** Across 90 settings, 9 favor the full system, 24 favor the classical team and 57 are inconclusive under simultaneous 95% intervals. |
+| [**RQ3**](#rq3) · Do trained teams realize that value under equal oversight? | **Method 3 · Controlled computational experiments.** Compare matched policies and estimate uncertainty. | [Q-CoTrust simulator](SIMULATOR.md) and [post-paper checks](SIMULATOR.md#reproduce) | **Finding 3.** Across 90 settings, 9 favor the full system, 24 favor the classical team and 57 are inconclusive under simultaneous 95% intervals. |
 
 The three questions organize the [working paper](working-paper/README.md) for readers. The paper combines analytical and computational methods. Lean and Z3 checks were added later. The study simulated workers and quantum resources on conventional computers.
 
@@ -65,6 +65,8 @@ A single valid counterexample can refute a universal claim. These tests target t
 <a id="rq3"></a>
 
 ## RQ3 → Method 3 → Finding 3 · Computational experiments
+
+[Trace one episode and reproduce the matched comparison](SIMULATOR.md). The post-paper audit uses SimPy for inventory, arch for simultaneous inference and rliable for sensitivity to extreme runs.
 
 In the learned comparison both teams see the same simulated task streams. Each condition averages three workflows within 30 paired seeds. The default experiment uses a 0.95 review fee. The role order is A, I, T.
 
