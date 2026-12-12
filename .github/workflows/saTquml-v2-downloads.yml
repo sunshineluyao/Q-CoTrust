@@ -1,0 +1,51 @@
+name: Publish verified NeurIPS downloads once
+on:
+  push:
+    branches: ['run-only/satquml-v2-f8a08d72']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.event.created && github.repository == 'sunshineluyao/Q-CoTrust'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the fixed release tree and upload the binary files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: sunshineluyao/Q-CoTrust
+          TARGET: f8a08d7285c570243dbd3058b05e230656f564a6
+          TAG: neurips-2026-satquml-v2
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch -q --no-tags --depth=1 https://github.com/sunshineluyao/Q-CoTrust.git "$TARGET"
+          test "$(git -C source rev-parse FETCH_HEAD)" = "$TARGET"
+          test "$(git -C source rev-parse 'FETCH_HEAD^{tree}')" = 'a857486392b9183382fdb748f29069d044ed3247'
+          files=(Q-CoTrust-Interdisciplinary.pdf Q-CoTrust-NeurIPS-2026.pptx Q-CoTrust-Reading-Guide.md SHA256SUMS)
+          for filename in "${files[@]}"; do
+            git -C source show "$TARGET:docs/talks/satquml/$filename" > "$filename"
+          done
+          printf '%s  SHA256SUMS\n' '9064c0c38d42c7fe4519feccb236720f020415a1962d5398f24289e605be9b9b' | sha256sum --strict -c -
+          sha256sum --strict -c SHA256SUMS
+          cat > notes.md <<'END_NOTES'
+          ## Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark
+
+          Luyao Zhang · Duke Kunshan University · NeurIPS 2026 SaTQuML
+
+          **When does better coordination justify the cost of entanglement?** Q-CoTrust separates a team's decision policy, the supply of usable entangled pairs and access to expert review. The examples and matched comparisons come from simulations.
+
+          ### Presentation downloads
+
+          This edition attaches the updated 23-slide PDF, the animated PowerPoint with discussion slides, a reading guide and SHA-256 checksums. The slides match the verified presentation in the first release. The reading guide connects the economic decision, the AI policy and the quantum protocol.
+
+          [Workshop paper](https://openreview.net/forum?id=meGaGboi1G) · [Evidence by slide](https://github.com/sunshineluyao/Q-CoTrust/blob/f8a08d7285c570243dbd3058b05e230656f564a6/docs/talks/satquml/nine-minute-talk.md) · [Installation and reuse](https://github.com/sunshineluyao/Q-CoTrust/blob/f8a08d7285c570243dbd3058b05e230656f564a6/docs/QUICKSTART.md)
+
+          Run `python scripts/check_talk.py` from the repository root with Python 3.12 to check the numerical examples.
+
+          **In your field, which handoff would you redesign, and whose time would it save?**
+          END_NOTES
+          test -z "$(git -C source ls-remote --tags https://github.com/sunshineluyao/Q-CoTrust.git "refs/tags/$TAG")"
+          gh release create "$TAG" --repo "$GH_REPO" --target "$TARGET" --title 'Q-CoTrust at NeurIPS 2026 SaTQuML · Presentation v2' --notes-file notes.md "${files[@]}"
+          gh release view "$TAG" --repo "$GH_REPO" --json url,tagName,isDraft,isPrerelease,assets --jq '{url,tagName,isDraft,isPrerelease,assets:[.assets[].name]}'
