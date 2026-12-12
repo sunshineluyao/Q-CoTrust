@@ -1,0 +1,21 @@
+{
+  "title": "Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark",
+  "creators": [
+    {
+      "name": "Zhang, Luyao",
+      "affiliation": "Duke Kunshan University"
+    }
+  ],
+  "description": "Q-CoTrust accompanies the NeurIPS 2026 SaTQuML workshop presentation. The software compares simulated human–AI teams on matched cases. It separates decision policies, the supply of usable entangled pairs and access to expert review. The repository includes the presentation, benchmark, synthetic reference results, replication instructions and interdisciplinary tutorials. MIT applies to the source code. See LICENSE-DATA.md for the separate terms for the synthetic reference tables and original figures.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "quantum information",
+    "multi-agent learning",
+    "human-AI coordination",
+    "game theory",
+    "reproducibility"
+  ],
+  "language": "eng"
+}
